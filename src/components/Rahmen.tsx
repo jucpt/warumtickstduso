@@ -57,11 +57,12 @@ export const Branding: React.FC<{ nummer: number }> = ({ nummer }) => (
 
 // Fortschrittsbalken direkt unter den Untertiteln, wo der Blick ohnehin ist – zeigt, dass es weitergeht.
 // Liegt knapp über dem sicheren Bereich unten (RAND.unten), auch bei zweizeiligen Untertiteln frei.
-export const Fortschritt: React.FC<{ gesamtFrames: number }> = ({ gesamtFrames }) => {
+// Im Boom-Modus 50 px tiefer, weil Jump-Cut-Zooms die Untertitel nach unten schieben.
+export const Fortschritt: React.FC<{ gesamtFrames: number; boom?: boolean }> = ({ gesamtFrames, boom }) => {
   const frame = useCurrentFrame();
   const anteil = Math.min(1, frame / Math.max(1, gesamtFrames - 1));
   return (
-    <div style={{ position: 'absolute', top: HOEHE - RAND.unten - 22, left: RAND.links, width: INHALT_BREITE, height: 8, borderRadius: 99, backgroundColor: FARBEN.linie, overflow: 'hidden' }}>
+    <div style={{ position: 'absolute', top: HOEHE - RAND.unten - 22 + (boom ? 50 : 0), left: RAND.links, width: INHALT_BREITE, height: 8, borderRadius: 99, backgroundColor: FARBEN.linie, overflow: 'hidden' }}>
       <div style={{ width: `${anteil * 100}%`, height: '100%', borderRadius: 99, backgroundColor: FARBEN.akzent }} />
     </div>
   );
