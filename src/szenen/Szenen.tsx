@@ -115,7 +115,7 @@ export const Hook: React.FC<Props> = ({ szene }) => {
 
 export const Schritt: React.FC<Props> = ({ szene, schrittNr = 1, schritteGesamt = 1 }) => (
   <>
-    <Sound name="klick" bei={3} />
+    {szene.fortsetzung ? null : <Sound name="klick" bei={3} />}
     <Block oben={320} style={{ gap: 36 }}>
       <Etikett text={`${schrittNr} / ${schritteGesamt}`} verzoegerung={1} />
       <Titel szene={szene} groesse={78} start={3} />
@@ -154,7 +154,7 @@ export const Merke: React.FC<Props> = ({ szene }) => {
   const mitGrafik = szene.grafik && szene.grafik !== 'keine';
   return (
     <>
-      <Sound name="ding" bei={4} />
+      {szene.fortsetzung ? null : <Sound name="ding" bei={4} />}
       <Block oben={mitGrafik ? 330 : 480}>
         <div
           style={{

@@ -6,5 +6,6 @@ import folge03 from './folge-03.json';
 import folge04 from './folge-04.json';
 import folge05 from './folge-05.json';
 import folge06 from './folge-06.json';
+import folge06Boom from './folge-06-boom.json';
 
-export const folgen: Folge[] = [folge01 as Folge, folge02 as Folge, folge03 as Folge, folge04 as Folge, folge05 as Folge, folge06 as Folge];
+export const folgen: Folge[] = [folge01 as Folge, folge02 as Folge, folge03 as Folge, folge04 as Folge, folge05 as Folge, folge06 as Folge, folge06Boom as Folge];

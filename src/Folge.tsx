@@ -2,6 +2,7 @@ import React from 'react';
 import { AbsoluteFill, Audio, Sequence, staticFile } from 'remotion';
 import { Branding, Fortschritt, Hintergrund, SzenenRahmen } from './components/Rahmen';
 import { Sound } from './components/Sound';
+import { BoomBuehne } from './components/Boom';
 import { Beispiel, Hook, Merke, Outro, Schritt } from './szenen/Szenen';
 import { Folge, Szene } from './types';
 import { FPS } from './brand';
@@ -12,7 +13,7 @@ export const folgenFrames = (f: Folge) => f.szenen.reduce((summe, s) => summe + 
 const SZENEN = { hook: Hook, schritt: Schritt, beispiel: Beispiel, merke: Merke, outro: Outro };
 
 export const FolgeVideo: React.FC<{ folge: Folge }> = ({ folge }) => {
-  const schritteGesamt = folge.szenen.filter((s) => s.typ === 'schritt').length;
+  const schritteGesamt = folge.szenen.filter((s) => s.typ === 'schritt' && !s.fortsetzung).length;
   const gesamt = folgenFrames(folge);
   let start = 0;
   let schrittNr = 0;
@@ -27,7 +28,7 @@ export const FolgeVideo: React.FC<{ folge: Folge }> = ({ folge }) => {
         const dauerFrames = szenenFrames(szene);
         const von = start;
         start += dauerFrames;
-        if (szene.typ === 'schritt') schrittNr += 1;
+        if (szene.typ === 'schritt' && !szene.fortsetzung) schrittNr += 1;
         const Komponente = SZENEN[szene.typ];
         return (
           <React.Fragment key={i}>
@@ -35,8 +36,14 @@ export const FolgeVideo: React.FC<{ folge: Folge }> = ({ folge }) => {
             {i > 0 ? <Sound name="wusch" bei={von - 4} /> : null}
             <Sequence from={von} durationInFrames={dauerFrames} name={`${i + 1} ${szene.typ}`}>
               {szene.audio ? <Audio src={staticFile(szene.audio)} /> : null}
-              <SzenenRahmen dauerFrames={dauerFrames} index={i}>
-                <Komponente szene={szene} schrittNr={schrittNr} schritteGesamt={schritteGesamt} />
+              <SzenenRahmen dauerFrames={dauerFrames} index={i} boom={folge.boom}>
+                {folge.boom ? (
+                  <BoomBuehne szene={szene} index={i} dauerFrames={dauerFrames}>
+                    <Komponente szene={szene} schrittNr={schrittNr} schritteGesamt={schritteGesamt} />
+                  </BoomBuehne>
+                ) : (
+                  <Komponente szene={szene} schrittNr={schrittNr} schritteGesamt={schritteGesamt} />
+                )}
               </SzenenRahmen>
             </Sequence>
           </React.Fragment>

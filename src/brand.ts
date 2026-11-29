@@ -33,7 +33,7 @@ export const KANAL = 'warumtickstduso';
 // Soundeffekte unter public/sfx/. Die mitgelieferten Dateien sind einfache, selbst erzeugte Start-Sounds –
 // einfach durch eigene lizenzfreie Sounds (z. B. Pixabay, Mixkit) mit gleichem Namen ersetzen. null = Sound aus.
 // Keine Songs in die Videodatei!
-export type SoundName = 'wusch' | 'boom' | 'pop' | 'ding' | 'klick';
+export type SoundName = 'wusch' | 'boom' | 'pop' | 'ding' | 'klick' | 'riser' | 'einschlag';
 
 export const SOUNDS: Record<SoundName, string | null> = {
   wusch: 'sfx/wusch.mp3', // Szenenwechsel
@@ -41,6 +41,8 @@ export const SOUNDS: Record<SoundName, string | null> = {
   pop: 'sfx/pop.mp3', // Highlight-Marker und Buttons
   ding: 'sfx/ding.mp3', // Merke-Karte
   klick: 'sfx/klick.mp3', // Schritt-Etikett „1 / 3“
+  riser: 'sfx/riser.mp3', // Boom-Modus: Spannung vor einem Freeze (selbst erzeugt)
+  einschlag: 'sfx/einschlag.mp3', // Boom-Modus: Slam, Stempel, Wackeln (selbst erzeugt)
 };
 
 export const LAUTSTAERKE: Record<SoundName, number> = {
@@ -49,4 +51,6 @@ export const LAUTSTAERKE: Record<SoundName, number> = {
   pop: 0.55,
   ding: 0.5,
   klick: 0.35,
+  riser: 0.35,
+  einschlag: 0.6,
 };

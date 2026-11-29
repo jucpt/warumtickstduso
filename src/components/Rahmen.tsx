@@ -69,9 +69,28 @@ export const Fortschritt: React.FC<{ gesamtFrames: number }> = ({ gesamtFrames }
 
 // Übergang jeder Szene. Die erste Szene startet OHNE Einblenden – Frame 0 muss sofort fesseln.
 // Danach wechseln sich drei Übergänge ab, und während der Szene zoomt die „Kamera“ leicht heran.
-export const SzenenRahmen: React.FC<{ dauerFrames: number; index: number; children: React.ReactNode }> = ({ dauerFrames, index, children }) => {
+export const SzenenRahmen: React.FC<{ dauerFrames: number; index: number; boom?: boolean; children: React.ReactNode }> = ({
+  dauerFrames,
+  index,
+  boom,
+  children,
+}) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
+  if (boom) {
+    // Boom-Modus: harter Whip-Schnitt mit Bewegungsunschärfe, Richtung wechselt je Szene
+    const richtung = index % 2 === 0 ? 1 : -1;
+    const ein = index === 0 ? 1 : spring({ frame, fps, config: { damping: 22, mass: 0.35, stiffness: 260 } });
+    const aus = interpolate(frame, [dauerFrames - 3, dauerFrames], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
+    const versatz = (1 - ein) * 1080 * richtung - aus * 1080 * richtung;
+    const unschaerfe = Math.min(24, Math.abs(versatz) / 30);
+    const kamera = interpolate(frame, [0, dauerFrames], [1, 1.05]);
+    return (
+      <AbsoluteFill style={{ transform: `translateX(${versatz}px) scale(${kamera})`, filter: unschaerfe > 0.5 ? `blur(${unschaerfe}px)` : undefined }}>
+        {children}
+      </AbsoluteFill>
+    );
+  }
   const ein = index === 0 ? 1 : spring({ frame: frame + 2, fps, config: { damping: 15, mass: 0.5 } });
   const aus = interpolate(frame, [dauerFrames - 4, dauerFrames], [1, 0], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
   const kamera = interpolate(frame, [0, dauerFrames], [1, 1.04]);

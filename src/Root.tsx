@@ -12,9 +12,9 @@ const nr = (n: number) => String(n).padStart(2, '0');
 export const RemotionRoot: React.FC = () => (
   <>
     {folgen.map((folge) => (
-      <React.Fragment key={folge.nummer}>
+      <React.Fragment key={`${folge.nummer}${folge.variante ?? ''}`}>
         <Composition
-          id={`Folge-${nr(folge.nummer)}`}
+          id={`Folge-${nr(folge.nummer)}${folge.variante ? `-${folge.variante}` : ''}`}
           component={FolgeVideo}
           durationInFrames={folgenFrames(folge)}
           fps={FPS}
@@ -22,7 +22,7 @@ export const RemotionRoot: React.FC = () => (
           height={HOEHE}
           defaultProps={{ folge }}
         />
-        <Still id={`Cover-${nr(folge.nummer)}`} component={Cover} width={BREITE} height={HOEHE} defaultProps={{ folge }} />
+        <Still id={`Cover-${nr(folge.nummer)}${folge.variante ? `-${folge.variante}` : ''}`} component={Cover} width={BREITE} height={HOEHE} defaultProps={{ folge }} />
       </React.Fragment>
     ))}
   </>

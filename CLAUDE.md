@@ -12,7 +12,7 @@ Juli ist angehender Erzieher und hat Erfahrung in der Kinder- und Jugendpsychiat
 | #3 | Sagst DU auch „Hör auf zu weinen“? (Ko-Regulation) | fertig (Julis Stimme, Adobe-verbessert, 63,1 s) |
 | #4 | Denkst DU, alle schauen dich an? (Spotlight-Effekt) | fertig (Julis Stimme, Adobe-verbessert, 63,0 s) |
 | #5 | Ist DEIN Kind morgens nur faul? (Teenager-Schlaf) | fertig (Julis Stimme, Adobe-verbessert, 65,1 s) |
-| #6 | Schaust DU schlechte Filme zu Ende? (Sunk Cost) | fertig (Julis Stimme, Adobe-verbessert, 65,3 s) |
+| #6 | Schaust DU schlechte Filme zu Ende? (Sunk Cost) | fertig (Julis Stimme, Adobe-verbessert, 65,3 s); Boom-Fassung `folge-06-boom.json` zur Prüfung |
 
 Diese Tabelle nach jeder fertigen Folge aktualisieren. Themen im Wechsel: Kinder-Themen und Themen für alle (z. B. Spotlight-Effekt, Sunk Cost, Prokrastination, Teenager-Schlaf).
 
@@ -77,9 +77,16 @@ Ziel: Niemand wischt weg. Deshalb gilt in jedem Video:
 9. **Rendern** nach seinem OK: `npm run render -- XX` → `out/folge-XX.mp4` und `out/folge-XX-cover.png`.
 10. **Stand-Tabelle** oben aktualisieren.
 
+## Boom-Modus (optional pro Folge)
+
+- In der Folgen-JSON `"boom": true` und `"variante": "boom"` (Composition `Folge-XX-boom`, alte Fassung bleibt). Folgen ohne `boom` sehen aus wie immer.
+- Bringt Whip-Übergänge mit Blitz, Jump-Cut-Zooms ca. alle 2 s und Effekte pro Szene in `effekte`: `slam` (großes Wort, `text`), `stempel`, `chip` (Etikett poppt auf), `wackeln`, `einschlag`, `blitz`, `freeze` (`wort` bis `bis`, mit Riser), `glitch` (`bei: 0`). Auslöser: `wort` (gesprochenes Wort) oder `bei` (Sekunde). Code: `src/components/Boom.tsx`.
+- Lange Szenen werden für mehr Schnitte geteilt: Audio an einer Sprechpause schneiden (`public/audio/folge-XX/boom/`), zweiter Teil bekommt `"fortsetzung": true` (gleiche Schrittnummer, kein erneutes Klick/Ding).
+- Rendern: `npx remotion render src/index.ts Folge-XX-boom out/folge-XX-boom.mp4` (+ Cover `Cover-XX-boom`).
+
 ## Sounds
 
-- Liegen in `public/sfx/`, eingetragen in `SOUNDS` in `src/brand.ts`, Lautstärken in `LAUTSTAERKE`. Automatisch gesetzt: `wusch` bei jedem Szenenwechsel, `boom` im ersten Frame, `pop` beim Highlight-Marker und beim Folgen-Button, `ding` bei der Merke-Karte, `klick` beim Schritt-Etikett.
+- Liegen in `public/sfx/`, eingetragen in `SOUNDS` in `src/brand.ts`, Lautstärken in `LAUTSTAERKE`. Automatisch gesetzt: `wusch` bei jedem Szenenwechsel, `boom` im ersten Frame, `pop` beim Highlight-Marker und beim Folgen-Button, `ding` bei der Merke-Karte, `klick` beim Schritt-Etikett. Im Boom-Modus zusätzlich `riser` und `einschlag` (selbst mit ffmpeg erzeugt, lizenzfrei).
 - Eigener Sound: Datei nach `public/sfx/` legen und den Pfad in `SOUNDS` eintragen. `null` schaltet einen Sound ab.
 - Nur lizenzfreie Soundeffekte (z. B. Pixabay, Mixkit; YouTube Audio Library nur für YouTube).
 - **Niemals Songs oder Trend-Sounds in die Videodatei einbauen.** Musik fügt Juli beim Hochladen direkt in der jeweiligen App hinzu.

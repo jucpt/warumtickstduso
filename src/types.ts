@@ -47,6 +47,24 @@ export type Szene = {
   audio?: string;
   /** Wort-Zeitstempel in Sekunden ab Szenenbeginn (von `npm run stimme`) */
   woerter?: Wort[];
+  /** Optional: zweiter Teil einer geteilten Szene (gleiche Schrittnummer, kein erneutes Klick/Ding) */
+  fortsetzung?: boolean;
+  /** Optional („Boom“-Folgen): Effekte, die auf gesprochene Wörter knallen */
+  effekte?: Effekt[];
+};
+
+export type EffektArt = 'slam' | 'stempel' | 'chip' | 'wackeln' | 'einschlag' | 'blitz' | 'freeze' | 'glitch';
+
+export type Effekt = {
+  art: EffektArt;
+  /** Gesprochenes Wort, bei dem der Effekt startet */
+  wort?: string;
+  /** Alternativ: Sekunde ab Szenenbeginn */
+  bei?: number;
+  /** Nur bei freeze: Wort, bei dem das Bild weiterläuft */
+  bis?: string;
+  /** Text für slam, stempel, chip */
+  text?: string;
 };
 
 export type Folge = {
@@ -54,5 +72,9 @@ export type Folge = {
   thema: string;
   /** Optionale Hintergrundmusik unter public/, z. B. musik/ruhig.mp3 */
   musik?: string;
+  /** Optional: Variante neben der normalen Fassung, z. B. "boom" → Composition Folge-06-boom */
+  variante?: string;
+  /** Optional: Boom-Modus (schnellere Übergänge, Jump-Cut-Zooms, Effekte aus `effekte`) */
+  boom?: boolean;
   szenen: Szene[];
 };
