@@ -10,7 +10,7 @@
       "highlight": "DEIN Kind",
       "grafik": "sprechblase",
       "sprechtext": "Dein Kind lügt? Das ist ein gutes Zeichen.",
-      "dauer": 3.7,
+      "dauer": 3.1,
       "effekte": [
         {
           "art": "glitch",
@@ -30,6 +30,49 @@
           "wort": "Zeichen",
           "text": "GUT?!"
         }
+      ],
+      "audio": "audio/folge-07/szene-1.mp3",
+      "woerter": [
+        {
+          "wort": "Dein",
+          "start": 0.15,
+          "ende": 0.44
+        },
+        {
+          "wort": "Kind",
+          "start": 0.44,
+          "ende": 0.73
+        },
+        {
+          "wort": "lügt?",
+          "start": 0.73,
+          "ende": 1.02
+        },
+        {
+          "wort": "Das",
+          "start": 1.4,
+          "ende": 1.59
+        },
+        {
+          "wort": "ist",
+          "start": 1.59,
+          "ende": 1.78
+        },
+        {
+          "wort": "ein",
+          "start": 1.78,
+          "ende": 1.98
+        },
+        {
+          "wort": "gutes",
+          "start": 1.98,
+          "ende": 2.24
+        },
+        {
+          "wort": "Zeichen.",
+          "start": 2.24,
+          "ende": 2.57
+        }
       ]
     },
     {
@@ -43,7 +86,7 @@
       ],
       "sprechtext": "Um zu lügen, muss dein Kind etwas Großes verstehen: In deinem Kopf sind andere Gedanken als in meinem.",
       "betonung": "andere",
-      "dauer": 7.5,
+      "dauer": 6.42,
       "effekte": [
         {
           "art": "chip",
@@ -54,6 +97,99 @@
           "art": "chip",
           "wort": "meinem",
           "text": "Mein Kopf"
+        }
+      ],
+      "audio": "audio/folge-07/boom/szene-2a.mp3",
+      "woerter": [
+        {
+          "wort": "Um",
+          "start": 0.15,
+          "ende": 0.34
+        },
+        {
+          "wort": "zu",
+          "start": 0.34,
+          "ende": 0.53
+        },
+        {
+          "wort": "lügen,",
+          "start": 0.53,
+          "ende": 0.84
+        },
+        {
+          "wort": "muss",
+          "start": 0.84,
+          "ende": 1.11
+        },
+        {
+          "wort": "dein",
+          "start": 1.11,
+          "ende": 1.38
+        },
+        {
+          "wort": "Kind",
+          "start": 1.38,
+          "ende": 1.65
+        },
+        {
+          "wort": "etwas",
+          "start": 1.65,
+          "ende": 1.97
+        },
+        {
+          "wort": "Großes",
+          "start": 1.97,
+          "ende": 2.32
+        },
+        {
+          "wort": "verstehen:",
+          "start": 2.32,
+          "ende": 2.8
+        },
+        {
+          "wort": "In",
+          "start": 3.18,
+          "ende": 3.37
+        },
+        {
+          "wort": "deinem",
+          "start": 3.37,
+          "ende": 3.73
+        },
+        {
+          "wort": "Kopf",
+          "start": 3.73,
+          "ende": 4.01
+        },
+        {
+          "wort": "sind",
+          "start": 4.01,
+          "ende": 4.28
+        },
+        {
+          "wort": "andere",
+          "start": 4.28,
+          "ende": 4.64
+        },
+        {
+          "wort": "Gedanken",
+          "start": 4.64,
+          "ende": 5.09
+        },
+        {
+          "wort": "als",
+          "start": 5.09,
+          "ende": 5.32
+        },
+        {
+          "wort": "in",
+          "start": 5.32,
+          "ende": 5.51
+        },
+        {
+          "wort": "meinem.",
+          "start": 5.51,
+          "ende": 5.87
         }
       ]
     },
@@ -69,7 +205,7 @@
         "Mind"
       ],
       "sprechtext": "Du weißt nicht automatisch, was ich weiß. Psychologen nennen das Theory of Mind. Sie entwickelt sich meist um das vierte Lebensjahr.",
-      "dauer": 8.7,
+      "dauer": 7.73,
       "effekte": [
         {
           "art": "slam",
@@ -81,6 +217,114 @@
           "wort": "vierte",
           "text": "ca. 4 Jahre"
         }
+      ],
+      "audio": "audio/folge-07/boom/szene-2b.mp3",
+      "woerter": [
+        {
+          "wort": "Du",
+          "start": 0.15,
+          "ende": 0.32
+        },
+        {
+          "wort": "weißt",
+          "start": 0.32,
+          "ende": 0.61
+        },
+        {
+          "wort": "nicht",
+          "start": 0.61,
+          "ende": 0.9
+        },
+        {
+          "wort": "automatisch,",
+          "start": 0.9,
+          "ende": 1.42
+        },
+        {
+          "wort": "was",
+          "start": 1.42,
+          "ende": 1.64
+        },
+        {
+          "wort": "ich",
+          "start": 1.64,
+          "ende": 1.85
+        },
+        {
+          "wort": "weiß.",
+          "start": 1.85,
+          "ende": 2.1
+        },
+        {
+          "wort": "Psychologen",
+          "start": 2.48,
+          "ende": 3.09
+        },
+        {
+          "wort": "nennen",
+          "start": 3.09,
+          "ende": 3.47
+        },
+        {
+          "wort": "das",
+          "start": 3.47,
+          "ende": 3.72
+        },
+        {
+          "wort": "Theory",
+          "start": 3.72,
+          "ende": 4.1
+        },
+        {
+          "wort": "of",
+          "start": 4.1,
+          "ende": 4.31
+        },
+        {
+          "wort": "Mind.",
+          "start": 4.31,
+          "ende": 4.6
+        },
+        {
+          "wort": "Sie",
+          "start": 4.98,
+          "ende": 5.17
+        },
+        {
+          "wort": "entwickelt",
+          "start": 5.17,
+          "ende": 5.61
+        },
+        {
+          "wort": "sich",
+          "start": 5.61,
+          "ende": 5.84
+        },
+        {
+          "wort": "meist",
+          "start": 5.84,
+          "ende": 6.1
+        },
+        {
+          "wort": "um",
+          "start": 6.1,
+          "ende": 6.25
+        },
+        {
+          "wort": "das",
+          "start": 6.25,
+          "ende": 6.45
+        },
+        {
+          "wort": "vierte",
+          "start": 6.45,
+          "ende": 6.74
+        },
+        {
+          "wort": "Lebensjahr.",
+          "start": 6.74,
+          "ende": 7.18
+        }
       ]
     },
     {
@@ -89,7 +333,7 @@
       "highlight": "Schwerstarbeit",
       "grafik": "gehirn-vorne",
       "sprechtext": "Dazu kommt: Dein Kind muss die Wahrheit im Kopf behalten, sie zurückhalten und gleichzeitig eine andere Geschichte erzählen. Das ist Schwerstarbeit für das Stirnhirn, die Bremse aus meinem Video zu Wutanfällen.",
-      "dauer": 12.5,
+      "dauer": 11.67,
       "effekte": [
         {
           "art": "chip",
@@ -110,6 +354,164 @@
           "art": "einschlag",
           "wort": "Schwerstarbeit"
         }
+      ],
+      "audio": "audio/folge-07/szene-3.mp3",
+      "woerter": [
+        {
+          "wort": "Dazu",
+          "start": 0.15,
+          "ende": 0.4
+        },
+        {
+          "wort": "kommt:",
+          "start": 0.4,
+          "ende": 0.68
+        },
+        {
+          "wort": "Dein",
+          "start": 0.68,
+          "ende": 0.93
+        },
+        {
+          "wort": "Kind",
+          "start": 0.93,
+          "ende": 1.18
+        },
+        {
+          "wort": "muss",
+          "start": 1.18,
+          "ende": 1.42
+        },
+        {
+          "wort": "die",
+          "start": 1.42,
+          "ende": 1.63
+        },
+        {
+          "wort": "Wahrheit",
+          "start": 1.63,
+          "ende": 2.03
+        },
+        {
+          "wort": "im",
+          "start": 2.03,
+          "ende": 2.2
+        },
+        {
+          "wort": "Kopf",
+          "start": 2.2,
+          "ende": 2.45
+        },
+        {
+          "wort": "behalten,",
+          "start": 2.45,
+          "ende": 2.85
+        },
+        {
+          "wort": "sie",
+          "start": 3.23,
+          "ende": 3.46
+        },
+        {
+          "wort": "zurückhalten",
+          "start": 3.46,
+          "ende": 4.07
+        },
+        {
+          "wort": "und",
+          "start": 4.42,
+          "ende": 4.63
+        },
+        {
+          "wort": "gleichzeitig",
+          "start": 4.63,
+          "ende": 5.2
+        },
+        {
+          "wort": "eine",
+          "start": 5.2,
+          "ende": 5.45
+        },
+        {
+          "wort": "andere",
+          "start": 5.45,
+          "ende": 5.78
+        },
+        {
+          "wort": "Geschichte",
+          "start": 5.78,
+          "ende": 6.27
+        },
+        {
+          "wort": "erzählen.",
+          "start": 6.27,
+          "ende": 6.68
+        },
+        {
+          "wort": "Das",
+          "start": 7.06,
+          "ende": 7.25
+        },
+        {
+          "wort": "ist",
+          "start": 7.25,
+          "ende": 7.43
+        },
+        {
+          "wort": "Schwerstarbeit",
+          "start": 7.43,
+          "ende": 7.99
+        },
+        {
+          "wort": "für",
+          "start": 7.99,
+          "ende": 8.18
+        },
+        {
+          "wort": "das",
+          "start": 8.18,
+          "ende": 8.37
+        },
+        {
+          "wort": "Stirnhirn,",
+          "start": 8.37,
+          "ende": 8.76
+        },
+        {
+          "wort": "die",
+          "start": 9.03,
+          "ende": 9.25
+        },
+        {
+          "wort": "Bremse",
+          "start": 9.25,
+          "ende": 9.58
+        },
+        {
+          "wort": "aus",
+          "start": 9.58,
+          "ende": 9.8
+        },
+        {
+          "wort": "meinem",
+          "start": 9.8,
+          "ende": 10.13
+        },
+        {
+          "wort": "Video",
+          "start": 10.13,
+          "ende": 10.42
+        },
+        {
+          "wort": "zu",
+          "start": 10.42,
+          "ende": 10.6
+        },
+        {
+          "wort": "Wutanfällen.",
+          "start": 10.6,
+          "ende": 11.13
+        }
       ]
     },
     {
@@ -122,11 +524,99 @@
       ],
       "betonung": "schauen",
       "sprechtext": "In Studien sollten Kinder allein im Raum nicht zu einem Spielzeug schauen. Die meisten schauten heimlich hin.",
-      "dauer": 7.1,
+      "dauer": 6.68,
       "effekte": [
         {
           "art": "blitz",
           "wort": "heimlich"
+        }
+      ],
+      "audio": "audio/folge-07/boom/szene-4a.mp3",
+      "woerter": [
+        {
+          "wort": "In",
+          "start": 0.15,
+          "ende": 0.33
+        },
+        {
+          "wort": "Studien",
+          "start": 0.33,
+          "ende": 0.7
+        },
+        {
+          "wort": "sollten",
+          "start": 0.7,
+          "ende": 1.07
+        },
+        {
+          "wort": "Kinder",
+          "start": 1.07,
+          "ende": 1.41
+        },
+        {
+          "wort": "allein",
+          "start": 1.41,
+          "ende": 1.74
+        },
+        {
+          "wort": "im",
+          "start": 1.74,
+          "ende": 1.92
+        },
+        {
+          "wort": "Raum",
+          "start": 1.92,
+          "ende": 2.18
+        },
+        {
+          "wort": "nicht",
+          "start": 2.18,
+          "ende": 2.47
+        },
+        {
+          "wort": "zu",
+          "start": 2.75,
+          "ende": 2.95
+        },
+        {
+          "wort": "einem",
+          "start": 2.95,
+          "ende": 3.28
+        },
+        {
+          "wort": "Spielzeug",
+          "start": 3.28,
+          "ende": 3.79
+        },
+        {
+          "wort": "schauen.",
+          "start": 3.79,
+          "ende": 4.21
+        },
+        {
+          "wort": "Die",
+          "start": 4.59,
+          "ende": 4.8
+        },
+        {
+          "wort": "meisten",
+          "start": 4.8,
+          "ende": 5.15
+        },
+        {
+          "wort": "schauten",
+          "start": 5.15,
+          "ende": 5.54
+        },
+        {
+          "wort": "heimlich",
+          "start": 5.54,
+          "ende": 5.93
+        },
+        {
+          "wort": "hin.",
+          "start": 5.93,
+          "ende": 6.14
         }
       ]
     },
@@ -138,7 +628,7 @@
       "fortsetzung": true,
       "betonung": "Mehrheit",
       "sprechtext": "Später fragte man sie: Hast du geguckt? Schon viele Dreijährige sagten Nein, obwohl es nicht stimmte. Mit vier Jahren log die große Mehrheit.",
-      "dauer": 7.5,
+      "dauer": 8.72,
       "effekte": [
         {
           "art": "stempel",
@@ -149,6 +639,124 @@
           "art": "slam",
           "wort": "Mehrheit",
           "text": "FAST ALLE!"
+        }
+      ],
+      "audio": "audio/folge-07/boom/szene-4b.mp3",
+      "woerter": [
+        {
+          "wort": "Später",
+          "start": 0.15,
+          "ende": 0.5
+        },
+        {
+          "wort": "fragte",
+          "start": 0.5,
+          "ende": 0.85
+        },
+        {
+          "wort": "man",
+          "start": 0.85,
+          "ende": 1.07
+        },
+        {
+          "wort": "sie:",
+          "start": 1.07,
+          "ende": 1.3
+        },
+        {
+          "wort": "Hast",
+          "start": 1.62,
+          "ende": 1.85
+        },
+        {
+          "wort": "du",
+          "start": 1.85,
+          "ende": 2.0
+        },
+        {
+          "wort": "geguckt?",
+          "start": 2.0,
+          "ende": 2.33
+        },
+        {
+          "wort": "Schon",
+          "start": 2.71,
+          "ende": 3.01
+        },
+        {
+          "wort": "viele",
+          "start": 3.01,
+          "ende": 3.31
+        },
+        {
+          "wort": "Dreijährige",
+          "start": 3.31,
+          "ende": 3.85
+        },
+        {
+          "wort": "sagten",
+          "start": 3.85,
+          "ende": 4.19
+        },
+        {
+          "wort": "Nein,",
+          "start": 4.19,
+          "ende": 4.45
+        },
+        {
+          "wort": "obwohl",
+          "start": 4.83,
+          "ende": 5.13
+        },
+        {
+          "wort": "es",
+          "start": 5.13,
+          "ende": 5.29
+        },
+        {
+          "wort": "nicht",
+          "start": 5.29,
+          "ende": 5.56
+        },
+        {
+          "wort": "stimmte.",
+          "start": 5.56,
+          "ende": 5.9
+        },
+        {
+          "wort": "Mit",
+          "start": 6.28,
+          "ende": 6.49
+        },
+        {
+          "wort": "vier",
+          "start": 6.49,
+          "ende": 6.74
+        },
+        {
+          "wort": "Jahren",
+          "start": 6.74,
+          "ende": 7.06
+        },
+        {
+          "wort": "log",
+          "start": 7.06,
+          "ende": 7.27
+        },
+        {
+          "wort": "die",
+          "start": 7.27,
+          "ende": 7.48
+        },
+        {
+          "wort": "große",
+          "start": 7.48,
+          "ende": 7.77
+        },
+        {
+          "wort": "Mehrheit.",
+          "start": 7.77,
+          "ende": 8.17
         }
       ]
     },
@@ -163,7 +771,7 @@
       ],
       "sprechtext": "Die Kekse sind weg, dein Kind hat Krümel im Gesicht und sagt: Ich war's nicht. Statt zu schimpfen, versuch mal: Ich sehe die Krümel. Wenn du mir die Wahrheit sagst, bin ich nicht sauer.",
       "betonung": "war's",
-      "dauer": 13.7,
+      "dauer": 10.08,
       "effekte": [
         {
           "art": "wackeln",
@@ -174,6 +782,179 @@
           "wort": "sauer",
           "text": "Wahrheit = sicher"
         }
+      ],
+      "audio": "audio/folge-07/szene-5.mp3",
+      "woerter": [
+        {
+          "wort": "Die",
+          "start": 0.15,
+          "ende": 0.33
+        },
+        {
+          "wort": "Kekse",
+          "start": 0.33,
+          "ende": 0.59
+        },
+        {
+          "wort": "sind",
+          "start": 0.59,
+          "ende": 0.81
+        },
+        {
+          "wort": "weg,",
+          "start": 0.81,
+          "ende": 0.99
+        },
+        {
+          "wort": "dein",
+          "start": 1.37,
+          "ende": 1.59
+        },
+        {
+          "wort": "Kind",
+          "start": 1.59,
+          "ende": 1.8
+        },
+        {
+          "wort": "hat",
+          "start": 1.8,
+          "ende": 1.99
+        },
+        {
+          "wort": "Krümel",
+          "start": 1.99,
+          "ende": 2.27
+        },
+        {
+          "wort": "im",
+          "start": 2.27,
+          "ende": 2.42
+        },
+        {
+          "wort": "Gesicht",
+          "start": 2.42,
+          "ende": 2.74
+        },
+        {
+          "wort": "und",
+          "start": 2.74,
+          "ende": 2.92
+        },
+        {
+          "wort": "sagt:",
+          "start": 2.92,
+          "ende": 3.14
+        },
+        {
+          "wort": "Ich",
+          "start": 3.42,
+          "ende": 3.6
+        },
+        {
+          "wort": "war's",
+          "start": 3.6,
+          "ende": 3.82
+        },
+        {
+          "wort": "nicht.",
+          "start": 3.82,
+          "ende": 4.07
+        },
+        {
+          "wort": "Statt",
+          "start": 4.45,
+          "ende": 4.76
+        },
+        {
+          "wort": "zu",
+          "start": 4.76,
+          "ende": 4.95
+        },
+        {
+          "wort": "schimpfen,",
+          "start": 4.95,
+          "ende": 5.43
+        },
+        {
+          "wort": "versuch",
+          "start": 5.43,
+          "ende": 5.82
+        },
+        {
+          "wort": "mal:",
+          "start": 5.82,
+          "ende": 6.05
+        },
+        {
+          "wort": "Ich",
+          "start": 6.43,
+          "ende": 6.62
+        },
+        {
+          "wort": "sehe",
+          "start": 6.62,
+          "ende": 6.83
+        },
+        {
+          "wort": "die",
+          "start": 6.83,
+          "ende": 7.02
+        },
+        {
+          "wort": "Krümel.",
+          "start": 7.02,
+          "ende": 7.31
+        },
+        {
+          "wort": "Wenn",
+          "start": 7.31,
+          "ende": 7.53
+        },
+        {
+          "wort": "du",
+          "start": 7.53,
+          "ende": 7.68
+        },
+        {
+          "wort": "mir",
+          "start": 7.68,
+          "ende": 7.86
+        },
+        {
+          "wort": "die",
+          "start": 7.86,
+          "ende": 8.05
+        },
+        {
+          "wort": "Wahrheit",
+          "start": 8.05,
+          "ende": 8.4
+        },
+        {
+          "wort": "sagst,",
+          "start": 8.4,
+          "ende": 8.65
+        },
+        {
+          "wort": "bin",
+          "start": 8.65,
+          "ende": 8.84
+        },
+        {
+          "wort": "ich",
+          "start": 8.84,
+          "ende": 9.02
+        },
+        {
+          "wort": "nicht",
+          "start": 9.02,
+          "ende": 9.28
+        },
+        {
+          "wort": "sauer.",
+          "start": 9.28,
+          "ende": 9.53
+        }
       ]
     },
     {
@@ -182,7 +963,7 @@
       "highlight": "Schritt",
       "grafik": "herz",
       "sprechtext": "Merk dir: Lügen ist ein Entwicklungsschritt, kein Charakterfehler. Harte Strafen machen Kinder oft nicht ehrlicher, sondern zu besseren Lügnern. Was hilft: die Wahrheit loben, auch wenn sie unbequem ist.",
-      "dauer": 11.8,
+      "dauer": 11.67,
       "effekte": [
         {
           "art": "einschlag",
@@ -197,18 +978,279 @@
           "wort": "loben"
         }
       ],
-      "betonung": "Entwicklungsschritt"
+      "betonung": "Entwicklungsschritt",
+      "audio": "audio/folge-07/szene-6.mp3",
+      "woerter": [
+        {
+          "wort": "Merk",
+          "start": 0.15,
+          "ende": 0.4
+        },
+        {
+          "wort": "dir:",
+          "start": 0.4,
+          "ende": 0.61
+        },
+        {
+          "wort": "Lügen",
+          "start": 0.99,
+          "ende": 1.24
+        },
+        {
+          "wort": "ist",
+          "start": 1.24,
+          "ende": 1.43
+        },
+        {
+          "wort": "ein",
+          "start": 1.43,
+          "ende": 1.61
+        },
+        {
+          "wort": "Entwicklungsschritt,",
+          "start": 1.61,
+          "ende": 2.33
+        },
+        {
+          "wort": "kein",
+          "start": 2.62,
+          "ende": 2.89
+        },
+        {
+          "wort": "Charakterfehler.",
+          "start": 2.89,
+          "ende": 3.62
+        },
+        {
+          "wort": "Harte",
+          "start": 4.0,
+          "ende": 4.28
+        },
+        {
+          "wort": "Strafen",
+          "start": 4.28,
+          "ende": 4.63
+        },
+        {
+          "wort": "machen",
+          "start": 4.63,
+          "ende": 4.95
+        },
+        {
+          "wort": "Kinder",
+          "start": 4.95,
+          "ende": 5.27
+        },
+        {
+          "wort": "oft",
+          "start": 5.27,
+          "ende": 5.47
+        },
+        {
+          "wort": "nicht",
+          "start": 5.47,
+          "ende": 5.75
+        },
+        {
+          "wort": "ehrlicher,",
+          "start": 5.75,
+          "ende": 6.18
+        },
+        {
+          "wort": "sondern",
+          "start": 6.56,
+          "ende": 6.91
+        },
+        {
+          "wort": "zu",
+          "start": 6.91,
+          "ende": 7.08
+        },
+        {
+          "wort": "besseren",
+          "start": 7.08,
+          "ende": 7.47
+        },
+        {
+          "wort": "Lügnern.",
+          "start": 7.47,
+          "ende": 7.82
+        },
+        {
+          "wort": "Was",
+          "start": 8.2,
+          "ende": 8.36
+        },
+        {
+          "wort": "hilft:",
+          "start": 8.36,
+          "ende": 8.57
+        },
+        {
+          "wort": "die",
+          "start": 8.95,
+          "ende": 9.13
+        },
+        {
+          "wort": "Wahrheit",
+          "start": 9.13,
+          "ende": 9.46
+        },
+        {
+          "wort": "loben,",
+          "start": 9.46,
+          "ende": 9.7
+        },
+        {
+          "wort": "auch",
+          "start": 9.99,
+          "ende": 10.21
+        },
+        {
+          "wort": "wenn",
+          "start": 10.21,
+          "ende": 10.42
+        },
+        {
+          "wort": "sie",
+          "start": 10.42,
+          "ende": 10.61
+        },
+        {
+          "wort": "unbequem",
+          "start": 10.61,
+          "ende": 10.96
+        },
+        {
+          "wort": "ist.",
+          "start": 10.96,
+          "ende": 11.14
+        }
+      ]
     },
     {
       "typ": "outro",
       "titel": "Deine lustigste Kinder-Ausrede?",
       "highlight": "Deine",
       "sprechtext": "Was war die lustigste Ausrede, die du von einem Kind gehört hast? Schreib es in die Kommentare und folg mir für mehr.",
-      "dauer": 9.1,
+      "dauer": 6.42,
       "effekte": [
         {
           "art": "einschlag",
           "wort": "Kommentare"
+        }
+      ],
+      "audio": "audio/folge-07/szene-7.mp3",
+      "woerter": [
+        {
+          "wort": "Was",
+          "start": 0.15,
+          "ende": 0.36
+        },
+        {
+          "wort": "war",
+          "start": 0.36,
+          "ende": 0.56
+        },
+        {
+          "wort": "die",
+          "start": 0.56,
+          "ende": 0.77
+        },
+        {
+          "wort": "lustigste",
+          "start": 0.77,
+          "ende": 1.19
+        },
+        {
+          "wort": "Ausrede,",
+          "start": 1.19,
+          "ende": 1.55
+        },
+        {
+          "wort": "die",
+          "start": 1.55,
+          "ende": 1.75
+        },
+        {
+          "wort": "du",
+          "start": 1.75,
+          "ende": 1.92
+        },
+        {
+          "wort": "von",
+          "start": 1.92,
+          "ende": 2.13
+        },
+        {
+          "wort": "einem",
+          "start": 2.13,
+          "ende": 2.41
+        },
+        {
+          "wort": "Kind",
+          "start": 2.41,
+          "ende": 2.65
+        },
+        {
+          "wort": "gehört",
+          "start": 2.65,
+          "ende": 2.97
+        },
+        {
+          "wort": "hast?",
+          "start": 2.97,
+          "ende": 3.21
+        },
+        {
+          "wort": "Schreib",
+          "start": 3.59,
+          "ende": 3.89
+        },
+        {
+          "wort": "es",
+          "start": 3.89,
+          "ende": 4.03
+        },
+        {
+          "wort": "in",
+          "start": 4.03,
+          "ende": 4.17
+        },
+        {
+          "wort": "die",
+          "start": 4.17,
+          "ende": 4.34
+        },
+        {
+          "wort": "Kommentare",
+          "start": 4.34,
+          "ende": 4.73
+        },
+        {
+          "wort": "und",
+          "start": 4.99,
+          "ende": 5.16
+        },
+        {
+          "wort": "folg",
+          "start": 5.16,
+          "ende": 5.36
+        },
+        {
+          "wort": "mir",
+          "start": 5.36,
+          "ende": 5.52
+        },
+        {
+          "wort": "für",
+          "start": 5.52,
+          "ende": 5.69
+        },
+        {
+          "wort": "mehr.",
+          "start": 5.69,
+          "ende": 5.89
         }
       ]
     }

@@ -13,7 +13,7 @@ Juli ist angehender Erzieher und hat Erfahrung in der Kinder- und Jugendpsychiat
 | #4 | Denkst DU, alle schauen dich an? (Spotlight-Effekt) | fertig (Julis Stimme, Adobe-verbessert, 63,0 s) |
 | #5 | Ist DEIN Kind morgens nur faul? (Teenager-Schlaf) | fertig (Julis Stimme, Adobe-verbessert, 65,1 s) |
 | #6 | Schaust DU schlechte Filme zu Ende? (Sunk Cost) | fertig (Julis Stimme, Adobe-verbessert, 65,3 s); Boom-Fassung `folge-06-boom.json` zur Prüfung |
-| #7 | Lügt DEIN Kind? (Lügen als Entwicklungsschritt) | Gerüst `folge-07-boom.json` mit Grafiken und Effekten, geschätzte Dauern, wartet auf Julis Aufnahme (`skripte/folge-07-aufnahme.txt`) |
+| #7 | Lügt DEIN Kind? (Lügen als Entwicklungsschritt) | fertig als Boom-Fassung `folge-07-boom.json` (Julis Stimme, Adobe-verbessert, 72,5 s) |
 
 Diese Tabelle nach jeder fertigen Folge aktualisieren. Themen im Wechsel: Kinder-Themen und Themen für alle (z. B. Spotlight-Effekt, Sunk Cost, Prokrastination, Teenager-Schlaf).
 
@@ -68,6 +68,7 @@ Ziel: Niemand wischt weg. Deshalb gilt in jedem Video:
 7. **Stimme:**
    - ElevenLabs: `npm run stimme -- XX` (erzeugt pro Szene eine MP3, setzt Dauer und Wort-Zeitstempel für die Untertitel).
    - Oder Julis eigene Aufnahme: MP3s nach `public/audio/folge-XX/szene-N.mp3`, bei jeder Szene `"audio"` eintragen und `dauer` an die Länge anpassen (mit ffprobe messen, sonst Juli fragen). Hat Juli alles in einer Datei mit Pausen aufgenommen, die Datei an den Pausen schneiden (ffmpeg `silencedetect`).
+   - Eine Adobe-verbesserte WAV pro Szene (ohne alte MP3): nach `public/audio/folge-XX/adobe-verbessert/szene-N.wav`, dann `python3 scripts/aufnahme/schneiden.py XX [boom]`. Kürzt Stille (Pausen max. 0,3 s), -19,3 LUFS, MP3, teilt Fortsetzungs-Szenen an der passenden Pause, setzt `audio`, `dauer` und geschätzte `woerter` (Pausen-basiert, ca. ±0,2 s; Whisper ist in der Cloud blockiert).
    - Danach prüfen: Gesamtlänge über 61 Sekunden? Sonst Ergänzungen vorschlagen.
    - **Adobe-verbesserte Stimme nachträglich einsetzen** (alle Folgen 1–6 erledigt; gilt auch für spätere Neuaufnahmen): Juli legt die verbesserten WAVs nach `public/audio/folge-XX/`. Sie sind sampelgenau gleich lang wie `original/szene-N.m4a`. Die aktuellen `szene-N.mp3` sind daraus entstanden, teils nur geschnitten (Folge 1), teils zusätzlich mit Tempo ca. 1,03 und gekürzten Pausen (Folge 2–6). Deshalb immer mit den Skripten arbeiten, die den Zeitverlauf der alten MP3 per Kreuzkorrelation nachbauen; dann bleiben `dauer` und `woerter` unverändert gültig:
      1. `python3 scripts/adobe/warp.py XX /tmp/arbeit` (sucht WAVs `Szene-N-…`/`Script-N-…`, gibt Tempo pro Sprechabschnitt aus)
