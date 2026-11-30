@@ -150,8 +150,13 @@ const Slam: React.FC<{ text: string; f0: number }> = ({ text, f0 }) => {
   if (f < 0 || f > 34) return null;
   const s = spring({ frame: f, fps, config: { damping: 9, mass: 0.5 } });
   const raus = f > 26 ? (f - 26) / 8 : 0;
-  const scale = (2.6 - 1.6 * s) * (1 + raus * 0.6);
   const lang = text.length > 6;
+  // Lange Texte umbrechen und so klein setzen, dass das längste Wort in den Inhaltsbereich passt.
+  const laengstesWort = Math.max(...text.split(/\s+/).map((w) => w.length));
+  const umbrechen = lang && text.trim().includes(" ");
+  const start = lang ? 1.2 : 2.6;
+  const scale = (start - (start - 1) * s) * (1 + raus * (lang ? 0.25 : 0.6));
+  const groesse = umbrechen ? Math.min(150, Math.floor((INHALT_BREITE * 0.92) / (laengstesWort * 0.8))) : lang ? 150 : 280;
   return (
     <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'center', opacity: 1 - raus }}>
       <div style={{ position: 'absolute', inset: 0, background: `radial-gradient(circle at 50% 50%, ${FARBEN.hintergrund}EE 0%, ${FARBEN.hintergrund}99 45%, transparent 75%)` }} />
@@ -159,13 +164,16 @@ const Slam: React.FC<{ text: string; f0: number }> = ({ text, f0 }) => {
         style={{
           fontFamily: SCHRIFT,
           fontWeight: 800,
-          fontSize: lang ? 150 : 280,
+          fontSize: groesse,
           letterSpacing: -2,
+          lineHeight: 1.02,
+          textAlign: 'center',
+          maxWidth: umbrechen ? INHALT_BREITE * 0.75 : undefined,
           color: FARBEN.highlight,
           textShadow: `0 10px 0 ${FARBEN.flaeche}, 0 0 60px rgba(250, 204, 21, 0.45)`,
           transform: `scale(${scale}) rotate(${(1 - s) * -6}deg)`,
           marginRight: RAND.rechts - RAND.links,
-          whiteSpace: 'nowrap',
+          whiteSpace: umbrechen ? 'normal' : 'nowrap',
         }}
       >
         {text}

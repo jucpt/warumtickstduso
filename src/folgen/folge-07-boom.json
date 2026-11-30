@@ -148,7 +148,7 @@
         {
           "art": "slam",
           "wort": "Mehrheit",
-          "text": "MIT 4: FAST ALLE"
+          "text": "FAST ALLE!"
         }
       ]
     },
@@ -178,16 +178,15 @@
     },
     {
       "typ": "merke",
-      "titel": "Ein Entwicklungsschritt, kein Charakterfehler.",
-      "highlight": "Entwicklungsschritt",
+      "titel": "Ein Schritt, kein Fehler.",
+      "highlight": "Schritt",
       "grafik": "herz",
       "sprechtext": "Merk dir: Lügen ist ein Entwicklungsschritt, kein Charakterfehler. Harte Strafen machen Kinder oft nicht ehrlicher, sondern zu besseren Lügnern. Was hilft: die Wahrheit loben, auch wenn sie unbequem ist.",
       "dauer": 11.8,
       "effekte": [
         {
-          "art": "chip",
-          "wort": "Entwicklungsschritt",
-          "text": "ganz normal"
+          "art": "einschlag",
+          "wort": "Entwicklungsschritt"
         },
         {
           "art": "einschlag",
@@ -197,7 +196,8 @@
           "art": "blitz",
           "wort": "loben"
         }
-      ]
+      ],
+      "betonung": "Entwicklungsschritt"
     },
     {
       "typ": "outro",
