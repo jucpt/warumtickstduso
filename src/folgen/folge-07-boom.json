@@ -1,0 +1,216 @@
+{
+  "nummer": 7,
+  "thema": "Warum Kinder lügen: ein Entwicklungsschritt",
+  "variante": "boom",
+  "boom": true,
+  "szenen": [
+    {
+      "typ": "hook",
+      "titel": "Lügt DEIN Kind?",
+      "highlight": "DEIN Kind",
+      "grafik": "sprechblase",
+      "sprechtext": "Dein Kind lügt? Das ist ein gutes Zeichen.",
+      "dauer": 3.7,
+      "effekte": [
+        {
+          "art": "glitch",
+          "bei": 0
+        },
+        {
+          "art": "wackeln",
+          "wort": "lügt"
+        },
+        {
+          "art": "freeze",
+          "wort": "Das",
+          "bis": "Zeichen"
+        },
+        {
+          "art": "slam",
+          "wort": "Zeichen",
+          "text": "GUT?!"
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Jeder denkt etwas anderes",
+      "highlight": "anderes",
+      "grafik": "koepfe",
+      "momente": [
+        "deinem",
+        "meinem"
+      ],
+      "sprechtext": "Um zu lügen, muss dein Kind etwas Großes verstehen: In deinem Kopf sind andere Gedanken als in meinem.",
+      "betonung": "andere",
+      "dauer": 7.5,
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "deinem",
+          "text": "Dein Kopf"
+        },
+        {
+          "art": "chip",
+          "wort": "meinem",
+          "text": "Mein Kopf"
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Theory of Mind",
+      "highlight": "Theory of Mind",
+      "grafik": "koepfe",
+      "fortsetzung": true,
+      "momente": [
+        "Du",
+        "weiß",
+        "Mind"
+      ],
+      "sprechtext": "Du weißt nicht automatisch, was ich weiß. Psychologen nennen das Theory of Mind. Sie entwickelt sich meist um das vierte Lebensjahr.",
+      "dauer": 8.7,
+      "effekte": [
+        {
+          "art": "slam",
+          "wort": "Theory",
+          "text": "THEORY OF MIND"
+        },
+        {
+          "art": "chip",
+          "wort": "vierte",
+          "text": "ca. 4 Jahre"
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Schwerstarbeit fürs Gehirn",
+      "highlight": "Schwerstarbeit",
+      "grafik": "gehirn-vorne",
+      "sprechtext": "Dazu kommt: Dein Kind muss die Wahrheit im Kopf behalten, sie zurückhalten und gleichzeitig eine andere Geschichte erzählen. Das ist Schwerstarbeit für das Stirnhirn, die Bremse aus meinem Video zu Wutanfällen.",
+      "dauer": 12.5,
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "behalten",
+          "text": "behalten"
+        },
+        {
+          "art": "chip",
+          "wort": "zurückhalten",
+          "text": "zurückhalten"
+        },
+        {
+          "art": "chip",
+          "wort": "erzählen",
+          "text": "erfinden"
+        },
+        {
+          "art": "einschlag",
+          "wort": "Schwerstarbeit"
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Nicht hinschauen!",
+      "highlight": "hinschauen",
+      "grafik": "gucken",
+      "momente": [
+        "heimlich"
+      ],
+      "betonung": "schauen",
+      "sprechtext": "In Studien sollten Kinder allein im Raum nicht zu einem Spielzeug schauen. Die meisten schauten heimlich hin.",
+      "dauer": 7.1,
+      "effekte": [
+        {
+          "art": "blitz",
+          "wort": "heimlich"
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Mit vier tun es fast alle",
+      "highlight": "fast alle",
+      "grafik": "sprechblase",
+      "fortsetzung": true,
+      "betonung": "Mehrheit",
+      "sprechtext": "Gefragt, ob sie geguckt haben, sagten schon viele Dreijährige Nein. Mit vier Jahren war es die große Mehrheit.",
+      "dauer": 7.5,
+      "effekte": [
+        {
+          "art": "stempel",
+          "wort": "Nein",
+          "text": "NEIN!"
+        },
+        {
+          "art": "slam",
+          "wort": "Mehrheit",
+          "text": "MIT 4: FAST ALLE"
+        }
+      ]
+    },
+    {
+      "typ": "beispiel",
+      "titel": "Krümel im Gesicht: „Ich war's nicht!“",
+      "highlight": "Ich war's nicht!",
+      "grafik": "keks",
+      "momente": [
+        "Kekse",
+        "Krümel"
+      ],
+      "sprechtext": "Die Kekse sind weg, dein Kind hat Krümel im Gesicht und sagt: Ich war's nicht. Statt zu schimpfen, versuch mal: Ich sehe die Krümel. Wenn du mir die Wahrheit sagst, bin ich nicht sauer.",
+      "betonung": "war's",
+      "dauer": 13.7,
+      "effekte": [
+        {
+          "art": "wackeln",
+          "wort": "Krümel"
+        },
+        {
+          "art": "chip",
+          "wort": "sauer",
+          "text": "Wahrheit = sicher"
+        }
+      ]
+    },
+    {
+      "typ": "merke",
+      "titel": "Ein Entwicklungsschritt, kein Charakterfehler.",
+      "highlight": "Entwicklungsschritt",
+      "grafik": "herz",
+      "sprechtext": "Merk dir: Lügen ist ein Entwicklungsschritt, kein Charakterfehler. Harte Strafen machen Kinder oft nicht ehrlicher, sondern zu besseren Lügnern. Was hilft: die Wahrheit loben, auch wenn sie unbequem ist.",
+      "dauer": 11.8,
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "Entwicklungsschritt",
+          "text": "ganz normal"
+        },
+        {
+          "art": "einschlag",
+          "wort": "Lügnern"
+        },
+        {
+          "art": "blitz",
+          "wort": "loben"
+        }
+      ]
+    },
+    {
+      "typ": "outro",
+      "titel": "Deine lustigste Kinder-Ausrede?",
+      "highlight": "Deine",
+      "sprechtext": "Was war die lustigste Ausrede, die du von einem Kind gehört hast? Schreib es in die Kommentare und folg mir für mehr.",
+      "dauer": 9.1,
+      "effekte": [
+        {
+          "art": "einschlag",
+          "wort": "Kommentare"
+        }
+      ]
+    }
+  ]
+}

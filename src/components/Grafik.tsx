@@ -1117,6 +1117,130 @@ const Wegweiser: React.FC<GrafikProps> = ({ groesse, szene, versatz = 0 }) => {
   );
 };
 
+
+// Zwei Köpfe im Profil, die sich anschauen. Über jedem eine Gedankenblase mit einem ANDEREN Symbol
+// (links Kreis, rechts Raute): Jeder denkt etwas anderes. Ereignis 1 (z. B. „deinem“): linke Blase poppt,
+// Ereignis 2 (z. B. „meinem“): rechte Blase poppt, Ereignis 3 (z. B. „Mind“): ein gelber Lichtpunkt
+// wandert von Kopf zu Kopf, eine gestrichelte Verbindung bleibt und fließt weiter.
+const KOPF_LINKS = 'M44 176 V150 C30 146 26 128 30 112 C34 90 50 76 70 76 C90 76 102 90 102 106 L112 120 L102 124 C104 136 98 146 86 148 V176';
+const Koepfe: React.FC<GrafikProps> = ({ groesse, szene, versatz = 0 }) => {
+  const { t } = useZeit();
+  const p = useZeichnen(1.1);
+  const tL = ereignis(szene, versatz, 0, 'deinem') ?? 1.3;
+  const tR = ereignis(szene, versatz, 1, 'meinem') ?? 1.9;
+  const tV = ereignis(szene, versatz, 2, 'Mind', 'weiß');
+  const blaseL = ab(t, tL, 0.35);
+  const blaseR = ab(t, tR, 0.35);
+  const popL = ausschlag(t, tL, 0.6);
+  const popR = ausschlag(t, tR, 0.6);
+  const verb = ab(t, tV, 0.5);
+  const reise = tV === null || t < tV ? 0 : ((t - tV) / 1.4) % 1;
+  const blase = (cx: number, cy: number, auf: number, pop: number, phase: number, symbol: React.ReactNode) => {
+    const y = cy + Math.sin(t * 2 + phase) * 4;
+    const s = auf * (1 + 0.15 * pop);
+    return (
+      <g transform={`translate(${cx} ${y}) scale(${s}) translate(${-cx} ${-y})`} opacity={auf}>
+        <circle cx={cx - 18} cy={y + 34} r={5} stroke={FARBEN.neben} strokeWidth={4} />
+        <circle cx={cx - 8} cy={y + 24} r={7} stroke={FARBEN.neben} strokeWidth={4} />
+        <ellipse cx={cx} cy={y} rx={30} ry={20} stroke={FARBEN.neben} strokeWidth={5} />
+        {symbol}
+      </g>
+    );
+  };
+  const yL = 34 + Math.sin(t * 2) * 4;
+  const yR = 34 + Math.sin(t * 2 + 1.7) * 4;
+  return (
+    <SVG groesse={groesse}>
+      {/* Köpfe */}
+      <g transform="translate(-16 0)">
+        <path d={KOPF_LINKS} stroke={FARBEN.neben} strokeWidth={6} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} />
+      </g>
+      <g transform="translate(216 0) scale(-1 1)">
+        <path d={KOPF_LINKS} stroke={FARBEN.neben} strokeWidth={6} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} />
+      </g>
+      <circle cx={66} cy={100 + Math.sin(t * 3) * 0.8} r={4} fill={FARBEN.neben} opacity={p} />
+      <circle cx={134} cy={100 + Math.sin(t * 3 + 1) * 0.8} r={4} fill={FARBEN.neben} opacity={p} />
+      {/* Gedanken: links Kreis, rechts Raute */}
+      {blase(40, 34, blaseL, popL, 0, <circle cx={40} cy={yL} r={8 + 1.5 * Math.sin(t * 4)} fill={FARBEN.akzent} />)}
+      {blase(160, 34, blaseR, popR, 1.7, (
+        <path d={`M160 ${yR - 10} L170 ${yR} L160 ${yR + 10} L150 ${yR} Z`} fill={FARBEN.akzent} transform={`rotate(${Math.sin(t * 3) * 10} 160 ${yR})`} />
+      ))}
+      {/* Verbindung: Ich verstehe, dass du anders denkst */}
+      {verb > 0 ? (
+        <>
+          <path d="M72 84 Q100 58 128 84" stroke={FARBEN.akzent} strokeWidth={4} strokeDasharray="6 9" strokeDashoffset={-t * 25} opacity={verb} />
+          {(() => {
+            const u = reise;
+            const x = 72 + 56 * u;
+            const y = (1 - u) * (1 - u) * 84 + 2 * (1 - u) * u * 58 + u * u * 84;
+            return (
+              <>
+                <circle cx={x} cy={y} r={11} fill={FARBEN.highlight} opacity={0.25 * verb} />
+                <circle cx={x} cy={y} r={5} fill={FARBEN.highlight} opacity={verb} />
+              </>
+            );
+          })()}
+        </>
+      ) : null}
+    </SVG>
+  );
+};
+
+// Heimlich gucken: Kind dreht dem Spielzeug (Geschenk-Kiste mit Stern) den Rücken zu.
+// Die Augen wandern immer wieder unruhig. Ereignis 1 (z. B. „heimlich“): Kopf und Augen schnellen
+// zum Spielzeug, der Stern blitzt gelb auf, danach schielt das Kind immer wieder rüber.
+const Gucken: React.FC<GrafikProps> = ({ groesse, szene, versatz = 0 }) => {
+  const { t } = useZeit();
+  const p = useZeichnen(1);
+  const tG = ereignis(szene, versatz, 0, 'heimlich') ?? 1.6;
+  const guck = ab(t, tG, 0.18);
+  const blitz = ausschlag(t, tG, 0.8);
+  // vor dem Gucken: Augen nach links, leicht unruhig; danach: immer wieder kurz zurück
+  const unruhe = Math.sin(t * 2.6) * 2.5;
+  const nachher = guck > 0 ? 0.75 + 0.25 * Math.max(0, Math.sin((t - tG) * 2.2)) : 0;
+  const blick = (1 - guck) * (-7 + unruhe) + guck * (-7 + 14 * nachher);
+  const kopfDreh = -6 + 14 * guck * nachher;
+  const blinzeln = (t % 3.1) > 3.0 ? 0.2 : 1;
+  const stern = (cx: number, cy: number, r: number) => {
+    const pts = Array.from({ length: 10 }, (_, i) => {
+      const a = (Math.PI / 5) * i - Math.PI / 2;
+      const rr = i % 2 === 0 ? r : r * 0.45;
+      return `${(cx + rr * Math.cos(a)).toFixed(1)},${(cy + rr * Math.sin(a)).toFixed(1)}`;
+    });
+    return pts.join(' ');
+  };
+  const sternDreh = t * 20;
+  return (
+    <SVG groesse={groesse}>
+      <line x1="16" y1="178" x2="184" y2="178" stroke={FARBEN.neben} strokeWidth={5} opacity={0.5 * p} />
+      {/* Spielzeug-Kiste rechts */}
+      <g opacity={p}>
+        <rect x="128" y="126" width="48" height="52" rx="4" stroke={FARBEN.neben} strokeWidth={6} />
+        <line x1="152" y1="126" x2="152" y2="178" stroke={FARBEN.akzent} strokeWidth={5} />
+        <circle cx="152" cy="102" r={18 + 8 * blitz} fill={FARBEN.highlight} opacity={0.15 + 0.35 * blitz} />
+        <polygon points={stern(152, 102, 16 + 5 * blitz)} fill={guck > 0 ? FARBEN.highlight : FARBEN.akzent} transform={`rotate(${sternDreh} 152 102)`} />
+      </g>
+      {/* Kind links, Körper dem Betrachter zugewandt, Kopf dreht sich */}
+      <path d="M44 178 C44 144 56 130 76 130 C96 130 108 144 108 178" stroke={FARBEN.neben} strokeWidth={6} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} />
+      <g transform={`rotate(${kopfDreh} 76 118)`} opacity={p}>
+        <circle cx="76" cy="92" r="28" stroke={FARBEN.neben} strokeWidth={6} />
+        <ellipse cx={66 + blick} cy="90" rx="4.5" ry={4.5 * blinzeln} fill={FARBEN.text} />
+        <ellipse cx={86 + blick} cy="90" rx="4.5" ry={4.5 * blinzeln} fill={FARBEN.text} />
+        <path d={`M${68 + blick * 0.4} 106 Q${76 + blick * 0.4} ${110 - 4 * guck} ${84 + blick * 0.4} 106`} stroke={FARBEN.neben} strokeWidth={4} />
+      </g>
+      {/* „erwischt“-Striche beim Gucken */}
+      {blitz > 0
+        ? [-35, 0, 35].map((w) => {
+            const a = (w * Math.PI) / 180;
+            return (
+              <line key={w} x1={112 + Math.sin(a) * 6} y1={66 - Math.cos(a) * 6} x2={112 + Math.sin(a) * (6 + 14 * blitz)} y2={66 - Math.cos(a) * (6 + 14 * blitz)} stroke={FARBEN.highlight} strokeWidth={4} opacity={blitz} />
+            );
+          })
+        : null}
+    </SVG>
+  );
+};
+
 export const Grafik: React.FC<{ name?: GrafikName; groesse?: number; szene?: Szene; versatz?: number }> = ({
   name = 'keine',
   groesse = 520,
@@ -1175,6 +1299,10 @@ export const Grafik: React.FC<{ name?: GrafikName; groesse?: number; szene?: Sze
         return <Teller groesse={groesse} szene={szene} versatz={versatz} />;
       case 'wegweiser':
         return <Wegweiser groesse={groesse} szene={szene} versatz={versatz} />;
+      case 'koepfe':
+        return <Koepfe groesse={groesse} szene={szene} versatz={versatz} />;
+      case 'gucken':
+        return <Gucken groesse={groesse} szene={szene} versatz={versatz} />;
       default:
         return null;
     }

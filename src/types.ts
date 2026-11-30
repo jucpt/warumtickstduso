@@ -22,6 +22,8 @@ export type GrafikName =
   | 'waage'
   | 'teller'
   | 'wegweiser'
+  | 'koepfe'
+  | 'gucken'
   | 'keine';
 
 export type SzenenTyp = 'hook' | 'schritt' | 'beispiel' | 'merke' | 'outro';
