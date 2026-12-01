@@ -1241,6 +1241,71 @@ const Gucken: React.FC<GrafikProps> = ({ groesse, szene, versatz = 0 }) => {
   );
 };
 
+// Gebüsch: Busch wiegt sich leicht im Wind. Ereignis 1 (z. B. „Rascheln“): der Busch zuckt,
+// Rascheln-Striche fliegen raus. Ereignis 2 (z. B. „Warnsignale“): zwei gelbe Augen leuchten im Busch,
+// Alarm-Strahlen pulsieren danach weiter.
+const Gebuesch: React.FC<GrafikProps> = ({ groesse, szene, versatz = 0 }) => {
+  const { t } = useZeit();
+  const p = useZeichnen(1.1);
+  const tR = ereignis(szene, versatz, 0, 'Rascheln', 'Gefahr');
+  const tA = ereignis(szene, versatz, 1, 'Warnsignale');
+  const rascheln = ausschlag(t, tR, 0.9);
+  const augen = ab(t, tA, 0.25);
+  const alarm = tA !== null && t >= tA ? 0.55 + 0.45 * Math.abs(Math.sin((t - tA) * 4)) : 0;
+  const wiegen = Math.sin(t * 1.6) * 2 + zucken(t, tR, 7);
+  const blinzeln = (t % 2.7) > 2.6 ? 0.15 : 1;
+  const BUSCH = 'M30 170 C18 150 26 124 50 122 C46 96 72 80 92 92 C100 66 136 66 144 92 C166 84 186 104 176 126 C192 136 188 164 170 170 Z';
+  return (
+    <SVG groesse={groesse}>
+      <line x1="14" y1="172" x2="186" y2="172" stroke={FARBEN.neben} strokeWidth={5} opacity={0.5 * p} />
+      <g transform={`rotate(${wiegen} 100 170)`}>
+        <path d={BUSCH} stroke={FARBEN.akzent} strokeWidth={7} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} />
+        {/* Blätter, die leicht flattern */}
+        <g opacity={p} stroke={FARBEN.neben} strokeWidth={3.5}>
+          {[[52, 146, -30], [70, 108, -15], [118, 86, 10], [158, 116, 30], [150, 152, 20], [44, 132, -40]].map(([x, y, w], i) => (
+            <g key={i} transform={`rotate(${w + Math.sin(t * 3 + i) * 8 + rascheln * 20 * (i % 2 ? 1 : -1)} ${x} ${y})`}>
+              <path d={`M${x} ${y} q7 -11 0 -22 q-7 11 0 22 Z`} />
+              <line x1={x} y1={y} x2={x} y2={y - 16} />
+            </g>
+          ))}
+        </g>
+        {augen > 0 ? (
+          <g opacity={augen}>
+            <circle cx="86" cy="134" r={16} fill={FARBEN.highlight} opacity={0.18 * alarm} />
+            <circle cx="116" cy="134" r={16} fill={FARBEN.highlight} opacity={0.18 * alarm} />
+            <ellipse cx="86" cy="134" rx="7" ry={7 * blinzeln * augen} fill={FARBEN.highlight} />
+            <ellipse cx="116" cy="134" rx="7" ry={7 * blinzeln * augen} fill={FARBEN.highlight} />
+          </g>
+        ) : null}
+      </g>
+      {/* Rascheln-Striche */}
+      {rascheln > 0
+        ? [[-1, 40], [-1, 10], [1, 40], [1, 10]].map(([seite, h], i) => (
+            <line
+              key={i}
+              x1={100 + seite * (86 + 6)}
+              y1={110 + h}
+              x2={100 + seite * (86 + 6 + 18 * rascheln)}
+              y2={110 + h - 6 * rascheln}
+              stroke={FARBEN.neben}
+              strokeWidth={4}
+              opacity={rascheln}
+            />
+          ))
+        : null}
+      {/* Alarm-Strahlen über dem Busch */}
+      {alarm > 0
+        ? [-40, -14, 14, 40].map((w) => {
+            const a = (w * Math.PI) / 180;
+            return (
+              <line key={w} x1={100 + Math.sin(a) * 76} y1={96 - Math.cos(a) * 76} x2={100 + Math.sin(a) * (76 + 16 * alarm)} y2={96 - Math.cos(a) * (76 + 16 * alarm)} stroke={FARBEN.highlight} strokeWidth={5} opacity={alarm} />
+            );
+          })
+        : null}
+    </SVG>
+  );
+};
+
 export const Grafik: React.FC<{ name?: GrafikName; groesse?: number; szene?: Szene; versatz?: number }> = ({
   name = 'keine',
   groesse = 520,
@@ -1303,6 +1368,8 @@ export const Grafik: React.FC<{ name?: GrafikName; groesse?: number; szene?: Sze
         return <Koepfe groesse={groesse} szene={szene} versatz={versatz} />;
       case 'gucken':
         return <Gucken groesse={groesse} szene={szene} versatz={versatz} />;
+      case 'gebuesch':
+        return <Gebuesch groesse={groesse} szene={szene} versatz={versatz} />;
       default:
         return null;
     }

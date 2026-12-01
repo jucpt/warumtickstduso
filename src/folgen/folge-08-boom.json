@@ -1,0 +1,1274 @@
+{
+  "nummer": 8,
+  "thema": "Negativitätsverzerrung: Warum ein fieser Kommentar mehr wiegt als hundert nette",
+  "variante": "boom",
+  "boom": true,
+  "szenen": [
+    {
+      "typ": "hook",
+      "titel": "Ein Kommentar ruiniert DEINEN Tag?",
+      "highlight": "DEINEN Tag",
+      "grafik": "sprechblase",
+      "sprechtext": "Ein fieser Kommentar ruiniert deinen ganzen Tag?",
+      "dauer": 3.36,
+      "effekte": [
+        {
+          "art": "glitch",
+          "bei": 0
+        },
+        {
+          "art": "wackeln",
+          "wort": "fieser"
+        },
+        {
+          "art": "slam",
+          "wort": "ruiniert",
+          "text": "AUTSCH!"
+        }
+      ],
+      "audio": "audio/folge-08/szene-1.mp3",
+      "woerter": [
+        {
+          "wort": "Ein",
+          "start": 0.15,
+          "ende": 0.4
+        },
+        {
+          "wort": "fieser",
+          "start": 0.4,
+          "ende": 0.79
+        },
+        {
+          "wort": "Kommentar",
+          "start": 0.79,
+          "ende": 1.31
+        },
+        {
+          "wort": "ruiniert",
+          "start": 1.31,
+          "ende": 1.79
+        },
+        {
+          "wort": "deinen",
+          "start": 1.79,
+          "ende": 2.18
+        },
+        {
+          "wort": "ganzen",
+          "start": 2.18,
+          "ende": 2.57
+        },
+        {
+          "wort": "Tag?",
+          "start": 2.57,
+          "ende": 2.82
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Dein Gehirn ist schuld",
+      "highlight": "Gehirn",
+      "grafik": "gehirn",
+      "sprechtext": "Das liegt nicht an dir, sondern an deinem Gehirn. Psychologen nennen das Negativitätsverzerrung.",
+      "dauer": 5.9,
+      "effekte": [
+        {
+          "art": "einschlag",
+          "wort": "Gehirn"
+        },
+        {
+          "art": "chip",
+          "wort": "Negativitätsverzerrung",
+          "text": "Negativity Bias"
+        }
+      ],
+      "audio": "audio/folge-08/boom/szene-2a.mp3",
+      "woerter": [
+        {
+          "wort": "Das",
+          "start": 0.15,
+          "ende": 0.32
+        },
+        {
+          "wort": "liegt",
+          "start": 0.32,
+          "ende": 0.55
+        },
+        {
+          "wort": "nicht",
+          "start": 0.55,
+          "ende": 0.79
+        },
+        {
+          "wort": "an",
+          "start": 0.79,
+          "ende": 0.93
+        },
+        {
+          "wort": "dir,",
+          "start": 0.93,
+          "ende": 1.1
+        },
+        {
+          "wort": "sondern",
+          "start": 1.41,
+          "ende": 1.86
+        },
+        {
+          "wort": "an",
+          "start": 1.86,
+          "ende": 2.08
+        },
+        {
+          "wort": "deinem",
+          "start": 2.08,
+          "ende": 2.48
+        },
+        {
+          "wort": "Gehirn.",
+          "start": 2.86,
+          "ende": 3.21
+        },
+        {
+          "wort": "Psychologen",
+          "start": 3.21,
+          "ende": 3.77
+        },
+        {
+          "wort": "nennen",
+          "start": 3.77,
+          "ende": 4.12
+        },
+        {
+          "wort": "das",
+          "start": 4.12,
+          "ende": 4.35
+        },
+        {
+          "wort": "Negativitätsverzerrung.",
+          "start": 4.35,
+          "ende": 5.36
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Schlechtes wiegt schwerer",
+      "highlight": "schwerer",
+      "grafik": "waage",
+      "fortsetzung": true,
+      "momente": [
+        "Schlechtes",
+        "Gutes"
+      ],
+      "betonung": "stärker",
+      "sprechtext": "Schlechtes wirkt stärker als Gutes: Wir bemerken es schneller, denken länger darüber nach und erinnern uns besser daran.",
+      "dauer": 6.97,
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "schneller",
+          "text": "schneller"
+        },
+        {
+          "art": "chip",
+          "wort": "länger",
+          "text": "länger"
+        },
+        {
+          "art": "chip",
+          "wort": "besser",
+          "text": "besser"
+        }
+      ],
+      "audio": "audio/folge-08/boom/szene-2b.mp3",
+      "woerter": [
+        {
+          "wort": "Schlechtes",
+          "start": 0.15,
+          "ende": 0.68
+        },
+        {
+          "wort": "wirkt",
+          "start": 0.68,
+          "ende": 0.99
+        },
+        {
+          "wort": "stärker",
+          "start": 0.99,
+          "ende": 1.39
+        },
+        {
+          "wort": "als",
+          "start": 1.39,
+          "ende": 1.62
+        },
+        {
+          "wort": "Gutes:",
+          "start": 1.62,
+          "ende": 1.94
+        },
+        {
+          "wort": "Wir",
+          "start": 2.32,
+          "ende": 2.5
+        },
+        {
+          "wort": "bemerken",
+          "start": 2.5,
+          "ende": 2.85
+        },
+        {
+          "wort": "es",
+          "start": 2.85,
+          "ende": 3.0
+        },
+        {
+          "wort": "schneller,",
+          "start": 3.0,
+          "ende": 3.38
+        },
+        {
+          "wort": "denken",
+          "start": 3.7,
+          "ende": 3.98
+        },
+        {
+          "wort": "länger",
+          "start": 3.98,
+          "ende": 4.27
+        },
+        {
+          "wort": "darüber",
+          "start": 4.27,
+          "ende": 4.58
+        },
+        {
+          "wort": "nach",
+          "start": 4.58,
+          "ende": 4.8
+        },
+        {
+          "wort": "und",
+          "start": 5.07,
+          "ende": 5.27
+        },
+        {
+          "wort": "erinnern",
+          "start": 5.27,
+          "ende": 5.65
+        },
+        {
+          "wort": "uns",
+          "start": 5.65,
+          "ende": 5.85
+        },
+        {
+          "wort": "besser",
+          "start": 5.85,
+          "ende": 6.16
+        },
+        {
+          "wort": "daran.",
+          "start": 6.16,
+          "ende": 6.43
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Gefahr geht vor",
+      "highlight": "Gefahr",
+      "grafik": "gebuesch",
+      "momente": [
+        "Gefahr"
+      ],
+      "sprechtext": "Eine gängige Erklärung: Für unsere Vorfahren war es wichtiger, eine Gefahr zu bemerken als eine schöne Blume.",
+      "dauer": 6.58,
+      "effekte": [
+        {
+          "art": "blitz",
+          "wort": "Gefahr"
+        }
+      ],
+      "audio": "audio/folge-08/boom/szene-3a.mp3",
+      "woerter": [
+        {
+          "wort": "Eine",
+          "start": 0.15,
+          "ende": 0.43
+        },
+        {
+          "wort": "gängige",
+          "start": 0.43,
+          "ende": 0.84
+        },
+        {
+          "wort": "Erklärung:",
+          "start": 0.84,
+          "ende": 1.33
+        },
+        {
+          "wort": "Für",
+          "start": 1.71,
+          "ende": 1.92
+        },
+        {
+          "wort": "unsere",
+          "start": 1.92,
+          "ende": 2.24
+        },
+        {
+          "wort": "Vorfahren",
+          "start": 2.24,
+          "ende": 2.67
+        },
+        {
+          "wort": "war",
+          "start": 2.67,
+          "ende": 2.88
+        },
+        {
+          "wort": "es",
+          "start": 2.88,
+          "ende": 3.05
+        },
+        {
+          "wort": "wichtiger,",
+          "start": 3.05,
+          "ende": 3.48
+        },
+        {
+          "wort": "eine",
+          "start": 3.48,
+          "ende": 3.72
+        },
+        {
+          "wort": "Gefahr",
+          "start": 3.72,
+          "ende": 4.05
+        },
+        {
+          "wort": "zu",
+          "start": 4.05,
+          "ende": 4.21
+        },
+        {
+          "wort": "bemerken",
+          "start": 4.21,
+          "ende": 4.61
+        },
+        {
+          "wort": "als",
+          "start": 4.94,
+          "ende": 5.16
+        },
+        {
+          "wort": "eine",
+          "start": 5.16,
+          "ende": 5.41
+        },
+        {
+          "wort": "schöne",
+          "start": 5.41,
+          "ende": 5.75
+        },
+        {
+          "wort": "Blume.",
+          "start": 5.75,
+          "ende": 6.04
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Alarm im Kopf",
+      "highlight": "Alarm",
+      "grafik": "gebuesch",
+      "fortsetzung": true,
+      "momente": [
+        "Rascheln",
+        "Warnsignale"
+      ],
+      "betonung": "Warnsignale",
+      "sprechtext": "Wer das Rascheln im Gebüsch überhört hat, hatte ein Problem. Dein Gehirn ist bis heute auf Warnsignale eingestellt, auch wenn die Gefahr nur ein Kommentar ist.",
+      "dauer": 8.59,
+      "effekte": [
+        {
+          "art": "wackeln",
+          "wort": "Rascheln"
+        },
+        {
+          "art": "stempel",
+          "wort": "Kommentar",
+          "text": "ALARM!"
+        }
+      ],
+      "audio": "audio/folge-08/boom/szene-3b.mp3",
+      "woerter": [
+        {
+          "wort": "Wer",
+          "start": 0.15,
+          "ende": 0.33
+        },
+        {
+          "wort": "das",
+          "start": 0.33,
+          "ende": 0.5
+        },
+        {
+          "wort": "Rascheln",
+          "start": 0.5,
+          "ende": 0.84
+        },
+        {
+          "wort": "im",
+          "start": 0.84,
+          "ende": 0.99
+        },
+        {
+          "wort": "Gebüsch",
+          "start": 0.99,
+          "ende": 1.29
+        },
+        {
+          "wort": "überhört",
+          "start": 1.29,
+          "ende": 1.63
+        },
+        {
+          "wort": "hat,",
+          "start": 1.63,
+          "ende": 1.81
+        },
+        {
+          "wort": "hatte",
+          "start": 2.19,
+          "ende": 2.47
+        },
+        {
+          "wort": "ein",
+          "start": 2.47,
+          "ende": 2.68
+        },
+        {
+          "wort": "Problem.",
+          "start": 2.68,
+          "ende": 3.03
+        },
+        {
+          "wort": "Dein",
+          "start": 3.41,
+          "ende": 3.64
+        },
+        {
+          "wort": "Gehirn",
+          "start": 3.64,
+          "ende": 3.95
+        },
+        {
+          "wort": "ist",
+          "start": 3.95,
+          "ende": 4.14
+        },
+        {
+          "wort": "bis",
+          "start": 4.14,
+          "ende": 4.34
+        },
+        {
+          "wort": "heute",
+          "start": 4.34,
+          "ende": 4.61
+        },
+        {
+          "wort": "auf",
+          "start": 4.61,
+          "ende": 4.8
+        },
+        {
+          "wort": "Warnsignale",
+          "start": 4.8,
+          "ende": 5.29
+        },
+        {
+          "wort": "eingestellt,",
+          "start": 5.29,
+          "ende": 5.77
+        },
+        {
+          "wort": "auch",
+          "start": 6.15,
+          "ende": 6.37
+        },
+        {
+          "wort": "wenn",
+          "start": 6.37,
+          "ende": 6.6
+        },
+        {
+          "wort": "die",
+          "start": 6.6,
+          "ende": 6.79
+        },
+        {
+          "wort": "Gefahr",
+          "start": 6.79,
+          "ende": 7.08
+        },
+        {
+          "wort": "nur",
+          "start": 7.08,
+          "ende": 7.27
+        },
+        {
+          "wort": "ein",
+          "start": 7.27,
+          "ende": 7.46
+        },
+        {
+          "wort": "Kommentar",
+          "start": 7.46,
+          "ende": 7.85
+        },
+        {
+          "wort": "ist.",
+          "start": 7.85,
+          "ende": 8.04
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Die 5-zu-1-Regel",
+      "highlight": "5-zu-1",
+      "grafik": "zusammen",
+      "momente": [
+        "Paarforschung",
+        "negativen",
+        "fünf"
+      ],
+      "betonung": "fünf",
+      "sprechtext": "Wie stark der Effekt ist, zeigt die Paarforschung: Bei stabilen Paaren kommen im Streit auf einen negativen Moment etwa fünf positive.",
+      "dauer": 8.33,
+      "effekte": [
+        {
+          "art": "slam",
+          "wort": "fünf",
+          "text": "5 : 1"
+        }
+      ],
+      "audio": "audio/folge-08/boom/szene-4a.mp3",
+      "woerter": [
+        {
+          "wort": "Wie",
+          "start": 0.15,
+          "ende": 0.38
+        },
+        {
+          "wort": "stark",
+          "start": 0.38,
+          "ende": 0.68
+        },
+        {
+          "wort": "der",
+          "start": 0.68,
+          "ende": 0.91
+        },
+        {
+          "wort": "Effekt",
+          "start": 0.91,
+          "ende": 1.26
+        },
+        {
+          "wort": "ist,",
+          "start": 1.26,
+          "ende": 1.49
+        },
+        {
+          "wort": "zeigt",
+          "start": 1.49,
+          "ende": 1.8
+        },
+        {
+          "wort": "die",
+          "start": 1.8,
+          "ende": 2.02
+        },
+        {
+          "wort": "Paarforschung:",
+          "start": 2.02,
+          "ende": 2.66
+        },
+        {
+          "wort": "Bei",
+          "start": 3.04,
+          "ende": 3.26
+        },
+        {
+          "wort": "stabilen",
+          "start": 3.26,
+          "ende": 3.67
+        },
+        {
+          "wort": "Paaren",
+          "start": 3.67,
+          "ende": 4.0
+        },
+        {
+          "wort": "kommen",
+          "start": 4.25,
+          "ende": 4.63
+        },
+        {
+          "wort": "im",
+          "start": 4.63,
+          "ende": 4.84
+        },
+        {
+          "wort": "Streit",
+          "start": 4.84,
+          "ende": 5.22
+        },
+        {
+          "wort": "auf",
+          "start": 5.22,
+          "ende": 5.47
+        },
+        {
+          "wort": "einen",
+          "start": 5.47,
+          "ende": 5.81
+        },
+        {
+          "wort": "negativen",
+          "start": 5.81,
+          "ende": 6.33
+        },
+        {
+          "wort": "Moment",
+          "start": 6.33,
+          "ende": 6.72
+        },
+        {
+          "wort": "etwa",
+          "start": 6.72,
+          "ende": 7.01
+        },
+        {
+          "wort": "fünf",
+          "start": 7.01,
+          "ende": 7.3
+        },
+        {
+          "wort": "positive.",
+          "start": 7.3,
+          "ende": 7.78
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Ein Lob reicht nicht",
+      "highlight": "reicht nicht",
+      "grafik": "waage",
+      "fortsetzung": true,
+      "momente": [
+        "Kritik",
+        "Gutes"
+      ],
+      "betonung": "nicht",
+      "sprechtext": "Ein Lob gleicht eine Kritik also nicht aus. Es braucht deutlich mehr Gutes.",
+      "dauer": 4.49,
+      "effekte": [
+        {
+          "art": "einschlag",
+          "wort": "deutlich"
+        }
+      ],
+      "audio": "audio/folge-08/boom/szene-4b.mp3",
+      "woerter": [
+        {
+          "wort": "Ein",
+          "start": 0.15,
+          "ende": 0.35
+        },
+        {
+          "wort": "Lob",
+          "start": 0.35,
+          "ende": 0.56
+        },
+        {
+          "wort": "gleicht",
+          "start": 0.56,
+          "ende": 0.91
+        },
+        {
+          "wort": "eine",
+          "start": 0.91,
+          "ende": 1.16
+        },
+        {
+          "wort": "Kritik",
+          "start": 1.16,
+          "ende": 1.47
+        },
+        {
+          "wort": "also",
+          "start": 1.47,
+          "ende": 1.72
+        },
+        {
+          "wort": "nicht",
+          "start": 1.72,
+          "ende": 2.0
+        },
+        {
+          "wort": "aus.",
+          "start": 2.0,
+          "ende": 2.2
+        },
+        {
+          "wort": "Es",
+          "start": 2.58,
+          "ende": 2.74
+        },
+        {
+          "wort": "braucht",
+          "start": 2.74,
+          "ende": 3.08
+        },
+        {
+          "wort": "deutlich",
+          "start": 3.08,
+          "ende": 3.46
+        },
+        {
+          "wort": "mehr",
+          "start": 3.46,
+          "ende": 3.69
+        },
+        {
+          "wort": "Gutes.",
+          "start": 3.69,
+          "ende": 3.96
+        }
+      ]
+    },
+    {
+      "typ": "beispiel",
+      "titel": "50 nette, 1 fieser",
+      "highlight": "1 fieser",
+      "grafik": "handy",
+      "betonung": "komisch",
+      "sprechtext": "Du postest ein Foto. Fünfzig nette Kommentare, einer schreibt: Sieht komisch aus. Abends im Bett denkst du nur an diesen einen.",
+      "dauer": 7.99,
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "Fünfzig",
+          "text": "50 × nett"
+        },
+        {
+          "art": "stempel",
+          "wort": "komisch",
+          "text": "AUTSCH"
+        },
+        {
+          "art": "wackeln",
+          "wort": "einen"
+        }
+      ],
+      "audio": "audio/folge-08/boom/szene-5a.mp3",
+      "woerter": [
+        {
+          "wort": "Du",
+          "start": 0.15,
+          "ende": 0.35
+        },
+        {
+          "wort": "postest",
+          "start": 0.35,
+          "ende": 0.78
+        },
+        {
+          "wort": "ein",
+          "start": 0.78,
+          "ende": 1.03
+        },
+        {
+          "wort": "Foto.",
+          "start": 1.03,
+          "ende": 1.32
+        },
+        {
+          "wort": "Fünfzig",
+          "start": 1.62,
+          "ende": 2.05
+        },
+        {
+          "wort": "nette",
+          "start": 2.05,
+          "ende": 2.38
+        },
+        {
+          "wort": "Kommentare,",
+          "start": 2.38,
+          "ende": 2.94
+        },
+        {
+          "wort": "einer",
+          "start": 3.28,
+          "ende": 3.48
+        },
+        {
+          "wort": "schreibt:",
+          "start": 3.48,
+          "ende": 3.77
+        },
+        {
+          "wort": "Sieht",
+          "start": 4.12,
+          "ende": 4.43
+        },
+        {
+          "wort": "komisch",
+          "start": 4.43,
+          "ende": 4.82
+        },
+        {
+          "wort": "aus.",
+          "start": 4.82,
+          "ende": 5.05
+        },
+        {
+          "wort": "Abends",
+          "start": 5.43,
+          "ende": 5.72
+        },
+        {
+          "wort": "im",
+          "start": 5.72,
+          "ende": 5.88
+        },
+        {
+          "wort": "Bett",
+          "start": 5.88,
+          "ende": 6.1
+        },
+        {
+          "wort": "denkst",
+          "start": 6.1,
+          "ende": 6.4
+        },
+        {
+          "wort": "du",
+          "start": 6.4,
+          "ende": 6.55
+        },
+        {
+          "wort": "nur",
+          "start": 6.55,
+          "ende": 6.74
+        },
+        {
+          "wort": "an",
+          "start": 6.74,
+          "ende": 6.9
+        },
+        {
+          "wort": "diesen",
+          "start": 6.9,
+          "ende": 7.19
+        },
+        {
+          "wort": "einen.",
+          "start": 7.19,
+          "ende": 7.45
+        }
+      ]
+    },
+    {
+      "typ": "beispiel",
+      "titel": "Die Guten nochmal lesen",
+      "highlight": "Guten",
+      "grafik": "handy",
+      "fortsetzung": true,
+      "betonung": "guten",
+      "sprechtext": "Versuch mal: Lies die guten Kommentare bewusst noch einmal, langsam, einen nach dem anderen.",
+      "dauer": 5.84,
+      "effekte": [
+        {
+          "art": "blitz",
+          "wort": "bewusst"
+        }
+      ],
+      "audio": "audio/folge-08/boom/szene-5b.mp3",
+      "woerter": [
+        {
+          "wort": "Versuch",
+          "start": 0.15,
+          "ende": 0.49
+        },
+        {
+          "wort": "mal:",
+          "start": 0.49,
+          "ende": 0.69
+        },
+        {
+          "wort": "Lies",
+          "start": 1.07,
+          "ende": 1.35
+        },
+        {
+          "wort": "die",
+          "start": 1.35,
+          "ende": 1.58
+        },
+        {
+          "wort": "guten",
+          "start": 1.58,
+          "ende": 1.9
+        },
+        {
+          "wort": "Kommentare",
+          "start": 1.9,
+          "ende": 2.43
+        },
+        {
+          "wort": "bewusst",
+          "start": 2.43,
+          "ende": 2.84
+        },
+        {
+          "wort": "noch",
+          "start": 2.84,
+          "ende": 3.11
+        },
+        {
+          "wort": "einmal,",
+          "start": 3.11,
+          "ende": 3.48
+        },
+        {
+          "wort": "langsam,",
+          "start": 3.48,
+          "ende": 3.88
+        },
+        {
+          "wort": "einen",
+          "start": 4.2,
+          "ende": 4.49
+        },
+        {
+          "wort": "nach",
+          "start": 4.49,
+          "ende": 4.74
+        },
+        {
+          "wort": "dem",
+          "start": 4.74,
+          "ende": 4.95
+        },
+        {
+          "wort": "anderen.",
+          "start": 4.95,
+          "ende": 5.31
+        }
+      ]
+    },
+    {
+      "typ": "merke",
+      "titel": "Laut ist nicht wahr.",
+      "highlight": "nicht wahr",
+      "grafik": "herz",
+      "betonung": "wahr",
+      "sprechtext": "Merk dir: Dein Gehirn will dich schützen, nicht quälen. Aber was am lautesten ist, ist nicht automatisch wahr. Gute Momente brauchen extra Aufmerksamkeit, zum Beispiel abends drei schöne Dinge vom Tag aufschreiben.",
+      "dauer": 12.4,
+      "effekte": [
+        {
+          "art": "einschlag",
+          "wort": "schützen"
+        },
+        {
+          "art": "blitz",
+          "wort": "wahr"
+        },
+        {
+          "art": "einschlag",
+          "wort": "drei"
+        }
+      ],
+      "audio": "audio/folge-08/szene-6.mp3",
+      "woerter": [
+        {
+          "wort": "Merk",
+          "start": 0.15,
+          "ende": 0.44
+        },
+        {
+          "wort": "dir:",
+          "start": 0.44,
+          "ende": 0.68
+        },
+        {
+          "wort": "Dein",
+          "start": 0.96,
+          "ende": 1.19
+        },
+        {
+          "wort": "Gehirn",
+          "start": 1.19,
+          "ende": 1.49
+        },
+        {
+          "wort": "will",
+          "start": 1.49,
+          "ende": 1.73
+        },
+        {
+          "wort": "dich",
+          "start": 1.73,
+          "ende": 1.96
+        },
+        {
+          "wort": "schützen,",
+          "start": 1.96,
+          "ende": 2.33
+        },
+        {
+          "wort": "nicht",
+          "start": 2.33,
+          "ende": 2.6
+        },
+        {
+          "wort": "quälen.",
+          "start": 2.6,
+          "ende": 2.9
+        },
+        {
+          "wort": "Aber",
+          "start": 3.28,
+          "ende": 3.52
+        },
+        {
+          "wort": "was",
+          "start": 3.52,
+          "ende": 3.73
+        },
+        {
+          "wort": "am",
+          "start": 3.73,
+          "ende": 3.9
+        },
+        {
+          "wort": "lautesten",
+          "start": 3.9,
+          "ende": 4.32
+        },
+        {
+          "wort": "ist,",
+          "start": 4.32,
+          "ende": 4.53
+        },
+        {
+          "wort": "ist",
+          "start": 4.89,
+          "ende": 5.11
+        },
+        {
+          "wort": "nicht",
+          "start": 5.11,
+          "ende": 5.41
+        },
+        {
+          "wort": "automatisch",
+          "start": 5.41,
+          "ende": 5.94
+        },
+        {
+          "wort": "wahr.",
+          "start": 5.94,
+          "ende": 6.2
+        },
+        {
+          "wort": "Gute",
+          "start": 6.58,
+          "ende": 6.86
+        },
+        {
+          "wort": "Momente",
+          "start": 6.86,
+          "ende": 7.26
+        },
+        {
+          "wort": "brauchen",
+          "start": 7.26,
+          "ende": 7.71
+        },
+        {
+          "wort": "extra",
+          "start": 7.71,
+          "ende": 8.03
+        },
+        {
+          "wort": "Aufmerksamkeit,",
+          "start": 8.03,
+          "ende": 8.74
+        },
+        {
+          "wort": "zum",
+          "start": 9.12,
+          "ende": 9.33
+        },
+        {
+          "wort": "Beispiel",
+          "start": 9.33,
+          "ende": 9.72
+        },
+        {
+          "wort": "abends",
+          "start": 9.72,
+          "ende": 10.05
+        },
+        {
+          "wort": "drei",
+          "start": 10.05,
+          "ende": 10.29
+        },
+        {
+          "wort": "schöne",
+          "start": 10.29,
+          "ende": 10.61
+        },
+        {
+          "wort": "Dinge",
+          "start": 10.61,
+          "ende": 10.9
+        },
+        {
+          "wort": "vom",
+          "start": 10.9,
+          "ende": 11.1
+        },
+        {
+          "wort": "Tag",
+          "start": 11.1,
+          "ende": 11.31
+        },
+        {
+          "wort": "aufschreiben.",
+          "start": 11.31,
+          "ende": 11.86
+        }
+      ]
+    },
+    {
+      "typ": "outro",
+      "titel": "DEIN schönstes Kompliment?",
+      "highlight": "DEIN",
+      "sprechtext": "Welches Kompliment hast du bis heute nicht vergessen? Schreib es in die Kommentare und folg mir für mehr.",
+      "dauer": 5.69,
+      "effekte": [
+        {
+          "art": "einschlag",
+          "wort": "Kommentare"
+        }
+      ],
+      "audio": "audio/folge-08/szene-7.mp3",
+      "woerter": [
+        {
+          "wort": "Welches",
+          "start": 0.15,
+          "ende": 0.48
+        },
+        {
+          "wort": "Kompliment",
+          "start": 0.48,
+          "ende": 0.91
+        },
+        {
+          "wort": "hast",
+          "start": 0.91,
+          "ende": 1.14
+        },
+        {
+          "wort": "du",
+          "start": 1.14,
+          "ende": 1.3
+        },
+        {
+          "wort": "bis",
+          "start": 1.3,
+          "ende": 1.49
+        },
+        {
+          "wort": "heute",
+          "start": 1.49,
+          "ende": 1.75
+        },
+        {
+          "wort": "nicht",
+          "start": 1.75,
+          "ende": 2.01
+        },
+        {
+          "wort": "vergessen?",
+          "start": 2.01,
+          "ende": 2.41
+        },
+        {
+          "wort": "Schreib",
+          "start": 2.79,
+          "ende": 3.13
+        },
+        {
+          "wort": "es",
+          "start": 3.13,
+          "ende": 3.29
+        },
+        {
+          "wort": "in",
+          "start": 3.29,
+          "ende": 3.45
+        },
+        {
+          "wort": "die",
+          "start": 3.45,
+          "ende": 3.65
+        },
+        {
+          "wort": "Kommentare",
+          "start": 3.65,
+          "ende": 4.1
+        },
+        {
+          "wort": "und",
+          "start": 4.1,
+          "ende": 4.29
+        },
+        {
+          "wort": "folg",
+          "start": 4.29,
+          "ende": 4.52
+        },
+        {
+          "wort": "mir",
+          "start": 4.52,
+          "ende": 4.72
+        },
+        {
+          "wort": "für",
+          "start": 4.72,
+          "ende": 4.92
+        },
+        {
+          "wort": "mehr.",
+          "start": 4.92,
+          "ende": 5.15
+        }
+      ]
+    }
+  ]
+}
