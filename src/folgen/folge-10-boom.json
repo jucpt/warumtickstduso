@@ -1,0 +1,1200 @@
+{
+  "nummer": 10,
+  "thema": "Aufschieben: kein Zeitproblem, sondern ein Gefühlsproblem",
+  "variante": "boom",
+  "boom": true,
+  "szenen": [
+    {
+      "typ": "hook",
+      "titel": "Schiebst DU auch alles auf?",
+      "highlight": "DU",
+      "grafik": "stoppuhr",
+      "momente": [
+        "schiebst",
+        "weißt"
+      ],
+      "sprechtext": "Du schiebst auf, obwohl du's besser weißt?",
+      "dauer": 2.81,
+      "effekte": [
+        {
+          "art": "glitch",
+          "bei": 0
+        },
+        {
+          "art": "wackeln",
+          "wort": "schiebst"
+        },
+        {
+          "art": "slam",
+          "wort": "weißt",
+          "text": "ERTAPPT!"
+        }
+      ],
+      "audio": "audio/folge-10/szene-1.mp3",
+      "woerter": [
+        {
+          "wort": "Du",
+          "start": 0.15,
+          "ende": 0.32
+        },
+        {
+          "wort": "schiebst",
+          "start": 0.32,
+          "ende": 0.72
+        },
+        {
+          "wort": "auf,",
+          "start": 0.72,
+          "ende": 0.93
+        },
+        {
+          "wort": "obwohl",
+          "start": 1.23,
+          "ende": 1.52
+        },
+        {
+          "wort": "du's",
+          "start": 1.52,
+          "ende": 1.72
+        },
+        {
+          "wort": "besser",
+          "start": 1.72,
+          "ende": 2.01
+        },
+        {
+          "wort": "weißt?",
+          "start": 2.01,
+          "ende": 2.27
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Keine Faulheit",
+      "highlight": "Keine",
+      "grafik": "gehirn",
+      "sprechtext": "Das ist meistens keine Faulheit. Die Forschung sagt: Aufschieben ist oft ein Gefühlsproblem, kein Zeitproblem.",
+      "dauer": 6.65,
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "Faulheit.",
+          "text": "nicht faul"
+        },
+        {
+          "art": "slam",
+          "wort": "Gefühlsproblem,",
+          "text": "GEFÜHL!"
+        }
+      ],
+      "audio": "audio/folge-10/boom/szene-2a.mp3",
+      "woerter": [
+        {
+          "wort": "Das",
+          "start": 0.15,
+          "ende": 0.36
+        },
+        {
+          "wort": "ist",
+          "start": 0.36,
+          "ende": 0.56
+        },
+        {
+          "wort": "meistens",
+          "start": 0.56,
+          "ende": 0.96
+        },
+        {
+          "wort": "keine",
+          "start": 0.96,
+          "ende": 1.24
+        },
+        {
+          "wort": "Faulheit.",
+          "start": 1.24,
+          "ende": 1.64
+        },
+        {
+          "wort": "Die",
+          "start": 2.02,
+          "ende": 2.19
+        },
+        {
+          "wort": "Forschung",
+          "start": 2.19,
+          "ende": 2.53
+        },
+        {
+          "wort": "sagt:",
+          "start": 2.53,
+          "ende": 2.73
+        },
+        {
+          "wort": "Aufschieben",
+          "start": 3.06,
+          "ende": 3.58
+        },
+        {
+          "wort": "ist",
+          "start": 3.58,
+          "ende": 3.79
+        },
+        {
+          "wort": "oft",
+          "start": 3.79,
+          "ende": 4.0
+        },
+        {
+          "wort": "ein",
+          "start": 4.0,
+          "ende": 4.21
+        },
+        {
+          "wort": "Gefühlsproblem,",
+          "start": 4.21,
+          "ende": 4.85
+        },
+        {
+          "wort": "kein",
+          "start": 5.23,
+          "ende": 5.52
+        },
+        {
+          "wort": "Zeitproblem.",
+          "start": 5.52,
+          "ende": 6.11
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Die Aufgabe fühlt sich mies an",
+      "highlight": "mies",
+      "grafik": "welle",
+      "fortsetzung": true,
+      "betonung": "Unangenehmes",
+      "sprechtext": "Die Aufgabe löst etwas Unangenehmes aus: Langeweile, Überforderung oder Angst, es nicht gut genug zu machen.",
+      "dauer": 7.57,
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "Langeweile,",
+          "text": "öde"
+        },
+        {
+          "art": "chip",
+          "wort": "Überforderung",
+          "text": "zu viel"
+        },
+        {
+          "art": "chip",
+          "wort": "Angst,",
+          "text": "Angst"
+        }
+      ],
+      "audio": "audio/folge-10/boom/szene-2b.mp3",
+      "woerter": [
+        {
+          "wort": "Die",
+          "start": 0.15,
+          "ende": 0.39
+        },
+        {
+          "wort": "Aufgabe",
+          "start": 0.39,
+          "ende": 0.79
+        },
+        {
+          "wort": "löst",
+          "start": 0.79,
+          "ende": 1.07
+        },
+        {
+          "wort": "etwas",
+          "start": 1.07,
+          "ende": 1.39
+        },
+        {
+          "wort": "Unangenehmes",
+          "start": 1.39,
+          "ende": 2.01
+        },
+        {
+          "wort": "aus:",
+          "start": 2.01,
+          "ende": 2.25
+        },
+        {
+          "wort": "Langeweile,",
+          "start": 2.63,
+          "ende": 3.21
+        },
+        {
+          "wort": "Überforderung",
+          "start": 3.54,
+          "ende": 4.26
+        },
+        {
+          "wort": "oder",
+          "start": 4.6,
+          "ende": 4.85
+        },
+        {
+          "wort": "Angst,",
+          "start": 4.85,
+          "ende": 5.14
+        },
+        {
+          "wort": "es",
+          "start": 5.52,
+          "ende": 5.7
+        },
+        {
+          "wort": "nicht",
+          "start": 5.7,
+          "ende": 5.99
+        },
+        {
+          "wort": "gut",
+          "start": 5.99,
+          "ende": 6.21
+        },
+        {
+          "wort": "genug",
+          "start": 6.21,
+          "ende": 6.51
+        },
+        {
+          "wort": "zu",
+          "start": 6.51,
+          "ende": 6.68
+        },
+        {
+          "wort": "machen.",
+          "start": 6.68,
+          "ende": 7.02
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Erleichterung als Belohnung",
+      "highlight": "Belohnung",
+      "grafik": "spielautomat",
+      "momente": [
+        "wegschiebst",
+        "Belohnung",
+        "Aufschieben"
+      ],
+      "sprechtext": "Wenn du die Aufgabe wegschiebst, ist das Gefühl sofort weg. Diese Erleichterung wirkt wie eine Belohnung, und dein Gehirn lernt: Aufschieben hilft.",
+      "dauer": 8.04,
+      "effekte": [
+        {
+          "art": "blitz",
+          "wort": "sofort"
+        },
+        {
+          "art": "einschlag",
+          "wort": "Belohnung"
+        }
+      ],
+      "audio": "audio/folge-10/boom/szene-3a.mp3",
+      "woerter": [
+        {
+          "wort": "Wenn",
+          "start": 0.15,
+          "ende": 0.37
+        },
+        {
+          "wort": "du",
+          "start": 0.37,
+          "ende": 0.52
+        },
+        {
+          "wort": "die",
+          "start": 0.52,
+          "ende": 0.71
+        },
+        {
+          "wort": "Aufgabe",
+          "start": 0.71,
+          "ende": 1.03
+        },
+        {
+          "wort": "wegschiebst,",
+          "start": 1.03,
+          "ende": 1.48
+        },
+        {
+          "wort": "ist",
+          "start": 1.76,
+          "ende": 1.97
+        },
+        {
+          "wort": "das",
+          "start": 1.97,
+          "ende": 2.18
+        },
+        {
+          "wort": "Gefühl",
+          "start": 2.18,
+          "ende": 2.51
+        },
+        {
+          "wort": "sofort",
+          "start": 2.51,
+          "ende": 2.83
+        },
+        {
+          "wort": "weg.",
+          "start": 2.83,
+          "ende": 3.04
+        },
+        {
+          "wort": "Diese",
+          "start": 3.42,
+          "ende": 3.68
+        },
+        {
+          "wort": "Erleichterung",
+          "start": 3.68,
+          "ende": 4.22
+        },
+        {
+          "wort": "wirkt",
+          "start": 4.22,
+          "ende": 4.48
+        },
+        {
+          "wort": "wie",
+          "start": 4.48,
+          "ende": 4.67
+        },
+        {
+          "wort": "eine",
+          "start": 4.67,
+          "ende": 4.9
+        },
+        {
+          "wort": "Belohnung,",
+          "start": 4.9,
+          "ende": 5.3
+        },
+        {
+          "wort": "und",
+          "start": 5.57,
+          "ende": 5.74
+        },
+        {
+          "wort": "dein",
+          "start": 5.74,
+          "ende": 5.94
+        },
+        {
+          "wort": "Gehirn",
+          "start": 5.94,
+          "ende": 6.2
+        },
+        {
+          "wort": "lernt:",
+          "start": 6.2,
+          "ende": 6.43
+        },
+        {
+          "wort": "Aufschieben",
+          "start": 6.81,
+          "ende": 7.26
+        },
+        {
+          "wort": "hilft.",
+          "start": 7.26,
+          "ende": 7.51
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Dein Zukunfts-Ich zahlt",
+      "highlight": "Zukunfts-Ich",
+      "grafik": "koepfe",
+      "fortsetzung": true,
+      "momente": [
+        "Preis",
+        "zukünftiges",
+        "Fremder"
+      ],
+      "betonung": "zukünftiges",
+      "sprechtext": "Den Preis zahlt später dein zukünftiges Ich, und das fühlt sich für uns oft fast wie ein Fremder an.",
+      "dauer": 6.08,
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "zukünftiges",
+          "text": "Du später"
+        },
+        {
+          "art": "wackeln",
+          "wort": "Fremder"
+        }
+      ],
+      "audio": "audio/folge-10/boom/szene-3b.mp3",
+      "woerter": [
+        {
+          "wort": "Den",
+          "start": 0.15,
+          "ende": 0.37
+        },
+        {
+          "wort": "Preis",
+          "start": 0.37,
+          "ende": 0.67
+        },
+        {
+          "wort": "zahlt",
+          "start": 0.67,
+          "ende": 0.98
+        },
+        {
+          "wort": "später",
+          "start": 0.98,
+          "ende": 1.32
+        },
+        {
+          "wort": "dein",
+          "start": 1.32,
+          "ende": 1.58
+        },
+        {
+          "wort": "zukünftiges",
+          "start": 1.58,
+          "ende": 2.13
+        },
+        {
+          "wort": "Ich,",
+          "start": 2.13,
+          "ende": 2.35
+        },
+        {
+          "wort": "und",
+          "start": 2.35,
+          "ende": 2.57
+        },
+        {
+          "wort": "das",
+          "start": 2.95,
+          "ende": 3.16
+        },
+        {
+          "wort": "fühlt",
+          "start": 3.16,
+          "ende": 3.45
+        },
+        {
+          "wort": "sich",
+          "start": 3.45,
+          "ende": 3.7
+        },
+        {
+          "wort": "für",
+          "start": 3.7,
+          "ende": 3.91
+        },
+        {
+          "wort": "uns",
+          "start": 3.91,
+          "ende": 4.12
+        },
+        {
+          "wort": "oft",
+          "start": 4.12,
+          "ende": 4.33
+        },
+        {
+          "wort": "fast",
+          "start": 4.33,
+          "ende": 4.57
+        },
+        {
+          "wort": "wie",
+          "start": 4.57,
+          "ende": 4.78
+        },
+        {
+          "wort": "ein",
+          "start": 4.78,
+          "ende": 4.99
+        },
+        {
+          "wort": "Fremder",
+          "start": 4.99,
+          "ende": 5.36
+        },
+        {
+          "wort": "an.",
+          "start": 5.36,
+          "ende": 5.53
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Verzeih dir!",
+      "highlight": "Verzeih",
+      "grafik": "turm",
+      "momente": [
+        "schlimmer",
+        "verziehen"
+      ],
+      "betonung": "verziehen",
+      "sprechtext": "Schuldgefühle machen es eher schlimmer. In einer Studie schoben Studierende, die sich ihr Aufschieben vor einer Prüfung verziehen hatten, vor der nächsten Prüfung weniger auf.",
+      "dauer": 9.08,
+      "effekte": [
+        {
+          "art": "einschlag",
+          "wort": "schlimmer"
+        },
+        {
+          "art": "slam",
+          "wort": "weniger",
+          "text": "WENIGER!"
+        }
+      ],
+      "audio": "audio/folge-10/szene-4.mp3",
+      "woerter": [
+        {
+          "wort": "Schuldgefühle",
+          "start": 0.15,
+          "ende": 0.7
+        },
+        {
+          "wort": "machen",
+          "start": 0.7,
+          "ende": 1.0
+        },
+        {
+          "wort": "es",
+          "start": 1.0,
+          "ende": 1.16
+        },
+        {
+          "wort": "eher",
+          "start": 1.16,
+          "ende": 1.39
+        },
+        {
+          "wort": "schlimmer.",
+          "start": 1.39,
+          "ende": 1.8
+        },
+        {
+          "wort": "In",
+          "start": 2.18,
+          "ende": 2.36
+        },
+        {
+          "wort": "einer",
+          "start": 2.36,
+          "ende": 2.67
+        },
+        {
+          "wort": "Studie",
+          "start": 2.67,
+          "ende": 3.01
+        },
+        {
+          "wort": "schoben",
+          "start": 3.01,
+          "ende": 3.4
+        },
+        {
+          "wort": "Studierende,",
+          "start": 3.4,
+          "ende": 3.95
+        },
+        {
+          "wort": "die",
+          "start": 4.33,
+          "ende": 4.51
+        },
+        {
+          "wort": "sich",
+          "start": 4.51,
+          "ende": 4.72
+        },
+        {
+          "wort": "ihr",
+          "start": 4.72,
+          "ende": 4.89
+        },
+        {
+          "wort": "Aufschieben",
+          "start": 4.89,
+          "ende": 5.33
+        },
+        {
+          "wort": "vor",
+          "start": 5.33,
+          "ende": 5.5
+        },
+        {
+          "wort": "einer",
+          "start": 5.5,
+          "ende": 5.74
+        },
+        {
+          "wort": "Prüfung",
+          "start": 5.74,
+          "ende": 6.05
+        },
+        {
+          "wort": "verziehen",
+          "start": 6.05,
+          "ende": 6.42
+        },
+        {
+          "wort": "hatten,",
+          "start": 6.42,
+          "ende": 6.69
+        },
+        {
+          "wort": "vor",
+          "start": 7.07,
+          "ende": 7.25
+        },
+        {
+          "wort": "der",
+          "start": 7.25,
+          "ende": 7.42
+        },
+        {
+          "wort": "nächsten",
+          "start": 7.42,
+          "ende": 7.76
+        },
+        {
+          "wort": "Prüfung",
+          "start": 7.76,
+          "ende": 8.06
+        },
+        {
+          "wort": "weniger",
+          "start": 8.06,
+          "ende": 8.36
+        },
+        {
+          "wort": "auf.",
+          "start": 8.36,
+          "ende": 8.54
+        }
+      ]
+    },
+    {
+      "typ": "beispiel",
+      "titel": "Nur kurz aufs Handy …",
+      "highlight": "Handy",
+      "grafik": "uhr",
+      "momente": [
+        "plötzlich"
+      ],
+      "betonung": "Handy",
+      "sprechtext": "Du willst die Steuererklärung machen. Du checkst kurz das Handy, und plötzlich ist eine Stunde weg. Danach fühlst du dich mies.",
+      "dauer": 6.65,
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "Stunde",
+          "text": "1 Stunde weg"
+        },
+        {
+          "art": "wackeln",
+          "wort": "mies."
+        }
+      ],
+      "audio": "audio/folge-10/boom/szene-5a.mp3",
+      "woerter": [
+        {
+          "wort": "Du",
+          "start": 0.15,
+          "ende": 0.3
+        },
+        {
+          "wort": "willst",
+          "start": 0.3,
+          "ende": 0.6
+        },
+        {
+          "wort": "die",
+          "start": 0.6,
+          "ende": 0.79
+        },
+        {
+          "wort": "Steuererklärung",
+          "start": 0.79,
+          "ende": 1.39
+        },
+        {
+          "wort": "machen.",
+          "start": 1.39,
+          "ende": 1.68
+        },
+        {
+          "wort": "Du",
+          "start": 2.06,
+          "ende": 2.21
+        },
+        {
+          "wort": "checkst",
+          "start": 2.21,
+          "ende": 2.53
+        },
+        {
+          "wort": "kurz",
+          "start": 2.53,
+          "ende": 2.74
+        },
+        {
+          "wort": "das",
+          "start": 2.74,
+          "ende": 2.93
+        },
+        {
+          "wort": "Handy,",
+          "start": 2.93,
+          "ende": 3.18
+        },
+        {
+          "wort": "und",
+          "start": 3.18,
+          "ende": 3.36
+        },
+        {
+          "wort": "plötzlich",
+          "start": 3.36,
+          "ende": 3.74
+        },
+        {
+          "wort": "ist",
+          "start": 3.74,
+          "ende": 3.93
+        },
+        {
+          "wort": "eine",
+          "start": 3.93,
+          "ende": 4.14
+        },
+        {
+          "wort": "Stunde",
+          "start": 4.14,
+          "ende": 4.43
+        },
+        {
+          "wort": "weg.",
+          "start": 4.43,
+          "ende": 4.61
+        },
+        {
+          "wort": "Danach",
+          "start": 4.99,
+          "ende": 5.27
+        },
+        {
+          "wort": "fühlst",
+          "start": 5.27,
+          "ende": 5.54
+        },
+        {
+          "wort": "du",
+          "start": 5.54,
+          "ende": 5.69
+        },
+        {
+          "wort": "dich",
+          "start": 5.69,
+          "ende": 5.9
+        },
+        {
+          "wort": "mies.",
+          "start": 5.9,
+          "ende": 6.11
+        }
+      ]
+    },
+    {
+      "typ": "beispiel",
+      "titel": "Nur der kleinste Schritt",
+      "highlight": "kleinste Schritt",
+      "grafik": "wegweiser",
+      "fortsetzung": true,
+      "momente": [
+        "vermeiden",
+        "Schritt"
+      ],
+      "betonung": "kleinsten",
+      "sprechtext": "Frag dich nächstes Mal: Welches Gefühl will ich gerade vermeiden? Und dann mach nur den kleinsten Schritt: Ordner aufmachen. Mehr nicht.",
+      "dauer": 7.33,
+      "effekte": [
+        {
+          "art": "blitz",
+          "wort": "Gefühl"
+        },
+        {
+          "art": "stempel",
+          "wort": "Mehr",
+          "text": "MEHR NICHT!"
+        }
+      ],
+      "audio": "audio/folge-10/boom/szene-5b.mp3",
+      "woerter": [
+        {
+          "wort": "Frag",
+          "start": 0.15,
+          "ende": 0.37
+        },
+        {
+          "wort": "dich",
+          "start": 0.37,
+          "ende": 0.6
+        },
+        {
+          "wort": "nächstes",
+          "start": 0.6,
+          "ende": 0.96
+        },
+        {
+          "wort": "Mal:",
+          "start": 0.96,
+          "ende": 1.14
+        },
+        {
+          "wort": "Welches",
+          "start": 1.14,
+          "ende": 1.47
+        },
+        {
+          "wort": "Gefühl",
+          "start": 1.47,
+          "ende": 1.76
+        },
+        {
+          "wort": "will",
+          "start": 1.76,
+          "ende": 1.99
+        },
+        {
+          "wort": "ich",
+          "start": 1.99,
+          "ende": 2.17
+        },
+        {
+          "wort": "gerade",
+          "start": 2.17,
+          "ende": 2.47
+        },
+        {
+          "wort": "vermeiden?",
+          "start": 2.47,
+          "ende": 2.86
+        },
+        {
+          "wort": "Und",
+          "start": 3.24,
+          "ende": 3.42
+        },
+        {
+          "wort": "dann",
+          "start": 3.42,
+          "ende": 3.64
+        },
+        {
+          "wort": "mach",
+          "start": 3.64,
+          "ende": 3.86
+        },
+        {
+          "wort": "nur",
+          "start": 3.86,
+          "ende": 4.04
+        },
+        {
+          "wort": "den",
+          "start": 4.04,
+          "ende": 4.22
+        },
+        {
+          "wort": "kleinsten",
+          "start": 4.22,
+          "ende": 4.6
+        },
+        {
+          "wort": "Schritt:",
+          "start": 4.6,
+          "ende": 4.92
+        },
+        {
+          "wort": "Ordner",
+          "start": 5.3,
+          "ende": 5.67
+        },
+        {
+          "wort": "aufmachen.",
+          "start": 5.67,
+          "ende": 6.18
+        },
+        {
+          "wort": "Mehr",
+          "start": 6.18,
+          "ende": 6.47
+        },
+        {
+          "wort": "nicht.",
+          "start": 6.47,
+          "ende": 6.8
+        }
+      ]
+    },
+    {
+      "typ": "merke",
+      "titel": "Freundlich schlägt Druck.",
+      "highlight": "Freundlich",
+      "grafik": "herz",
+      "betonung": "Freundlich",
+      "sprechtext": "Merk dir: Aufschieben heißt nicht, dass du faul bist. Dein Gehirn will einem unangenehmen Gefühl ausweichen. Freundlich mit dir sein hilft mehr als Druck.",
+      "dauer": 8.3,
+      "effekte": [
+        {
+          "art": "einschlag",
+          "wort": "faul"
+        },
+        {
+          "art": "blitz",
+          "wort": "Freundlich"
+        }
+      ],
+      "audio": "audio/folge-10/szene-6.mp3",
+      "woerter": [
+        {
+          "wort": "Merk",
+          "start": 0.15,
+          "ende": 0.42
+        },
+        {
+          "wort": "dir:",
+          "start": 0.42,
+          "ende": 0.65
+        },
+        {
+          "wort": "Aufschieben",
+          "start": 1.03,
+          "ende": 1.48
+        },
+        {
+          "wort": "heißt",
+          "start": 1.48,
+          "ende": 1.73
+        },
+        {
+          "wort": "nicht,",
+          "start": 1.73,
+          "ende": 1.98
+        },
+        {
+          "wort": "dass",
+          "start": 1.98,
+          "ende": 2.2
+        },
+        {
+          "wort": "du",
+          "start": 2.2,
+          "ende": 2.35
+        },
+        {
+          "wort": "faul",
+          "start": 2.35,
+          "ende": 2.56
+        },
+        {
+          "wort": "bist.",
+          "start": 2.56,
+          "ende": 2.78
+        },
+        {
+          "wort": "Dein",
+          "start": 3.16,
+          "ende": 3.4
+        },
+        {
+          "wort": "Gehirn",
+          "start": 3.4,
+          "ende": 3.72
+        },
+        {
+          "wort": "will",
+          "start": 3.72,
+          "ende": 3.97
+        },
+        {
+          "wort": "einem",
+          "start": 3.97,
+          "ende": 4.25
+        },
+        {
+          "wort": "unangenehmen",
+          "start": 4.25,
+          "ende": 4.79
+        },
+        {
+          "wort": "Gefühl",
+          "start": 4.79,
+          "ende": 5.11
+        },
+        {
+          "wort": "ausweichen.",
+          "start": 5.11,
+          "ende": 5.58
+        },
+        {
+          "wort": "Freundlich",
+          "start": 5.96,
+          "ende": 6.36
+        },
+        {
+          "wort": "mit",
+          "start": 6.36,
+          "ende": 6.53
+        },
+        {
+          "wort": "dir",
+          "start": 6.53,
+          "ende": 6.71
+        },
+        {
+          "wort": "sein",
+          "start": 6.71,
+          "ende": 6.91
+        },
+        {
+          "wort": "hilft",
+          "start": 6.91,
+          "ende": 7.15
+        },
+        {
+          "wort": "mehr",
+          "start": 7.15,
+          "ende": 7.36
+        },
+        {
+          "wort": "als",
+          "start": 7.36,
+          "ende": 7.53
+        },
+        {
+          "wort": "Druck.",
+          "start": 7.53,
+          "ende": 7.77
+        }
+      ]
+    },
+    {
+      "typ": "outro",
+      "titel": "Was schiebst DU gerade auf?",
+      "highlight": "DU",
+      "sprechtext": "Was schiebst du gerade vor dir her? Schreib es in die Kommentare und folg mir für mehr.",
+      "dauer": 4.96,
+      "effekte": [
+        {
+          "art": "einschlag",
+          "wort": "Kommentare"
+        }
+      ],
+      "audio": "audio/folge-10/szene-7.mp3",
+      "woerter": [
+        {
+          "wort": "Was",
+          "start": 0.15,
+          "ende": 0.33
+        },
+        {
+          "wort": "schiebst",
+          "start": 0.33,
+          "ende": 0.68
+        },
+        {
+          "wort": "du",
+          "start": 0.68,
+          "ende": 0.83
+        },
+        {
+          "wort": "gerade",
+          "start": 0.83,
+          "ende": 1.12
+        },
+        {
+          "wort": "vor",
+          "start": 1.12,
+          "ende": 1.3
+        },
+        {
+          "wort": "dir",
+          "start": 1.3,
+          "ende": 1.49
+        },
+        {
+          "wort": "her?",
+          "start": 1.49,
+          "ende": 1.67
+        },
+        {
+          "wort": "Schreib",
+          "start": 2.05,
+          "ende": 2.36
+        },
+        {
+          "wort": "es",
+          "start": 2.36,
+          "ende": 2.51
+        },
+        {
+          "wort": "in",
+          "start": 2.51,
+          "ende": 2.65
+        },
+        {
+          "wort": "die",
+          "start": 2.65,
+          "ende": 2.83
+        },
+        {
+          "wort": "Kommentare",
+          "start": 2.83,
+          "ende": 3.24
+        },
+        {
+          "wort": "und",
+          "start": 3.49,
+          "ende": 3.66
+        },
+        {
+          "wort": "folg",
+          "start": 3.66,
+          "ende": 3.87
+        },
+        {
+          "wort": "mir",
+          "start": 3.87,
+          "ende": 4.04
+        },
+        {
+          "wort": "für",
+          "start": 4.04,
+          "ende": 4.22
+        },
+        {
+          "wort": "mehr.",
+          "start": 4.22,
+          "ende": 4.42
+        }
+      ]
+    }
+  ]
+}
