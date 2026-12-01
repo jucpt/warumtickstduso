@@ -1306,6 +1306,86 @@ const Gebuesch: React.FC<GrafikProps> = ({ groesse, szene, versatz = 0 }) => {
   );
 };
 
+// Buch: aufgeschlagenes Buch mit Textzeilen, alle paar Sekunden blättert eine Seite um.
+// Ereignis 1 (z. B. „Buch“): schnelles Umblättern mit gelbem Funkeln. Ereignis 2 (optional): Stern über dem Buch leuchtet auf.
+const Buch: React.FC<GrafikProps> = ({ groesse, szene, versatz = 0 }) => {
+  const { t } = useZeit();
+  const p = useZeichnen(1);
+  const tB = ereignis(szene, versatz, 0, 'Buch');
+  const tS = ereignis(szene, versatz, 1);
+  const funkeln = ausschlag(t, tB, 0.9);
+  const stern = ab(t, tS, 0.3);
+  // Blättern: beim Ereignis schnell, sonst ruhig alle 3 s
+  const ruhig = ((t + 1.5) % 3) / 3;
+  const schnell = tB !== null && t >= tB && t < tB + 0.6 ? (t - tB) / 0.6 : null;
+  const f = schnell ?? Math.min(1, Math.max(0, (ruhig - 0.55) / 0.35));
+  const x = 100 + 76 * Math.cos(Math.PI * f);
+  const seite = (ax: number) => `M100 74 Q${(100 + ax) / 2} 60 ${ax} 68 L${ax} 152 Q${(100 + ax) / 2} 142 100 156 Z`;
+  const zeilen = (links: boolean) =>
+    [88, 102, 116, 130].map((y, i) => (
+      <line key={`${links}${y}`} x1={links ? 36 : 112} y1={y} x2={links ? 88 - (i % 2) * 14 : 164 - (i % 2) * 16} y2={y} stroke={FARBEN.neben} strokeWidth={4} opacity={0.6 * p} />
+    ));
+  const zacken = (cx: number, cy: number, r: number) =>
+    Array.from({ length: 10 }, (_, i) => {
+      const a = (Math.PI / 5) * i - Math.PI / 2;
+      const rr = i % 2 === 0 ? r : r * 0.45;
+      return `${(cx + rr * Math.cos(a)).toFixed(1)},${(cy + rr * Math.sin(a)).toFixed(1)}`;
+    }).join(' ');
+  return (
+    <SVG groesse={groesse}>
+      <path d={seite(24)} stroke={FARBEN.neben} strokeWidth={6} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} />
+      <path d={seite(176)} stroke={FARBEN.neben} strokeWidth={6} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} />
+      {zeilen(true)}
+      {zeilen(false)}
+      {p >= 1 && f > 0 && f < 1 ? <path d={seite(x)} fill={FARBEN.hintergrund} stroke={FARBEN.akzent} strokeWidth={6} /> : null}
+      <line x1="100" y1="74" x2="100" y2="156" stroke={FARBEN.akzent} strokeWidth={6} opacity={p} />
+      {funkeln > 0
+        ? [[40, 54], [160, 50], [150, 168], [52, 170]].map(([fx, fy], i) => (
+            <polygon key={i} points={zacken(fx, fy, 9 * funkeln)} fill={FARBEN.highlight} opacity={funkeln} />
+          ))
+        : null}
+      <g opacity={stern > 0 ? stern : 0}>
+        <circle cx="100" cy="34" r={20 + 3 * Math.sin(t * 4)} fill={FARBEN.highlight} opacity={0.2} />
+        <polygon points={zacken(100, 34, 15 * stern)} fill={FARBEN.highlight} transform={`rotate(${t * 25} 100 34)`} />
+      </g>
+      <circle cx="100" cy="162" r={5 + Math.sin(t * 3)} fill={FARBEN.highlight} opacity={p} />
+    </SVG>
+  );
+};
+
+// Lupe: wandert langsam über eine Seite mit Zeilen und Bildern. Ereignis 1 (z. B. „Details“):
+// Lupe wird größer, darunter funkelt ein gelbes Detail, das vorher nicht da war.
+const Lupe: React.FC<GrafikProps> = ({ groesse, szene, versatz = 0 }) => {
+  const { t } = useZeit();
+  const p = useZeichnen(1);
+  const tD = ereignis(szene, versatz, 0, 'Details');
+  const fund = ab(t, tD, 0.3);
+  const puls = ausschlag(t, tD, 0.8);
+  const lx = 92 + Math.sin(t * 0.9) * 34 * (1 - 0.7 * fund) + 14 * fund;
+  const ly = 96 + Math.cos(t * 1.3) * 18 * (1 - 0.7 * fund);
+  const r = 30 + 8 * fund + 6 * puls;
+  return (
+    <SVG groesse={groesse}>
+      <rect x="30" y="40" width="140" height="130" rx="10" stroke={FARBEN.neben} strokeWidth={6} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} />
+      <g opacity={0.6 * p} stroke={FARBEN.neben} strokeWidth={4}>
+        <line x1="46" y1="62" x2="120" y2="62" />
+        <line x1="46" y1="78" x2="104" y2="78" />
+        <circle cx="70" cy="122" r="16" />
+        <path d="M96 140 l14 -24 l14 24 Z" />
+      </g>
+      <g opacity={fund}>
+        <circle cx="106" cy="100" r={10 + 3 * Math.sin(t * 5)} fill={FARBEN.highlight} opacity={0.25} />
+        <circle cx="106" cy="100" r="5" fill={FARBEN.highlight} />
+      </g>
+      <g opacity={p}>
+        <circle cx={lx} cy={ly} r={r} stroke={FARBEN.akzent} strokeWidth={7} />
+        <path d={`M${lx - r * 0.5} ${ly - r * 0.35} q${r * 0.2} ${-r * 0.3} ${r * 0.5} ${-r * 0.3}`} stroke={FARBEN.text} strokeWidth={3} opacity={0.7} />
+        <line x1={lx + r * 0.72} y1={ly + r * 0.72} x2={lx + r * 0.72 + 30} y2={ly + r * 0.72 + 30} stroke={FARBEN.akzent} strokeWidth={9} />
+      </g>
+    </SVG>
+  );
+};
+
 export const Grafik: React.FC<{ name?: GrafikName; groesse?: number; szene?: Szene; versatz?: number }> = ({
   name = 'keine',
   groesse = 520,
@@ -1370,6 +1450,10 @@ export const Grafik: React.FC<{ name?: GrafikName; groesse?: number; szene?: Sze
         return <Gucken groesse={groesse} szene={szene} versatz={versatz} />;
       case 'gebuesch':
         return <Gebuesch groesse={groesse} szene={szene} versatz={versatz} />;
+      case 'buch':
+        return <Buch groesse={groesse} szene={szene} versatz={versatz} />;
+      case 'lupe':
+        return <Lupe groesse={groesse} szene={szene} versatz={versatz} />;
       default:
         return null;
     }

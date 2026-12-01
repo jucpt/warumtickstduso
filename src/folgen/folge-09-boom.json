@@ -1,0 +1,1241 @@
+{
+  "nummer": 9,
+  "thema": "Warum Kinder immer dasselbe Buch wollen: Wiederholung ist Lernen",
+  "variante": "boom",
+  "boom": true,
+  "szenen": [
+    {
+      "typ": "hook",
+      "titel": "DEIN Kind will IMMER dasselbe Buch?",
+      "highlight": "DEIN Kind",
+      "grafik": "buch",
+      "momente": [
+        "Buch",
+        "Gut"
+      ],
+      "sprechtext": "Dein Kind will IMMER dasselbe Buch? Gut so!",
+      "dauer": 3.39,
+      "effekte": [
+        {
+          "art": "glitch",
+          "bei": 0
+        },
+        {
+          "art": "wackeln",
+          "wort": "IMMER"
+        },
+        {
+          "art": "slam",
+          "wort": "Gut",
+          "text": "GUT SO!"
+        }
+      ],
+      "audio": "audio/folge-09/szene-1.mp3",
+      "woerter": [
+        {
+          "wort": "Dein",
+          "start": 0.15,
+          "ende": 0.43
+        },
+        {
+          "wort": "Kind",
+          "start": 0.43,
+          "ende": 0.71
+        },
+        {
+          "wort": "will",
+          "start": 0.98,
+          "ende": 1.2
+        },
+        {
+          "wort": "IMMER",
+          "start": 1.2,
+          "ende": 1.45
+        },
+        {
+          "wort": "dasselbe",
+          "start": 1.45,
+          "ende": 1.8
+        },
+        {
+          "wort": "Buch?",
+          "start": 1.8,
+          "ende": 2.02
+        },
+        {
+          "wort": "Gut",
+          "start": 2.4,
+          "ende": 2.64
+        },
+        {
+          "wort": "so!",
+          "start": 2.64,
+          "ende": 2.84
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Beim ersten Mal ist alles neu",
+      "highlight": "alles neu",
+      "grafik": "buch",
+      "momente": [
+        "neu"
+      ],
+      "sprechtext": "Beim ersten Vorlesen ist alles neu: Bilder, Wörter, Geschichte. Das ist viel auf einmal.",
+      "dauer": 6.68,
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "Bilder,",
+          "text": "Bilder"
+        },
+        {
+          "art": "chip",
+          "wort": "Wörter,",
+          "text": "Wörter"
+        },
+        {
+          "art": "chip",
+          "wort": "Geschichte.",
+          "text": "Geschichte"
+        },
+        {
+          "art": "einschlag",
+          "wort": "viel"
+        }
+      ],
+      "audio": "audio/folge-09/boom/szene-2a.mp3",
+      "woerter": [
+        {
+          "wort": "Beim",
+          "start": 0.15,
+          "ende": 0.46
+        },
+        {
+          "wort": "ersten",
+          "start": 0.46,
+          "ende": 0.88
+        },
+        {
+          "wort": "Vorlesen",
+          "start": 0.88,
+          "ende": 1.38
+        },
+        {
+          "wort": "ist",
+          "start": 1.38,
+          "ende": 1.65
+        },
+        {
+          "wort": "alles",
+          "start": 1.65,
+          "ende": 2.01
+        },
+        {
+          "wort": "neu:",
+          "start": 2.01,
+          "ende": 2.28
+        },
+        {
+          "wort": "Bilder,",
+          "start": 2.66,
+          "ende": 3.06
+        },
+        {
+          "wort": "Wörter,",
+          "start": 3.42,
+          "ende": 3.83
+        },
+        {
+          "wort": "Geschichte.",
+          "start": 4.09,
+          "ende": 4.58
+        },
+        {
+          "wort": "Das",
+          "start": 4.96,
+          "ende": 5.17
+        },
+        {
+          "wort": "ist",
+          "start": 5.17,
+          "ende": 5.38
+        },
+        {
+          "wort": "viel",
+          "start": 5.38,
+          "ende": 5.62
+        },
+        {
+          "wort": "auf",
+          "start": 5.62,
+          "ende": 5.83
+        },
+        {
+          "wort": "einmal.",
+          "start": 5.83,
+          "ende": 6.15
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Jedes Mal etwas Neues",
+      "highlight": "Neues",
+      "grafik": "lupe",
+      "fortsetzung": true,
+      "momente": [
+        "Details"
+      ],
+      "betonung": "Neues",
+      "sprechtext": "Erst beim zweiten, dritten, zehnten Mal hat dein Kind Kapazität für Details. Jedes Mal entdeckt es etwas Neues, auch wenn du nur dasselbe siehst.",
+      "dauer": 9.19,
+      "effekte": [
+        {
+          "art": "slam",
+          "wort": "zehnten",
+          "text": "10. MAL!"
+        },
+        {
+          "art": "blitz",
+          "wort": "entdeckt"
+        }
+      ],
+      "audio": "audio/folge-09/boom/szene-2b.mp3",
+      "woerter": [
+        {
+          "wort": "Erst",
+          "start": 0.15,
+          "ende": 0.45
+        },
+        {
+          "wort": "beim",
+          "start": 0.45,
+          "ende": 0.75
+        },
+        {
+          "wort": "zweiten,",
+          "start": 0.75,
+          "ende": 1.19
+        },
+        {
+          "wort": "dritten,",
+          "start": 1.19,
+          "ende": 1.62
+        },
+        {
+          "wort": "zehnten",
+          "start": 1.62,
+          "ende": 2.06
+        },
+        {
+          "wort": "Mal",
+          "start": 2.06,
+          "ende": 2.32
+        },
+        {
+          "wort": "hat",
+          "start": 2.32,
+          "ende": 2.57
+        },
+        {
+          "wort": "dein",
+          "start": 2.57,
+          "ende": 2.87
+        },
+        {
+          "wort": "Kind",
+          "start": 2.87,
+          "ende": 3.17
+        },
+        {
+          "wort": "Kapazität",
+          "start": 3.17,
+          "ende": 3.7
+        },
+        {
+          "wort": "für",
+          "start": 3.7,
+          "ende": 3.95
+        },
+        {
+          "wort": "Details.",
+          "start": 3.95,
+          "ende": 4.39
+        },
+        {
+          "wort": "Jedes",
+          "start": 4.77,
+          "ende": 5.09
+        },
+        {
+          "wort": "Mal",
+          "start": 5.09,
+          "ende": 5.33
+        },
+        {
+          "wort": "entdeckt",
+          "start": 5.33,
+          "ende": 5.78
+        },
+        {
+          "wort": "es",
+          "start": 5.78,
+          "ende": 5.97
+        },
+        {
+          "wort": "etwas",
+          "start": 5.97,
+          "ende": 6.3
+        },
+        {
+          "wort": "Neues,",
+          "start": 6.3,
+          "ende": 6.62
+        },
+        {
+          "wort": "auch",
+          "start": 7.0,
+          "ende": 7.25
+        },
+        {
+          "wort": "wenn",
+          "start": 7.25,
+          "ende": 7.51
+        },
+        {
+          "wort": "du",
+          "start": 7.51,
+          "ende": 7.68
+        },
+        {
+          "wort": "nur",
+          "start": 7.68,
+          "ende": 7.9
+        },
+        {
+          "wort": "dasselbe",
+          "start": 7.9,
+          "ende": 8.31
+        },
+        {
+          "wort": "siehst.",
+          "start": 8.31,
+          "ende": 8.64
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Gleiche oder neue Geschichte?",
+      "highlight": "Gleiche",
+      "grafik": "sprechblase",
+      "betonung": "dieselbe",
+      "sprechtext": "Wiederholung hilft beim Sprachelernen. In einer Studie hörten Dreijährige entweder immer dieselbe Geschichte oder jedes Mal eine andere.",
+      "dauer": 8.22,
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "Dreijährige",
+          "text": "3 Jahre"
+        },
+        {
+          "art": "wackeln",
+          "wort": "andere"
+        }
+      ],
+      "audio": "audio/folge-09/boom/szene-3a.mp3",
+      "woerter": [
+        {
+          "wort": "Wiederholung",
+          "start": 0.15,
+          "ende": 0.76
+        },
+        {
+          "wort": "hilft",
+          "start": 0.76,
+          "ende": 1.08
+        },
+        {
+          "wort": "beim",
+          "start": 1.08,
+          "ende": 1.35
+        },
+        {
+          "wort": "Sprachelernen.",
+          "start": 1.35,
+          "ende": 2.01
+        },
+        {
+          "wort": "In",
+          "start": 2.39,
+          "ende": 2.57
+        },
+        {
+          "wort": "einer",
+          "start": 2.57,
+          "ende": 2.88
+        },
+        {
+          "wort": "Studie",
+          "start": 2.88,
+          "ende": 3.22
+        },
+        {
+          "wort": "hörten",
+          "start": 3.48,
+          "ende": 3.83
+        },
+        {
+          "wort": "Dreijährige",
+          "start": 3.83,
+          "ende": 4.38
+        },
+        {
+          "wort": "entweder",
+          "start": 4.38,
+          "ende": 4.81
+        },
+        {
+          "wort": "immer",
+          "start": 4.81,
+          "ende": 5.12
+        },
+        {
+          "wort": "dieselbe",
+          "start": 5.12,
+          "ende": 5.55
+        },
+        {
+          "wort": "Geschichte",
+          "start": 5.55,
+          "ende": 6.06
+        },
+        {
+          "wort": "oder",
+          "start": 6.44,
+          "ende": 6.68
+        },
+        {
+          "wort": "jedes",
+          "start": 6.68,
+          "ende": 6.95
+        },
+        {
+          "wort": "Mal",
+          "start": 6.95,
+          "ende": 7.15
+        },
+        {
+          "wort": "eine",
+          "start": 7.15,
+          "ende": 7.38
+        },
+        {
+          "wort": "andere.",
+          "start": 7.38,
+          "ende": 7.69
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Gleich gewinnt",
+      "highlight": "gewinnt",
+      "grafik": "gehirn",
+      "fortsetzung": true,
+      "betonung": "besser",
+      "sprechtext": "Die Kinder mit der gleichen Geschichte merkten sich neue Wörter besser.",
+      "dauer": 3.94,
+      "effekte": [
+        {
+          "art": "slam",
+          "wort": "besser",
+          "text": "MEHR WÖRTER!"
+        }
+      ],
+      "audio": "audio/folge-09/boom/szene-3b.mp3",
+      "woerter": [
+        {
+          "wort": "Die",
+          "start": 0.15,
+          "ende": 0.32
+        },
+        {
+          "wort": "Kinder",
+          "start": 0.32,
+          "ende": 0.59
+        },
+        {
+          "wort": "mit",
+          "start": 0.59,
+          "ende": 0.76
+        },
+        {
+          "wort": "der",
+          "start": 0.76,
+          "ende": 0.93
+        },
+        {
+          "wort": "gleichen",
+          "start": 0.93,
+          "ende": 1.26
+        },
+        {
+          "wort": "Geschichte",
+          "start": 1.26,
+          "ende": 1.65
+        },
+        {
+          "wort": "merkten",
+          "start": 2.0,
+          "ende": 2.34
+        },
+        {
+          "wort": "sich",
+          "start": 2.34,
+          "ende": 2.57
+        },
+        {
+          "wort": "neue",
+          "start": 2.57,
+          "ende": 2.8
+        },
+        {
+          "wort": "Wörter",
+          "start": 2.8,
+          "ende": 3.1
+        },
+        {
+          "wort": "besser.",
+          "start": 3.1,
+          "ende": 3.4
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Ich weiß, was kommt!",
+      "highlight": "weiß",
+      "grafik": "buch",
+      "momente": [
+        "nächsten",
+        "Richtig"
+      ],
+      "sprechtext": "Und: Dein Kind weiß, was auf der nächsten Seite kommt. Richtig zu liegen fühlt sich gut an.",
+      "dauer": 5.22,
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "Richtig",
+          "text": "richtig!"
+        }
+      ],
+      "audio": "audio/folge-09/boom/szene-4a.mp3",
+      "woerter": [
+        {
+          "wort": "Und:",
+          "start": 0.15,
+          "ende": 0.37
+        },
+        {
+          "wort": "Dein",
+          "start": 0.69,
+          "ende": 0.9
+        },
+        {
+          "wort": "Kind",
+          "start": 0.9,
+          "ende": 1.11
+        },
+        {
+          "wort": "weiß,",
+          "start": 1.11,
+          "ende": 1.32
+        },
+        {
+          "wort": "was",
+          "start": 1.32,
+          "ende": 1.5
+        },
+        {
+          "wort": "auf",
+          "start": 1.5,
+          "ende": 1.68
+        },
+        {
+          "wort": "der",
+          "start": 1.68,
+          "ende": 1.85
+        },
+        {
+          "wort": "nächsten",
+          "start": 1.85,
+          "ende": 2.19
+        },
+        {
+          "wort": "Seite",
+          "start": 2.19,
+          "ende": 2.44
+        },
+        {
+          "wort": "kommt.",
+          "start": 2.44,
+          "ende": 2.68
+        },
+        {
+          "wort": "Richtig",
+          "start": 3.06,
+          "ende": 3.39
+        },
+        {
+          "wort": "zu",
+          "start": 3.39,
+          "ende": 3.54
+        },
+        {
+          "wort": "liegen",
+          "start": 3.54,
+          "ende": 3.84
+        },
+        {
+          "wort": "fühlt",
+          "start": 3.84,
+          "ende": 4.1
+        },
+        {
+          "wort": "sich",
+          "start": 4.1,
+          "ende": 4.32
+        },
+        {
+          "wort": "gut",
+          "start": 4.32,
+          "ende": 4.51
+        },
+        {
+          "wort": "an.",
+          "start": 4.51,
+          "ende": 4.67
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Bekannt heißt sicher",
+      "highlight": "sicher",
+      "grafik": "herz",
+      "fortsetzung": true,
+      "betonung": "Sicherheit",
+      "sprechtext": "Die Welt ist für Kinder oft unberechenbar. Ein bekanntes Buch sagt: Hier kenne ich mich aus. Das gibt Sicherheit.",
+      "dauer": 6.6,
+      "effekte": [
+        {
+          "art": "wackeln",
+          "wort": "unberechenbar"
+        },
+        {
+          "art": "einschlag",
+          "wort": "Sicherheit"
+        }
+      ],
+      "audio": "audio/folge-09/boom/szene-4b.mp3",
+      "woerter": [
+        {
+          "wort": "Die",
+          "start": 0.15,
+          "ende": 0.35
+        },
+        {
+          "wort": "Welt",
+          "start": 0.35,
+          "ende": 0.59
+        },
+        {
+          "wort": "ist",
+          "start": 0.59,
+          "ende": 0.79
+        },
+        {
+          "wort": "für",
+          "start": 0.79,
+          "ende": 0.99
+        },
+        {
+          "wort": "Kinder",
+          "start": 0.99,
+          "ende": 1.3
+        },
+        {
+          "wort": "oft",
+          "start": 1.3,
+          "ende": 1.5
+        },
+        {
+          "wort": "unberechenbar.",
+          "start": 1.5,
+          "ende": 2.06
+        },
+        {
+          "wort": "Ein",
+          "start": 2.44,
+          "ende": 2.63
+        },
+        {
+          "wort": "bekanntes",
+          "start": 2.63,
+          "ende": 3.03
+        },
+        {
+          "wort": "Buch",
+          "start": 3.03,
+          "ende": 3.26
+        },
+        {
+          "wort": "sagt:",
+          "start": 3.26,
+          "ende": 3.49
+        },
+        {
+          "wort": "Hier",
+          "start": 3.87,
+          "ende": 4.07
+        },
+        {
+          "wort": "kenne",
+          "start": 4.07,
+          "ende": 4.3
+        },
+        {
+          "wort": "ich",
+          "start": 4.3,
+          "ende": 4.47
+        },
+        {
+          "wort": "mich",
+          "start": 4.47,
+          "ende": 4.67
+        },
+        {
+          "wort": "aus.",
+          "start": 4.67,
+          "ende": 4.84
+        },
+        {
+          "wort": "Das",
+          "start": 5.22,
+          "ende": 5.41
+        },
+        {
+          "wort": "gibt",
+          "start": 5.41,
+          "ende": 5.63
+        },
+        {
+          "wort": "Sicherheit.",
+          "start": 5.63,
+          "ende": 6.06
+        }
+      ]
+    },
+    {
+      "typ": "beispiel",
+      "titel": "Nein, DAS Buch!",
+      "highlight": "DAS Buch",
+      "grafik": "buch",
+      "momente": [
+        "Dino-Buch"
+      ],
+      "betonung": "DAS",
+      "sprechtext": "Abends, zum zwölften Mal diese Woche das Dino-Buch. Du schlägst ein neues vor, dein Kind sagt: Nein, DAS!",
+      "dauer": 6.92,
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "zwölften",
+          "text": "12 × diese Woche"
+        },
+        {
+          "art": "stempel",
+          "wort": "Nein",
+          "text": "NEIN!"
+        }
+      ],
+      "audio": "audio/folge-09/boom/szene-5a.mp3",
+      "woerter": [
+        {
+          "wort": "Abends,",
+          "start": 0.15,
+          "ende": 0.51
+        },
+        {
+          "wort": "zum",
+          "start": 0.51,
+          "ende": 0.75
+        },
+        {
+          "wort": "zwölften",
+          "start": 0.75,
+          "ende": 1.19
+        },
+        {
+          "wort": "Mal",
+          "start": 1.19,
+          "ende": 1.43
+        },
+        {
+          "wort": "diese",
+          "start": 1.43,
+          "ende": 1.75
+        },
+        {
+          "wort": "Woche",
+          "start": 1.75,
+          "ende": 2.07
+        },
+        {
+          "wort": "das",
+          "start": 2.07,
+          "ende": 2.3
+        },
+        {
+          "wort": "Dino-Buch.",
+          "start": 2.3,
+          "ende": 2.75
+        },
+        {
+          "wort": "Du",
+          "start": 3.13,
+          "ende": 3.28
+        },
+        {
+          "wort": "schlägst",
+          "start": 3.28,
+          "ende": 3.62
+        },
+        {
+          "wort": "ein",
+          "start": 3.62,
+          "ende": 3.8
+        },
+        {
+          "wort": "neues",
+          "start": 3.8,
+          "ende": 4.04
+        },
+        {
+          "wort": "vor,",
+          "start": 4.04,
+          "ende": 4.22
+        },
+        {
+          "wort": "dein",
+          "start": 4.6,
+          "ende": 4.8
+        },
+        {
+          "wort": "Kind",
+          "start": 4.8,
+          "ende": 5.01
+        },
+        {
+          "wort": "sagt:",
+          "start": 5.01,
+          "ende": 5.21
+        },
+        {
+          "wort": "Nein,",
+          "start": 5.55,
+          "ende": 5.99
+        },
+        {
+          "wort": "DAS!",
+          "start": 5.99,
+          "ende": 6.37
+        }
+      ]
+    },
+    {
+      "typ": "beispiel",
+      "titel": "Lass es mitsprechen",
+      "highlight": "mitsprechen",
+      "grafik": "sprechblase",
+      "fortsetzung": true,
+      "betonung": "letzte",
+      "sprechtext": "Mach es spannender: Hör mitten im Satz auf und lass dein Kind das letzte Wort sagen. Oder frag: Was passiert gleich?",
+      "dauer": 6.86,
+      "effekte": [
+        {
+          "art": "blitz",
+          "wort": "letzte"
+        },
+        {
+          "art": "einschlag",
+          "wort": "gleich"
+        }
+      ],
+      "audio": "audio/folge-09/boom/szene-5b.mp3",
+      "woerter": [
+        {
+          "wort": "Mach",
+          "start": 0.15,
+          "ende": 0.38
+        },
+        {
+          "wort": "es",
+          "start": 0.38,
+          "ende": 0.54
+        },
+        {
+          "wort": "spannender:",
+          "start": 0.54,
+          "ende": 0.98
+        },
+        {
+          "wort": "Hör",
+          "start": 1.36,
+          "ende": 1.55
+        },
+        {
+          "wort": "mitten",
+          "start": 1.55,
+          "ende": 1.84
+        },
+        {
+          "wort": "im",
+          "start": 1.84,
+          "ende": 1.99
+        },
+        {
+          "wort": "Satz",
+          "start": 1.99,
+          "ende": 2.21
+        },
+        {
+          "wort": "auf",
+          "start": 2.21,
+          "ende": 2.4
+        },
+        {
+          "wort": "und",
+          "start": 2.4,
+          "ende": 2.59
+        },
+        {
+          "wort": "lass",
+          "start": 2.59,
+          "ende": 2.81
+        },
+        {
+          "wort": "dein",
+          "start": 2.81,
+          "ende": 3.03
+        },
+        {
+          "wort": "Kind",
+          "start": 3.03,
+          "ende": 3.25
+        },
+        {
+          "wort": "das",
+          "start": 3.25,
+          "ende": 3.44
+        },
+        {
+          "wort": "letzte",
+          "start": 3.44,
+          "ende": 3.73
+        },
+        {
+          "wort": "Wort",
+          "start": 3.73,
+          "ende": 3.95
+        },
+        {
+          "wort": "sagen.",
+          "start": 3.95,
+          "ende": 4.21
+        },
+        {
+          "wort": "Oder",
+          "start": 4.59,
+          "ende": 4.83
+        },
+        {
+          "wort": "frag:",
+          "start": 4.83,
+          "ende": 5.08
+        },
+        {
+          "wort": "Was",
+          "start": 5.46,
+          "ende": 5.65
+        },
+        {
+          "wort": "passiert",
+          "start": 5.65,
+          "ende": 6.02
+        },
+        {
+          "wort": "gleich?",
+          "start": 6.02,
+          "ende": 6.32
+        }
+      ]
+    },
+    {
+      "typ": "merke",
+      "titel": "Wiederholen ist Lernen.",
+      "highlight": "Lernen",
+      "grafik": "gehirn",
+      "betonung": "Lernen",
+      "sprechtext": "Merk dir: Wiederholung ist für Kinder kein Stillstand, sondern Lernen. Neue Bücher kannst du trotzdem anbieten, zum Beispiel tagsüber. Zum Einschlafen darf es ruhig das Lieblingsbuch sein.",
+      "dauer": 10.68,
+      "effekte": [
+        {
+          "art": "einschlag",
+          "wort": "Lernen"
+        },
+        {
+          "art": "blitz",
+          "wort": "Lieblingsbuch"
+        }
+      ],
+      "audio": "audio/folge-09/szene-6.mp3",
+      "woerter": [
+        {
+          "wort": "Merk",
+          "start": 0.15,
+          "ende": 0.4
+        },
+        {
+          "wort": "dir:",
+          "start": 0.4,
+          "ende": 0.62
+        },
+        {
+          "wort": "Wiederholung",
+          "start": 0.88,
+          "ende": 1.38
+        },
+        {
+          "wort": "ist",
+          "start": 1.38,
+          "ende": 1.57
+        },
+        {
+          "wort": "für",
+          "start": 1.57,
+          "ende": 1.77
+        },
+        {
+          "wort": "Kinder",
+          "start": 1.77,
+          "ende": 2.06
+        },
+        {
+          "wort": "kein",
+          "start": 2.06,
+          "ende": 2.29
+        },
+        {
+          "wort": "Stillstand,",
+          "start": 2.29,
+          "ende": 2.72
+        },
+        {
+          "wort": "sondern",
+          "start": 2.97,
+          "ende": 3.37
+        },
+        {
+          "wort": "Lernen.",
+          "start": 3.37,
+          "ende": 3.72
+        },
+        {
+          "wort": "Neue",
+          "start": 4.1,
+          "ende": 4.34
+        },
+        {
+          "wort": "Bücher",
+          "start": 4.34,
+          "ende": 4.65
+        },
+        {
+          "wort": "kannst",
+          "start": 4.65,
+          "ende": 4.97
+        },
+        {
+          "wort": "du",
+          "start": 4.97,
+          "ende": 5.13
+        },
+        {
+          "wort": "trotzdem",
+          "start": 5.13,
+          "ende": 5.52
+        },
+        {
+          "wort": "anbieten,",
+          "start": 5.52,
+          "ende": 5.91
+        },
+        {
+          "wort": "zum",
+          "start": 6.29,
+          "ende": 6.51
+        },
+        {
+          "wort": "Beispiel",
+          "start": 6.51,
+          "ende": 6.92
+        },
+        {
+          "wort": "tagsüber.",
+          "start": 6.92,
+          "ende": 7.33
+        },
+        {
+          "wort": "Zum",
+          "start": 7.71,
+          "ende": 7.91
+        },
+        {
+          "wort": "Einschlafen",
+          "start": 7.91,
+          "ende": 8.42
+        },
+        {
+          "wort": "darf",
+          "start": 8.42,
+          "ende": 8.66
+        },
+        {
+          "wort": "es",
+          "start": 8.66,
+          "ende": 8.83
+        },
+        {
+          "wort": "ruhig",
+          "start": 8.83,
+          "ende": 9.11
+        },
+        {
+          "wort": "das",
+          "start": 9.11,
+          "ende": 9.31
+        },
+        {
+          "wort": "Lieblingsbuch",
+          "start": 9.31,
+          "ende": 9.89
+        },
+        {
+          "wort": "sein.",
+          "start": 9.89,
+          "ende": 10.13
+        }
+      ]
+    },
+    {
+      "typ": "outro",
+      "titel": "DEIN Hundertmal-Buch?",
+      "highlight": "DEIN",
+      "sprechtext": "Welches Buch musstest du hundertmal vorlesen? Schreib es in die Kommentare und folg mir für mehr.",
+      "dauer": 5.9,
+      "effekte": [
+        {
+          "art": "einschlag",
+          "wort": "Kommentare"
+        }
+      ],
+      "audio": "audio/folge-09/szene-7.mp3",
+      "woerter": [
+        {
+          "wort": "Welches",
+          "start": 0.15,
+          "ende": 0.51
+        },
+        {
+          "wort": "Buch",
+          "start": 0.51,
+          "ende": 0.75
+        },
+        {
+          "wort": "musstest",
+          "start": 0.75,
+          "ende": 1.15
+        },
+        {
+          "wort": "du",
+          "start": 1.15,
+          "ende": 1.32
+        },
+        {
+          "wort": "hundertmal",
+          "start": 1.32,
+          "ende": 1.79
+        },
+        {
+          "wort": "vorlesen?",
+          "start": 1.79,
+          "ende": 2.19
+        },
+        {
+          "wort": "Schreib",
+          "start": 2.19,
+          "ende": 2.55
+        },
+        {
+          "wort": "es",
+          "start": 2.93,
+          "ende": 3.09
+        },
+        {
+          "wort": "in",
+          "start": 3.09,
+          "ende": 3.25
+        },
+        {
+          "wort": "die",
+          "start": 3.25,
+          "ende": 3.45
+        },
+        {
+          "wort": "Kommentare",
+          "start": 3.45,
+          "ende": 3.9
+        },
+        {
+          "wort": "und",
+          "start": 3.9,
+          "ende": 4.1
+        },
+        {
+          "wort": "folg",
+          "start": 4.39,
+          "ende": 4.65
+        },
+        {
+          "wort": "mir",
+          "start": 4.65,
+          "ende": 4.87
+        },
+        {
+          "wort": "für",
+          "start": 4.87,
+          "ende": 5.09
+        },
+        {
+          "wort": "mehr.",
+          "start": 5.09,
+          "ende": 5.35
+        }
+      ]
+    }
+  ]
+}
