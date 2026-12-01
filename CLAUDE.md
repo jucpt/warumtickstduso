@@ -15,7 +15,7 @@ Juli ist angehender Erzieher und hat Erfahrung in der Kinder- und Jugendpsychiat
 | #6 | Schaust DU schlechte Filme zu Ende? (Sunk Cost) | fertig (Julis Stimme, Adobe-verbessert, 65,3 s); Boom-Fassung `folge-06-boom.json` zur Prüfung |
 | #7 | Lügt DEIN Kind? (Lügen als Entwicklungsschritt) | fertig als Boom-Fassung `folge-07-boom.json` (Julis Stimme, Adobe-verbessert, 72,5 s) |
 | #8 | Ein Kommentar ruiniert DEINEN Tag? (Negativitätsverzerrung) | fertig als Boom-Fassung `folge-08-boom.json` (Julis Stimme, Adobe-verbessert, 76,2 s) |
-| #9 | DEIN Kind will IMMER dasselbe Buch? (Wiederholung) | Storyboard zur Prüfung, Boom-Fassung `folge-09-boom.json` (Julis Stimme eingeschnitten, 73,6 s), Video erst nach Julis Go |
+| #9 | DEIN Kind will IMMER dasselbe Buch? (Wiederholung) | fertig als Boom-Fassung `folge-09-boom.json` (Julis Stimme, Adobe-verbessert, 73,6 s) |
 
 Diese Tabelle nach jeder fertigen Folge aktualisieren. Themen im Wechsel: Kinder-Themen und Themen für alle (z. B. Spotlight-Effekt, Sunk Cost, Prokrastination, Teenager-Schlaf).
 
