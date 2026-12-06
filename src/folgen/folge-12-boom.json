@@ -1,0 +1,1245 @@
+{
+  "nummer": 12,
+  "thema": "Bestätigungsfehler: Dein Gehirn sucht Beweise, dass du recht hast",
+  "variante": "boom",
+  "boom": true,
+  "szenen": [
+    {
+      "typ": "hook",
+      "titel": "Hast DU wirklich recht?",
+      "highlight": "DU",
+      "grafik": "sprechblase",
+      "sprechtext": "Du hast recht? Dein Gehirn schummelt dabei.",
+      "effekte": [
+        {
+          "art": "glitch",
+          "bei": 0
+        },
+        {
+          "art": "wackeln",
+          "wort": "schummelt"
+        },
+        {
+          "art": "slam",
+          "wort": "dabei.",
+          "text": "ERWISCHT!"
+        }
+      ],
+      "dauer": 3.36,
+      "audio": "audio/folge-12/szene-1.mp3",
+      "woerter": [
+        {
+          "wort": "Du",
+          "start": 0.15,
+          "ende": 0.34
+        },
+        {
+          "wort": "hast",
+          "start": 0.34,
+          "ende": 0.63
+        },
+        {
+          "wort": "recht?",
+          "start": 0.63,
+          "ende": 0.95
+        },
+        {
+          "wort": "Dein",
+          "start": 1.33,
+          "ende": 1.61
+        },
+        {
+          "wort": "Gehirn",
+          "start": 1.61,
+          "ende": 1.99
+        },
+        {
+          "wort": "schummelt",
+          "start": 1.99,
+          "ende": 2.49
+        },
+        {
+          "wort": "dabei.",
+          "start": 2.49,
+          "ende": 2.82
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Dein Gehirn sucht Beweise",
+      "highlight": "Beweise",
+      "grafik": "lupe",
+      "momente": [
+        "Beweisen,"
+      ],
+      "betonung": "Beweisen,",
+      "sprechtext": "Psychologen nennen das Bestätigungsfehler. Ganz einfach: Dein Gehirn sucht nach Beweisen, dass du recht hast.",
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "Bestätigungsfehler.",
+          "text": "Bestätigungsfehler"
+        },
+        {
+          "art": "slam",
+          "wort": "recht",
+          "text": "ICH HAB RECHT!"
+        }
+      ],
+      "dauer": 6.68,
+      "audio": "audio/folge-12/boom/szene-2a.mp3",
+      "woerter": [
+        {
+          "wort": "Psychologen",
+          "start": 0.15,
+          "ende": 0.79
+        },
+        {
+          "wort": "nennen",
+          "start": 0.79,
+          "ende": 1.19
+        },
+        {
+          "wort": "das",
+          "start": 1.19,
+          "ende": 1.44
+        },
+        {
+          "wort": "Bestätigungsfehler.",
+          "start": 1.44,
+          "ende": 2.41
+        },
+        {
+          "wort": "Ganz",
+          "start": 2.79,
+          "ende": 3.03
+        },
+        {
+          "wort": "einfach:",
+          "start": 3.03,
+          "ende": 3.37
+        },
+        {
+          "wort": "Dein",
+          "start": 3.75,
+          "ende": 3.99
+        },
+        {
+          "wort": "Gehirn",
+          "start": 3.99,
+          "ende": 4.3
+        },
+        {
+          "wort": "sucht",
+          "start": 4.3,
+          "ende": 4.58
+        },
+        {
+          "wort": "nach",
+          "start": 4.58,
+          "ende": 4.82
+        },
+        {
+          "wort": "Beweisen,",
+          "start": 4.82,
+          "ende": 5.21
+        },
+        {
+          "wort": "dass",
+          "start": 5.21,
+          "ende": 5.45
+        },
+        {
+          "wort": "du",
+          "start": 5.45,
+          "ende": 5.61
+        },
+        {
+          "wort": "recht",
+          "start": 5.61,
+          "ende": 5.89
+        },
+        {
+          "wort": "hast.",
+          "start": 5.89,
+          "ende": 6.13
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Nur was passt, fällt auf",
+      "highlight": "passt",
+      "grafik": "sieb",
+      "fortsetzung": true,
+      "momente": [
+        "passt,",
+        "übersiehst"
+      ],
+      "betonung": "passt,",
+      "sprechtext": "Was zu deiner Meinung passt, fällt dir sofort auf. Was nicht passt, übersiehst du.",
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "sofort",
+          "text": "fällt auf"
+        },
+        {
+          "art": "stempel",
+          "wort": "übersiehst",
+          "text": "ÜBERSEHEN!"
+        }
+      ],
+      "dauer": 4.98,
+      "audio": "audio/folge-12/boom/szene-2b.mp3",
+      "woerter": [
+        {
+          "wort": "Was",
+          "start": 0.15,
+          "ende": 0.35
+        },
+        {
+          "wort": "zu",
+          "start": 0.35,
+          "ende": 0.52
+        },
+        {
+          "wort": "deiner",
+          "start": 0.52,
+          "ende": 0.83
+        },
+        {
+          "wort": "Meinung",
+          "start": 0.83,
+          "ende": 1.18
+        },
+        {
+          "wort": "passt,",
+          "start": 1.18,
+          "ende": 1.45
+        },
+        {
+          "wort": "fällt",
+          "start": 1.45,
+          "ende": 1.73
+        },
+        {
+          "wort": "dir",
+          "start": 1.73,
+          "ende": 1.93
+        },
+        {
+          "wort": "sofort",
+          "start": 1.93,
+          "ende": 2.24
+        },
+        {
+          "wort": "auf.",
+          "start": 2.24,
+          "ende": 2.44
+        },
+        {
+          "wort": "Was",
+          "start": 2.82,
+          "ende": 3.06
+        },
+        {
+          "wort": "nicht",
+          "start": 3.06,
+          "ende": 3.38
+        },
+        {
+          "wort": "passt,",
+          "start": 3.38,
+          "ende": 3.71
+        },
+        {
+          "wort": "übersiehst",
+          "start": 3.71,
+          "ende": 4.25
+        },
+        {
+          "wort": "du.",
+          "start": 4.25,
+          "ende": 4.44
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Dein Gehirn spart Energie",
+      "highlight": "Energie",
+      "grafik": "akku",
+      "momente": [
+        "Energie."
+      ],
+      "betonung": "Energie.",
+      "sprechtext": "Warum macht dein Gehirn das? Eine Erklärung: Es spart Energie. Statt jedes Mal neu nachzudenken, bleibt es bei dem, was es schon glaubt. Praktisch, aber nicht immer fair.",
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "Erklärung:",
+          "text": "eine Erklärung"
+        },
+        {
+          "art": "blitz",
+          "wort": "glaubt."
+        },
+        {
+          "art": "einschlag",
+          "wort": "fair."
+        }
+      ],
+      "dauer": 10.99,
+      "audio": "audio/folge-12/szene-3.mp3",
+      "woerter": [
+        {
+          "wort": "Warum",
+          "start": 0.15,
+          "ende": 0.45
+        },
+        {
+          "wort": "macht",
+          "start": 0.45,
+          "ende": 0.76
+        },
+        {
+          "wort": "dein",
+          "start": 0.76,
+          "ende": 1.02
+        },
+        {
+          "wort": "Gehirn",
+          "start": 1.02,
+          "ende": 1.37
+        },
+        {
+          "wort": "das?",
+          "start": 1.37,
+          "ende": 1.59
+        },
+        {
+          "wort": "Eine",
+          "start": 1.97,
+          "ende": 2.27
+        },
+        {
+          "wort": "Erklärung:",
+          "start": 2.27,
+          "ende": 2.8
+        },
+        {
+          "wort": "Es",
+          "start": 3.18,
+          "ende": 3.38
+        },
+        {
+          "wort": "spart",
+          "start": 3.38,
+          "ende": 3.71
+        },
+        {
+          "wort": "Energie.",
+          "start": 3.71,
+          "ende": 4.13
+        },
+        {
+          "wort": "Statt",
+          "start": 4.51,
+          "ende": 4.81
+        },
+        {
+          "wort": "jedes",
+          "start": 4.81,
+          "ende": 5.1
+        },
+        {
+          "wort": "Mal",
+          "start": 5.1,
+          "ende": 5.32
+        },
+        {
+          "wort": "neu",
+          "start": 5.32,
+          "ende": 5.54
+        },
+        {
+          "wort": "nachzudenken,",
+          "start": 5.54,
+          "ende": 6.11
+        },
+        {
+          "wort": "bleibt",
+          "start": 6.11,
+          "ende": 6.45
+        },
+        {
+          "wort": "es",
+          "start": 6.45,
+          "ende": 6.63
+        },
+        {
+          "wort": "bei",
+          "start": 6.63,
+          "ende": 6.84
+        },
+        {
+          "wort": "dem,",
+          "start": 6.84,
+          "ende": 7.06
+        },
+        {
+          "wort": "was",
+          "start": 7.06,
+          "ende": 7.28
+        },
+        {
+          "wort": "es",
+          "start": 7.28,
+          "ende": 7.46
+        },
+        {
+          "wort": "schon",
+          "start": 7.46,
+          "ende": 7.75
+        },
+        {
+          "wort": "glaubt.",
+          "start": 7.75,
+          "ende": 8.09
+        },
+        {
+          "wort": "Praktisch,",
+          "start": 8.47,
+          "ende": 9.03
+        },
+        {
+          "wort": "aber",
+          "start": 9.28,
+          "ende": 9.55
+        },
+        {
+          "wort": "nicht",
+          "start": 9.55,
+          "ende": 9.87
+        },
+        {
+          "wort": "immer",
+          "start": 9.87,
+          "ende": 10.19
+        },
+        {
+          "wort": "fair.",
+          "start": 10.19,
+          "ende": 10.46
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Gleiche Infos, beide bestätigt",
+      "highlight": "beide",
+      "grafik": "koepfe",
+      "momente": [
+        "Menschen",
+        "Gleiche,",
+        "beide"
+      ],
+      "betonung": "beide",
+      "sprechtext": "Und das passiert sogar, wenn alle dieselben Infos haben. Zwei Menschen lesen genau das Gleiche, und danach fühlen sich oft beide bestätigt. Jeder pickt sich raus, was zu ihm passt.",
+      "effekte": [
+        {
+          "art": "slam",
+          "wort": "beide",
+          "text": "BEIDE RECHT?!"
+        },
+        {
+          "art": "blitz",
+          "wort": "pickt"
+        }
+      ],
+      "dauer": 10.57,
+      "audio": "audio/folge-12/szene-4.mp3",
+      "woerter": [
+        {
+          "wort": "Und",
+          "start": 0.15,
+          "ende": 0.39
+        },
+        {
+          "wort": "das",
+          "start": 0.39,
+          "ende": 0.62
+        },
+        {
+          "wort": "passiert",
+          "start": 0.62,
+          "ende": 1.07
+        },
+        {
+          "wort": "sogar,",
+          "start": 1.07,
+          "ende": 1.39
+        },
+        {
+          "wort": "wenn",
+          "start": 1.39,
+          "ende": 1.67
+        },
+        {
+          "wort": "alle",
+          "start": 1.67,
+          "ende": 1.95
+        },
+        {
+          "wort": "dieselben",
+          "start": 1.95,
+          "ende": 2.44
+        },
+        {
+          "wort": "Infos",
+          "start": 2.44,
+          "ende": 2.76
+        },
+        {
+          "wort": "haben.",
+          "start": 2.76,
+          "ende": 3.08
+        },
+        {
+          "wort": "Zwei",
+          "start": 3.46,
+          "ende": 3.74
+        },
+        {
+          "wort": "Menschen",
+          "start": 3.74,
+          "ende": 4.18
+        },
+        {
+          "wort": "lesen",
+          "start": 4.18,
+          "ende": 4.5
+        },
+        {
+          "wort": "genau",
+          "start": 4.5,
+          "ende": 4.81
+        },
+        {
+          "wort": "das",
+          "start": 4.81,
+          "ende": 5.05
+        },
+        {
+          "wort": "Gleiche,",
+          "start": 5.05,
+          "ende": 5.45
+        },
+        {
+          "wort": "und",
+          "start": 5.77,
+          "ende": 5.97
+        },
+        {
+          "wort": "danach",
+          "start": 5.97,
+          "ende": 6.27
+        },
+        {
+          "wort": "fühlen",
+          "start": 6.27,
+          "ende": 6.58
+        },
+        {
+          "wort": "sich",
+          "start": 6.58,
+          "ende": 6.81
+        },
+        {
+          "wort": "oft",
+          "start": 6.81,
+          "ende": 7.01
+        },
+        {
+          "wort": "beide",
+          "start": 7.01,
+          "ende": 7.28
+        },
+        {
+          "wort": "bestätigt.",
+          "start": 7.28,
+          "ende": 7.69
+        },
+        {
+          "wort": "Jeder",
+          "start": 8.07,
+          "ende": 8.36
+        },
+        {
+          "wort": "pickt",
+          "start": 8.36,
+          "ende": 8.65
+        },
+        {
+          "wort": "sich",
+          "start": 8.65,
+          "ende": 8.9
+        },
+        {
+          "wort": "raus,",
+          "start": 8.9,
+          "ende": 9.15
+        },
+        {
+          "wort": "was",
+          "start": 9.15,
+          "ende": 9.36
+        },
+        {
+          "wort": "zu",
+          "start": 9.36,
+          "ende": 9.53
+        },
+        {
+          "wort": "ihm",
+          "start": 9.53,
+          "ende": 9.74
+        },
+        {
+          "wort": "passt.",
+          "start": 9.74,
+          "ende": 10.03
+        }
+      ]
+    },
+    {
+      "typ": "beispiel",
+      "titel": "Typisch Kumpel!",
+      "highlight": "Typisch",
+      "grafik": "uhr",
+      "momente": [
+        "spät."
+      ],
+      "betonung": "typisch,",
+      "sprechtext": "Dein Kumpel kommt einmal zu spät. Du denkst: typisch, der ist immer unpünktlich. Ab jetzt achtest du genau darauf. Kommt er fünf Minuten zu spät, merkst du es sofort.",
+      "effekte": [
+        {
+          "art": "stempel",
+          "wort": "typisch,",
+          "text": "TYPISCH!"
+        },
+        {
+          "art": "chip",
+          "wort": "fünf",
+          "text": "5 Min. zu spät"
+        }
+      ],
+      "dauer": 11.7,
+      "audio": "audio/folge-12/boom/szene-5a.mp3",
+      "woerter": [
+        {
+          "wort": "Dein",
+          "start": 0.15,
+          "ende": 0.43
+        },
+        {
+          "wort": "Kumpel",
+          "start": 0.43,
+          "ende": 0.8
+        },
+        {
+          "wort": "kommt",
+          "start": 0.8,
+          "ende": 1.12
+        },
+        {
+          "wort": "einmal",
+          "start": 1.12,
+          "ende": 1.49
+        },
+        {
+          "wort": "zu",
+          "start": 1.49,
+          "ende": 1.68
+        },
+        {
+          "wort": "spät.",
+          "start": 1.68,
+          "ende": 1.96
+        },
+        {
+          "wort": "Du",
+          "start": 2.3,
+          "ende": 2.47
+        },
+        {
+          "wort": "denkst:",
+          "start": 2.47,
+          "ende": 2.8
+        },
+        {
+          "wort": "typisch,",
+          "start": 3.17,
+          "ende": 3.51
+        },
+        {
+          "wort": "der",
+          "start": 3.78,
+          "ende": 4.15
+        },
+        {
+          "wort": "ist",
+          "start": 4.15,
+          "ende": 4.53
+        },
+        {
+          "wort": "immer",
+          "start": 4.53,
+          "ende": 5.03
+        },
+        {
+          "wort": "unpünktlich.",
+          "start": 5.03,
+          "ende": 5.95
+        },
+        {
+          "wort": "Ab",
+          "start": 6.33,
+          "ende": 6.52
+        },
+        {
+          "wort": "jetzt",
+          "start": 6.52,
+          "ende": 6.84
+        },
+        {
+          "wort": "achtest",
+          "start": 6.84,
+          "ende": 7.25
+        },
+        {
+          "wort": "du",
+          "start": 7.25,
+          "ende": 7.44
+        },
+        {
+          "wort": "genau",
+          "start": 7.44,
+          "ende": 7.76
+        },
+        {
+          "wort": "darauf.",
+          "start": 7.76,
+          "ende": 8.12
+        },
+        {
+          "wort": "Kommt",
+          "start": 8.5,
+          "ende": 8.81
+        },
+        {
+          "wort": "er",
+          "start": 8.81,
+          "ende": 8.99
+        },
+        {
+          "wort": "fünf",
+          "start": 8.99,
+          "ende": 9.26
+        },
+        {
+          "wort": "Minuten",
+          "start": 9.26,
+          "ende": 9.65
+        },
+        {
+          "wort": "zu",
+          "start": 9.65,
+          "ende": 9.83
+        },
+        {
+          "wort": "spät,",
+          "start": 9.83,
+          "ende": 10.1
+        },
+        {
+          "wort": "merkst",
+          "start": 10.1,
+          "ende": 10.45
+        },
+        {
+          "wort": "du",
+          "start": 10.45,
+          "ende": 10.64
+        },
+        {
+          "wort": "es",
+          "start": 10.64,
+          "ende": 10.82
+        },
+        {
+          "wort": "sofort.",
+          "start": 10.82,
+          "ende": 11.17
+        }
+      ]
+    },
+    {
+      "typ": "beispiel",
+      "titel": "20 Tage pünktlich?",
+      "highlight": "20 Tage",
+      "grafik": "kalender",
+      "fortsetzung": true,
+      "momente": [
+        "zwanzig",
+        "auf."
+      ],
+      "betonung": "zwanzig",
+      "sprechtext": "Die zwanzig Tage, an denen er pünktlich war? Fallen dir gar nicht auf. Am Ende bist du dir sicher: Er ist unzuverlässig. Dabei hast du nur gezählt, was zu deiner Meinung passt.",
+      "effekte": [
+        {
+          "art": "slam",
+          "wort": "zwanzig",
+          "text": "20 × PÜNKTLICH"
+        },
+        {
+          "art": "wackeln",
+          "wort": "unzuverlässig."
+        },
+        {
+          "art": "einschlag",
+          "wort": "gezählt,"
+        }
+      ],
+      "dauer": 10.63,
+      "audio": "audio/folge-12/boom/szene-5b.mp3",
+      "woerter": [
+        {
+          "wort": "Die",
+          "start": 0.15,
+          "ende": 0.37
+        },
+        {
+          "wort": "zwanzig",
+          "start": 0.37,
+          "ende": 0.74
+        },
+        {
+          "wort": "Tage,",
+          "start": 0.74,
+          "ende": 1.0
+        },
+        {
+          "wort": "an",
+          "start": 1.0,
+          "ende": 1.17
+        },
+        {
+          "wort": "denen",
+          "start": 1.17,
+          "ende": 1.47
+        },
+        {
+          "wort": "er",
+          "start": 1.47,
+          "ende": 1.65
+        },
+        {
+          "wort": "pünktlich",
+          "start": 1.65,
+          "ende": 2.1
+        },
+        {
+          "wort": "war?",
+          "start": 2.1,
+          "ende": 2.32
+        },
+        {
+          "wort": "Fallen",
+          "start": 2.32,
+          "ende": 2.65
+        },
+        {
+          "wort": "dir",
+          "start": 2.65,
+          "ende": 2.87
+        },
+        {
+          "wort": "gar",
+          "start": 2.87,
+          "ende": 3.08
+        },
+        {
+          "wort": "nicht",
+          "start": 3.08,
+          "ende": 3.38
+        },
+        {
+          "wort": "auf.",
+          "start": 3.7,
+          "ende": 3.9
+        },
+        {
+          "wort": "Am",
+          "start": 4.28,
+          "ende": 4.46
+        },
+        {
+          "wort": "Ende",
+          "start": 4.46,
+          "ende": 4.71
+        },
+        {
+          "wort": "bist",
+          "start": 4.71,
+          "ende": 4.97
+        },
+        {
+          "wort": "du",
+          "start": 4.97,
+          "ende": 5.14
+        },
+        {
+          "wort": "dir",
+          "start": 5.14,
+          "ende": 5.36
+        },
+        {
+          "wort": "sicher:",
+          "start": 5.36,
+          "ende": 5.69
+        },
+        {
+          "wort": "Er",
+          "start": 6.07,
+          "ende": 6.29
+        },
+        {
+          "wort": "ist",
+          "start": 6.29,
+          "ende": 6.55
+        },
+        {
+          "wort": "unzuverlässig.",
+          "start": 6.55,
+          "ende": 7.29
+        },
+        {
+          "wort": "Dabei",
+          "start": 7.67,
+          "ende": 7.93
+        },
+        {
+          "wort": "hast",
+          "start": 7.93,
+          "ende": 8.16
+        },
+        {
+          "wort": "du",
+          "start": 8.16,
+          "ende": 8.32
+        },
+        {
+          "wort": "nur",
+          "start": 8.32,
+          "ende": 8.51
+        },
+        {
+          "wort": "gezählt,",
+          "start": 8.51,
+          "ende": 8.84
+        },
+        {
+          "wort": "was",
+          "start": 8.84,
+          "ende": 9.04
+        },
+        {
+          "wort": "zu",
+          "start": 9.04,
+          "ende": 9.2
+        },
+        {
+          "wort": "deiner",
+          "start": 9.2,
+          "ende": 9.49
+        },
+        {
+          "wort": "Meinung",
+          "start": 9.49,
+          "ende": 9.83
+        },
+        {
+          "wort": "passt.",
+          "start": 9.83,
+          "ende": 10.09
+        }
+      ]
+    },
+    {
+      "typ": "merke",
+      "titel": "Oft bemerkt heißt nicht wahr.",
+      "highlight": "nicht wahr",
+      "grafik": "waage",
+      "betonung": "wahr.",
+      "sprechtext": "Merk dir: Nur weil du etwas oft bemerkst, ist es noch lange nicht wahr. Frag dich mal: Was spricht eigentlich dagegen? Und dann achte genau darauf.",
+      "effekte": [
+        {
+          "art": "einschlag",
+          "wort": "wahr."
+        },
+        {
+          "art": "blitz",
+          "wort": "dagegen?"
+        }
+      ],
+      "dauer": 9.37,
+      "audio": "audio/folge-12/szene-6.mp3",
+      "woerter": [
+        {
+          "wort": "Merk",
+          "start": 0.15,
+          "ende": 0.46
+        },
+        {
+          "wort": "dir:",
+          "start": 0.46,
+          "ende": 0.73
+        },
+        {
+          "wort": "Nur",
+          "start": 1.11,
+          "ende": 1.32
+        },
+        {
+          "wort": "weil",
+          "start": 1.32,
+          "ende": 1.58
+        },
+        {
+          "wort": "du",
+          "start": 1.58,
+          "ende": 1.75
+        },
+        {
+          "wort": "etwas",
+          "start": 1.75,
+          "ende": 2.04
+        },
+        {
+          "wort": "oft",
+          "start": 2.04,
+          "ende": 2.26
+        },
+        {
+          "wort": "bemerkst,",
+          "start": 2.26,
+          "ende": 2.66
+        },
+        {
+          "wort": "ist",
+          "start": 2.66,
+          "ende": 2.88
+        },
+        {
+          "wort": "es",
+          "start": 2.88,
+          "ende": 3.05
+        },
+        {
+          "wort": "noch",
+          "start": 3.05,
+          "ende": 3.3
+        },
+        {
+          "wort": "lange",
+          "start": 3.3,
+          "ende": 3.6
+        },
+        {
+          "wort": "nicht",
+          "start": 3.6,
+          "ende": 3.89
+        },
+        {
+          "wort": "wahr.",
+          "start": 3.89,
+          "ende": 4.14
+        },
+        {
+          "wort": "Frag",
+          "start": 4.52,
+          "ende": 4.72
+        },
+        {
+          "wort": "dich",
+          "start": 4.72,
+          "ende": 4.93
+        },
+        {
+          "wort": "mal:",
+          "start": 4.93,
+          "ende": 5.1
+        },
+        {
+          "wort": "Was",
+          "start": 5.48,
+          "ende": 5.68
+        },
+        {
+          "wort": "spricht",
+          "start": 5.68,
+          "ende": 6.02
+        },
+        {
+          "wort": "eigentlich",
+          "start": 6.02,
+          "ende": 6.48
+        },
+        {
+          "wort": "dagegen?",
+          "start": 6.48,
+          "ende": 6.82
+        },
+        {
+          "wort": "Und",
+          "start": 7.18,
+          "ende": 7.44
+        },
+        {
+          "wort": "dann",
+          "start": 7.44,
+          "ende": 7.74
+        },
+        {
+          "wort": "achte",
+          "start": 7.74,
+          "ende": 8.09
+        },
+        {
+          "wort": "genau",
+          "start": 8.09,
+          "ende": 8.44
+        },
+        {
+          "wort": "darauf.",
+          "start": 8.44,
+          "ende": 8.84
+        }
+      ]
+    },
+    {
+      "typ": "outro",
+      "titel": "Wo lagst DU mal falsch?",
+      "highlight": "DU",
+      "sprechtext": "Bei welcher Meinung hast du dich mal komplett geirrt? Schreib es in die Kommentare und folg mir für mehr.",
+      "effekte": [
+        {
+          "art": "einschlag",
+          "wort": "Kommentare"
+        }
+      ],
+      "dauer": 6.26,
+      "audio": "audio/folge-12/szene-7.mp3",
+      "woerter": [
+        {
+          "wort": "Bei",
+          "start": 0.15,
+          "ende": 0.38
+        },
+        {
+          "wort": "welcher",
+          "start": 0.38,
+          "ende": 0.78
+        },
+        {
+          "wort": "Meinung",
+          "start": 0.78,
+          "ende": 1.18
+        },
+        {
+          "wort": "hast",
+          "start": 1.18,
+          "ende": 1.46
+        },
+        {
+          "wort": "du",
+          "start": 1.46,
+          "ende": 1.64
+        },
+        {
+          "wort": "dich",
+          "start": 1.64,
+          "ende": 1.92
+        },
+        {
+          "wort": "mal",
+          "start": 1.92,
+          "ende": 2.15
+        },
+        {
+          "wort": "komplett",
+          "start": 2.15,
+          "ende": 2.59
+        },
+        {
+          "wort": "geirrt?",
+          "start": 2.59,
+          "ende": 2.95
+        },
+        {
+          "wort": "Schreib",
+          "start": 3.33,
+          "ende": 3.68
+        },
+        {
+          "wort": "es",
+          "start": 3.68,
+          "ende": 3.84
+        },
+        {
+          "wort": "in",
+          "start": 3.84,
+          "ende": 4.0
+        },
+        {
+          "wort": "die",
+          "start": 4.0,
+          "ende": 4.2
+        },
+        {
+          "wort": "Kommentare",
+          "start": 4.2,
+          "ende": 4.66
+        },
+        {
+          "wort": "und",
+          "start": 4.66,
+          "ende": 4.86
+        },
+        {
+          "wort": "folg",
+          "start": 4.86,
+          "ende": 5.09
+        },
+        {
+          "wort": "mir",
+          "start": 5.09,
+          "ende": 5.29
+        },
+        {
+          "wort": "für",
+          "start": 5.29,
+          "ende": 5.49
+        },
+        {
+          "wort": "mehr.",
+          "start": 5.49,
+          "ende": 5.73
+        }
+      ]
+    }
+  ]
+}

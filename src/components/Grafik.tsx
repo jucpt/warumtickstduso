@@ -1451,6 +1451,92 @@ const Ampel: React.FC<GrafikProps> = ({ groesse, szene, versatz = 0 }) => {
   );
 };
 
+// Sieb/Trichter: Formen fallen dauerhaft hinein. Gelbe Punkte (passt zur Meinung) fallen durch und leuchten,
+// lila Formen prallen ab. Ereignis 1 (z. B. „passt“): gelbe Punkte glühen auf. Ereignis 2 (z. B. „übersiehst“):
+// abprallende Formen verblassen fast ganz.
+const Sieb: React.FC<GrafikProps> = ({ groesse, szene, versatz = 0 }) => {
+  const { t } = useZeit();
+  const p = useZeichnen(1);
+  const tP = ereignis(szene, versatz, 0, 'passt');
+  const tU = ereignis(szene, versatz, 1, 'übersiehst', 'nicht');
+  const glut = ausschlag(t, tP, 0.9);
+  const blass = 1 - 0.8 * ab(t, tU, 0.6);
+  const teile = Array.from({ length: 8 }, (_, i) => {
+    const zyklus = 2.4;
+    const ph = ((t * 1 + i * 0.3) % zyklus) / zyklus;
+    const gut = i % 3 === 0;
+    const x0 = 60 + ((i * 29) % 80);
+    if (gut) {
+      const y = 10 + ph * 190;
+      const x = y < 110 ? x0 + (100 - x0) * (y / 110) : 100;
+      return { gut, x, y, o: Math.min(1, ph * 6) * (ph < 0.92 ? 1 : (1 - ph) * 12) };
+    }
+    const y = ph < 0.4 ? 10 + ph * 175 : 80 - (ph - 0.4) * 60;
+    const seite = x0 < 100 ? -1 : 1;
+    const x = ph < 0.4 ? x0 : x0 + seite * (ph - 0.4) * 160;
+    return { gut, x, y, o: Math.min(1, ph * 6) * (1 - ph) * blass };
+  });
+  return (
+    <SVG groesse={groesse}>
+      <path d="M36 70 L164 70 L116 124 L116 150 L84 150 L84 124 Z" stroke={FARBEN.akzent} strokeWidth={7} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} />
+      <g opacity={0.5 * p} stroke={FARBEN.neben} strokeWidth={3}>
+        <line x1="56" y1="82" x2="144" y2="82" strokeDasharray="6 8" />
+      </g>
+      {teile.map((k, i) =>
+        k.gut ? (
+          <g key={i} opacity={k.o * p}>
+            <circle cx={k.x} cy={k.y} r={13 + 6 * glut} fill={FARBEN.highlight} opacity={0.25} />
+            <circle cx={k.x} cy={k.y} r={7 + 2 * glut} fill={FARBEN.highlight} />
+          </g>
+        ) : (
+          <rect key={i} x={k.x - 7} y={k.y - 7} width="14" height="14" rx="3" stroke={FARBEN.neben} strokeWidth={4} opacity={k.o * p} transform={`rotate(${t * 120 + i * 40} ${k.x} ${k.y})`} />
+        ),
+      )}
+      <circle cx="100" cy="178" r={16 + 4 * Math.sin(t * 3) + 10 * glut} fill={FARBEN.highlight} opacity={0.15 * p} />
+    </SVG>
+  );
+};
+
+// Kalender: 20 Tage als Raster, ein Tag mit rotem X pulsiert. Ereignis 1 (z. B. „zwanzig“): auf allen anderen Tagen
+// zeichnen sich nacheinander Haken. Ereignis 2 (z. B. „auf“): Haken verblassen, das rote X wird größer.
+const Kalender: React.FC<GrafikProps> = ({ groesse, szene, versatz = 0 }) => {
+  const { t } = useZeit();
+  const p = useZeichnen(1);
+  const tZ = ereignis(szene, versatz, 0, 'zwanzig');
+  const tA = ereignis(szene, versatz, 1, 'auf');
+  const weg = ab(t, tA, 0.8);
+  const ROT = '#F87171';
+  const X_TAG = 7;
+  const zellen = Array.from({ length: 20 }, (_, i) => ({ x: 46 + (i % 5) * 27, y: 84 + Math.floor(i / 5) * 25, i }));
+  const xPuls = 1 + 0.12 * Math.sin(t * 5) + 0.4 * weg;
+  return (
+    <SVG groesse={groesse}>
+      <rect x="26" y="40" width="148" height="140" rx="12" stroke={FARBEN.akzent} strokeWidth={7} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} />
+      <line x1="26" y1="66" x2="174" y2="66" stroke={FARBEN.akzent} strokeWidth={6} opacity={p} />
+      <line x1="62" y1="30" x2="62" y2="50" stroke={FARBEN.neben} strokeWidth={6} opacity={p} />
+      <line x1="138" y1="30" x2="138" y2="50" stroke={FARBEN.neben} strokeWidth={6} opacity={p} />
+      {zellen.map(({ x, y, i }) => {
+        if (i === X_TAG) {
+          return (
+            <g key={i} transform={`translate(${x} ${y}) scale(${xPuls})`} opacity={p}>
+              <circle r="13" fill={ROT} opacity={0.2} />
+              <path d="M-7 -7 L7 7 M7 -7 L-7 7" stroke={ROT} strokeWidth={5} />
+            </g>
+          );
+        }
+        const h = tZ === null ? 0 : interpolate(t, [tZ + i * 0.05, tZ + i * 0.05 + 0.25], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
+        const funkel = 0.15 * Math.sin(t * 3 + i);
+        return (
+          <g key={i} opacity={p}>
+            <circle cx={x} cy={y} r="3" fill={FARBEN.neben} opacity={0.35 + funkel} />
+            <path d={`M${x - 7} ${y} L${x - 2} ${y + 5} L${x + 8} ${y - 6}`} stroke={FARBEN.highlight} strokeWidth={4} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - h} opacity={(1 - 0.85 * weg) * h} />
+          </g>
+        );
+      })}
+    </SVG>
+  );
+};
+
 export const Grafik: React.FC<{ name?: GrafikName; groesse?: number; szene?: Szene; versatz?: number }> = ({
   name = 'keine',
   groesse = 520,
@@ -1523,6 +1609,10 @@ export const Grafik: React.FC<{ name?: GrafikName; groesse?: number; szene?: Sze
         return <Fragezeichen groesse={groesse} szene={szene} versatz={versatz} />;
       case 'ampel':
         return <Ampel groesse={groesse} szene={szene} versatz={versatz} />;
+      case 'sieb':
+        return <Sieb groesse={groesse} szene={szene} versatz={versatz} />;
+      case 'kalender':
+        return <Kalender groesse={groesse} szene={szene} versatz={versatz} />;
       default:
         return null;
     }

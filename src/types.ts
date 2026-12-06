@@ -29,6 +29,8 @@ export type GrafikName =
   | 'lupe'
   | 'fragezeichen'
   | 'ampel'
+  | 'sieb'
+  | 'kalender'
   | 'keine';
 
 export type SzenenTyp = 'hook' | 'schritt' | 'beispiel' | 'merke' | 'outro';
