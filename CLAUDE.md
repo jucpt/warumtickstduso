@@ -18,6 +18,7 @@ Juli ist angehender Erzieher und hat Erfahrung in der Kinder- und Jugendpsychiat
 | #9 | DEIN Kind will IMMER dasselbe Buch? (Wiederholung) | fertig als Boom-Fassung `folge-09-boom.json` (Julis Stimme, Adobe-verbessert, 73,6 s) |
 | #10 | Schiebst DU auch alles auf? (Aufschieben) | fertig als Boom-Fassung `folge-10-boom.json` (Julis Stimme, Adobe-verbessert, 67,5 s) |
 | #11 | DEIN Kind fragt: WARUM? (Warum-Phase) | fertig als Boom-Fassung `folge-11-boom.json` (Julis ElevenLabs-Klon v3, 79,7 s, KI-Label setzen) |
+| #12 | Hast DU wirklich recht? (Bestätigungsfehler) | fertig als Boom-Fassung `folge-12-boom.json` (Julis ElevenLabs-Klon v3, 74,5 s, KI-Label setzen) |
 
 Diese Tabelle nach jeder fertigen Folge aktualisieren. Themen im Wechsel: Kinder-Themen und Themen für alle (z. B. Spotlight-Effekt, Sunk Cost, Prokrastination, Teenager-Schlaf).
 
