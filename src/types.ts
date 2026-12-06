@@ -27,6 +27,8 @@ export type GrafikName =
   | 'gebuesch'
   | 'buch'
   | 'lupe'
+  | 'fragezeichen'
+  | 'ampel'
   | 'keine';
 
 export type SzenenTyp = 'hook' | 'schritt' | 'beispiel' | 'merke' | 'outro';

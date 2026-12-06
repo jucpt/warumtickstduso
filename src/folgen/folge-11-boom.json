@@ -1,0 +1,1283 @@
+{
+  "nummer": 11,
+  "thema": "Warum-Phase: Warum-Fragen sind Lernen in Echtzeit",
+  "variante": "boom",
+  "boom": true,
+  "szenen": [
+    {
+      "typ": "hook",
+      "titel": "DEIN Kind fragt: WARUM?",
+      "highlight": "DEIN Kind",
+      "grafik": "fragezeichen",
+      "momente": [
+        "Warum?"
+      ],
+      "sprechtext": "Dein Kind fragt hundertmal am Tag: Warum?",
+      "effekte": [
+        {
+          "art": "glitch",
+          "bei": 0
+        },
+        {
+          "art": "wackeln",
+          "wort": "hundertmal"
+        },
+        {
+          "art": "slam",
+          "wort": "Warum?",
+          "text": "100 × WARUM?!"
+        }
+      ],
+      "dauer": 3.86,
+      "audio": "audio/folge-11/szene-1.mp3",
+      "woerter": [
+        {
+          "wort": "Dein",
+          "start": 0.15,
+          "ende": 0.51
+        },
+        {
+          "wort": "Kind",
+          "start": 0.51,
+          "ende": 0.87
+        },
+        {
+          "wort": "fragt",
+          "start": 0.87,
+          "ende": 1.29
+        },
+        {
+          "wort": "hundertmal",
+          "start": 1.29,
+          "ende": 1.99
+        },
+        {
+          "wort": "am",
+          "start": 1.99,
+          "ende": 2.24
+        },
+        {
+          "wort": "Tag:",
+          "start": 2.56,
+          "ende": 2.88
+        },
+        {
+          "wort": "Warum?",
+          "start": 2.88,
+          "ende": 3.32
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Hinter allem steckt ein Grund",
+      "highlight": "Grund",
+      "grafik": "lupe",
+      "momente": [
+        "Grund."
+      ],
+      "betonung": "Grund.",
+      "sprechtext": "Das ist kein Nerven. Das ist Forschung! Etwa ab drei Jahren merkt dein Kind: Hinter allem steckt ein Grund. Und den will es wissen.",
+      "effekte": [
+        {
+          "art": "slam",
+          "wort": "Forschung!",
+          "text": "FORSCHUNG!"
+        },
+        {
+          "art": "chip",
+          "wort": "drei",
+          "text": "ca. 3 Jahre"
+        },
+        {
+          "art": "einschlag",
+          "wort": "wissen."
+        }
+      ],
+      "dauer": 9.68,
+      "audio": "audio/folge-11/boom/szene-2a.mp3",
+      "woerter": [
+        {
+          "wort": "Das",
+          "start": 0.15,
+          "ende": 0.37
+        },
+        {
+          "wort": "ist",
+          "start": 0.64,
+          "ende": 1.01
+        },
+        {
+          "wort": "kein",
+          "start": 1.01,
+          "ende": 1.45
+        },
+        {
+          "wort": "Nerven.",
+          "start": 1.45,
+          "ende": 2.03
+        },
+        {
+          "wort": "Das",
+          "start": 2.34,
+          "ende": 2.65
+        },
+        {
+          "wort": "ist",
+          "start": 2.65,
+          "ende": 2.96
+        },
+        {
+          "wort": "Forschung!",
+          "start": 2.96,
+          "ende": 3.6
+        },
+        {
+          "wort": "Etwa",
+          "start": 3.98,
+          "ende": 4.25
+        },
+        {
+          "wort": "ab",
+          "start": 4.25,
+          "ende": 4.43
+        },
+        {
+          "wort": "drei",
+          "start": 4.43,
+          "ende": 4.7
+        },
+        {
+          "wort": "Jahren",
+          "start": 4.7,
+          "ende": 5.05
+        },
+        {
+          "wort": "merkt",
+          "start": 5.05,
+          "ende": 5.36
+        },
+        {
+          "wort": "dein",
+          "start": 5.36,
+          "ende": 5.62
+        },
+        {
+          "wort": "Kind:",
+          "start": 5.62,
+          "ende": 5.89
+        },
+        {
+          "wort": "Hinter",
+          "start": 6.27,
+          "ende": 6.6
+        },
+        {
+          "wort": "allem",
+          "start": 6.6,
+          "ende": 6.89
+        },
+        {
+          "wort": "steckt",
+          "start": 6.89,
+          "ende": 7.22
+        },
+        {
+          "wort": "ein",
+          "start": 7.22,
+          "ende": 7.43
+        },
+        {
+          "wort": "Grund.",
+          "start": 7.43,
+          "ende": 7.72
+        },
+        {
+          "wort": "Und",
+          "start": 8.1,
+          "ende": 8.29
+        },
+        {
+          "wort": "den",
+          "start": 8.29,
+          "ende": 8.48
+        },
+        {
+          "wort": "will",
+          "start": 8.48,
+          "ende": 8.7
+        },
+        {
+          "wort": "es",
+          "start": 8.7,
+          "ende": 8.86
+        },
+        {
+          "wort": "wissen.",
+          "start": 8.86,
+          "ende": 9.15
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Jedes Warum ein Experiment",
+      "highlight": "Experiment",
+      "grafik": "fragezeichen",
+      "fortsetzung": true,
+      "momente": [
+        "Warum muss"
+      ],
+      "betonung": "Experiment.",
+      "sprechtext": "Warum ist der Himmel blau? Warum muss ich schlafen? Jedes Warum ist ein kleines Experiment.",
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "Himmel",
+          "text": "Himmel?"
+        },
+        {
+          "art": "chip",
+          "wort": "schlafen?",
+          "text": "Schlafen?"
+        },
+        {
+          "art": "blitz",
+          "wort": "Experiment."
+        }
+      ],
+      "dauer": 6.47,
+      "audio": "audio/folge-11/boom/szene-2b.mp3",
+      "woerter": [
+        {
+          "wort": "Warum",
+          "start": 0.15,
+          "ende": 0.44
+        },
+        {
+          "wort": "ist",
+          "start": 0.44,
+          "ende": 0.65
+        },
+        {
+          "wort": "der",
+          "start": 0.65,
+          "ende": 0.86
+        },
+        {
+          "wort": "Himmel",
+          "start": 0.86,
+          "ende": 1.19
+        },
+        {
+          "wort": "blau?",
+          "start": 1.19,
+          "ende": 1.44
+        },
+        {
+          "wort": "Warum",
+          "start": 1.82,
+          "ende": 2.13
+        },
+        {
+          "wort": "muss",
+          "start": 2.13,
+          "ende": 2.4
+        },
+        {
+          "wort": "ich",
+          "start": 2.4,
+          "ende": 2.63
+        },
+        {
+          "wort": "schlafen?",
+          "start": 2.63,
+          "ende": 3.07
+        },
+        {
+          "wort": "Jedes",
+          "start": 3.45,
+          "ende": 3.84
+        },
+        {
+          "wort": "Warum",
+          "start": 3.84,
+          "ende": 4.22
+        },
+        {
+          "wort": "ist",
+          "start": 4.22,
+          "ende": 4.5
+        },
+        {
+          "wort": "ein",
+          "start": 4.5,
+          "ende": 4.79
+        },
+        {
+          "wort": "kleines",
+          "start": 4.79,
+          "ende": 5.28
+        },
+        {
+          "wort": "Experiment.",
+          "start": 5.28,
+          "ende": 5.92
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Mehr als 1 Frage pro Minute",
+      "highlight": "pro Minute",
+      "grafik": "stoppuhr",
+      "momente": [
+        "Alltagsgespräche",
+        "Minute."
+      ],
+      "betonung": "Minute.",
+      "sprechtext": "Wie viele Fragen sind das? In einer Studie wurden Alltagsgespräche zwischen Kindern und Eltern aufgenommen. Im Schnitt stellten die Kinder mehr als eine Frage pro Minute.",
+      "effekte": [
+        {
+          "art": "wackeln",
+          "wort": "Fragen"
+        },
+        {
+          "art": "slam",
+          "wort": "Minute.",
+          "text": "1 PRO MINUTE!"
+        }
+      ],
+      "dauer": 10.7,
+      "audio": "audio/folge-11/szene-3.mp3",
+      "woerter": [
+        {
+          "wort": "Wie",
+          "start": 0.15,
+          "ende": 0.39
+        },
+        {
+          "wort": "viele",
+          "start": 0.39,
+          "ende": 0.71
+        },
+        {
+          "wort": "Fragen",
+          "start": 0.71,
+          "ende": 1.08
+        },
+        {
+          "wort": "sind",
+          "start": 1.08,
+          "ende": 1.36
+        },
+        {
+          "wort": "das?",
+          "start": 1.36,
+          "ende": 1.6
+        },
+        {
+          "wort": "In",
+          "start": 1.98,
+          "ende": 2.16
+        },
+        {
+          "wort": "einer",
+          "start": 2.16,
+          "ende": 2.47
+        },
+        {
+          "wort": "Studie",
+          "start": 2.47,
+          "ende": 2.82
+        },
+        {
+          "wort": "wurden",
+          "start": 2.82,
+          "ende": 3.16
+        },
+        {
+          "wort": "Alltagsgespräche",
+          "start": 3.16,
+          "ende": 3.92
+        },
+        {
+          "wort": "zwischen",
+          "start": 3.92,
+          "ende": 4.35
+        },
+        {
+          "wort": "Kindern",
+          "start": 4.35,
+          "ende": 4.74
+        },
+        {
+          "wort": "und",
+          "start": 4.74,
+          "ende": 4.96
+        },
+        {
+          "wort": "Eltern",
+          "start": 4.96,
+          "ende": 5.31
+        },
+        {
+          "wort": "aufgenommen.",
+          "start": 5.31,
+          "ende": 5.86
+        },
+        {
+          "wort": "Im",
+          "start": 6.14,
+          "ende": 6.37
+        },
+        {
+          "wort": "Schnitt",
+          "start": 6.37,
+          "ende": 6.86
+        },
+        {
+          "wort": "stellten",
+          "start": 6.86,
+          "ende": 7.39
+        },
+        {
+          "wort": "die",
+          "start": 7.39,
+          "ende": 7.68
+        },
+        {
+          "wort": "Kinder",
+          "start": 7.68,
+          "ende": 8.11
+        },
+        {
+          "wort": "mehr",
+          "start": 8.11,
+          "ende": 8.44
+        },
+        {
+          "wort": "als",
+          "start": 8.44,
+          "ende": 8.73
+        },
+        {
+          "wort": "eine",
+          "start": 8.73,
+          "ende": 9.06
+        },
+        {
+          "wort": "Frage",
+          "start": 9.06,
+          "ende": 9.44
+        },
+        {
+          "wort": "pro",
+          "start": 9.44,
+          "ende": 9.72
+        },
+        {
+          "wort": "Minute.",
+          "start": 9.72,
+          "ende": 10.16
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Es will die Antwort",
+      "highlight": "Antwort",
+      "grafik": "koepfe",
+      "momente": [
+        "Forscher",
+        "Erklärung,",
+        "zufrieden,"
+      ],
+      "betonung": "Antwort.",
+      "sprechtext": "Und dein Kind will wirklich die Antwort. Forscher haben getestet: Bekamen Kinder eine echte Erklärung, waren sie zufrieden, oder fragten weiter.",
+      "effekte": [
+        {
+          "art": "blitz",
+          "wort": "wirklich"
+        },
+        {
+          "art": "chip",
+          "wort": "zufrieden,",
+          "text": "Erklärung = zufrieden"
+        }
+      ],
+      "dauer": 8.72,
+      "audio": "audio/folge-11/boom/szene-4a.mp3",
+      "woerter": [
+        {
+          "wort": "Und",
+          "start": 0.15,
+          "ende": 0.36
+        },
+        {
+          "wort": "dein",
+          "start": 0.36,
+          "ende": 0.61
+        },
+        {
+          "wort": "Kind",
+          "start": 0.61,
+          "ende": 0.86
+        },
+        {
+          "wort": "will",
+          "start": 0.86,
+          "ende": 1.12
+        },
+        {
+          "wort": "wirklich",
+          "start": 1.12,
+          "ende": 1.52
+        },
+        {
+          "wort": "die",
+          "start": 1.52,
+          "ende": 1.73
+        },
+        {
+          "wort": "Antwort.",
+          "start": 1.73,
+          "ende": 2.1
+        },
+        {
+          "wort": "Forscher",
+          "start": 2.48,
+          "ende": 2.91
+        },
+        {
+          "wort": "haben",
+          "start": 2.91,
+          "ende": 3.22
+        },
+        {
+          "wort": "getestet:",
+          "start": 3.22,
+          "ende": 3.65
+        },
+        {
+          "wort": "Bekamen",
+          "start": 4.03,
+          "ende": 4.46
+        },
+        {
+          "wort": "Kinder",
+          "start": 4.46,
+          "ende": 4.84
+        },
+        {
+          "wort": "eine",
+          "start": 4.84,
+          "ende": 5.13
+        },
+        {
+          "wort": "echte",
+          "start": 5.13,
+          "ende": 5.47
+        },
+        {
+          "wort": "Erklärung,",
+          "start": 5.47,
+          "ende": 5.98
+        },
+        {
+          "wort": "waren",
+          "start": 5.98,
+          "ende": 6.32
+        },
+        {
+          "wort": "sie",
+          "start": 6.32,
+          "ende": 6.56
+        },
+        {
+          "wort": "zufrieden,",
+          "start": 6.56,
+          "ende": 7.08
+        },
+        {
+          "wort": "oder",
+          "start": 7.08,
+          "ende": 7.37
+        },
+        {
+          "wort": "fragten",
+          "start": 7.37,
+          "ende": 7.8
+        },
+        {
+          "wort": "weiter.",
+          "start": 7.8,
+          "ende": 8.18
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Keine Antwort? Nochmal!",
+      "highlight": "Nochmal!",
+      "grafik": "sprechblase",
+      "fortsetzung": true,
+      "betonung": "noch",
+      "sprechtext": "Bekamen sie keine, stellten sie dieselbe Frage einfach noch mal. Es geht also nicht nur um Aufmerksamkeit.",
+      "effekte": [
+        {
+          "art": "stempel",
+          "wort": "noch",
+          "text": "NOCHMAL!"
+        },
+        {
+          "art": "einschlag",
+          "wort": "Aufmerksamkeit."
+        }
+      ],
+      "dauer": 6.24,
+      "audio": "audio/folge-11/boom/szene-4b.mp3",
+      "woerter": [
+        {
+          "wort": "Bekamen",
+          "start": 0.15,
+          "ende": 0.54
+        },
+        {
+          "wort": "sie",
+          "start": 0.54,
+          "ende": 0.77
+        },
+        {
+          "wort": "keine,",
+          "start": 0.77,
+          "ende": 1.08
+        },
+        {
+          "wort": "stellten",
+          "start": 1.08,
+          "ende": 1.52
+        },
+        {
+          "wort": "sie",
+          "start": 1.52,
+          "ende": 1.75
+        },
+        {
+          "wort": "dieselbe",
+          "start": 1.75,
+          "ende": 2.19
+        },
+        {
+          "wort": "Frage",
+          "start": 2.19,
+          "ende": 2.5
+        },
+        {
+          "wort": "einfach",
+          "start": 2.5,
+          "ende": 2.89
+        },
+        {
+          "wort": "noch",
+          "start": 2.89,
+          "ende": 3.16
+        },
+        {
+          "wort": "mal.",
+          "start": 3.16,
+          "ende": 3.39
+        },
+        {
+          "wort": "Es",
+          "start": 3.77,
+          "ende": 3.94
+        },
+        {
+          "wort": "geht",
+          "start": 3.94,
+          "ende": 4.18
+        },
+        {
+          "wort": "also",
+          "start": 4.18,
+          "ende": 4.43
+        },
+        {
+          "wort": "nicht",
+          "start": 4.43,
+          "ende": 4.71
+        },
+        {
+          "wort": "nur",
+          "start": 4.71,
+          "ende": 4.92
+        },
+        {
+          "wort": "um",
+          "start": 4.92,
+          "ende": 5.09
+        },
+        {
+          "wort": "Aufmerksamkeit.",
+          "start": 5.09,
+          "ende": 5.71
+        }
+      ]
+    },
+    {
+      "typ": "beispiel",
+      "titel": "Warum ist die rot?",
+      "highlight": "rot?",
+      "grafik": "ampel",
+      "momente": [
+        "rot?",
+        "fahren"
+      ],
+      "betonung": "rot?",
+      "sprechtext": "Ihr steht an der Ampel. „Warum ist die rot?“ – „Damit die anderen Autos fahren können.“ – „Warum?“ Du bist müde.",
+      "effekte": [
+        {
+          "art": "wackeln",
+          "wort": "Warum?“ Du"
+        },
+        {
+          "art": "chip",
+          "wort": "müde.",
+          "text": "müde"
+        }
+      ],
+      "dauer": 7.18,
+      "audio": "audio/folge-11/boom/szene-5a.mp3",
+      "woerter": [
+        {
+          "wort": "Ihr",
+          "start": 0.15,
+          "ende": 0.34
+        },
+        {
+          "wort": "steht",
+          "start": 0.34,
+          "ende": 0.59
+        },
+        {
+          "wort": "an",
+          "start": 0.59,
+          "ende": 0.74
+        },
+        {
+          "wort": "der",
+          "start": 0.74,
+          "ende": 0.93
+        },
+        {
+          "wort": "Ampel.",
+          "start": 0.93,
+          "ende": 1.18
+        },
+        {
+          "wort": "„Warum",
+          "start": 1.56,
+          "ende": 1.86
+        },
+        {
+          "wort": "ist",
+          "start": 1.86,
+          "ende": 2.08
+        },
+        {
+          "wort": "die",
+          "start": 2.08,
+          "ende": 2.3
+        },
+        {
+          "wort": "rot?“",
+          "start": 2.3,
+          "ende": 2.52
+        },
+        {
+          "wort": "–",
+          "start": 2.9,
+          "ende": 2.98
+        },
+        {
+          "wort": "„Damit",
+          "start": 2.98,
+          "ende": 3.24
+        },
+        {
+          "wort": "die",
+          "start": 3.24,
+          "ende": 3.43
+        },
+        {
+          "wort": "anderen",
+          "start": 3.43,
+          "ende": 3.75
+        },
+        {
+          "wort": "Autos",
+          "start": 3.75,
+          "ende": 4.0
+        },
+        {
+          "wort": "fahren",
+          "start": 4.0,
+          "ende": 4.29
+        },
+        {
+          "wort": "können.“",
+          "start": 4.29,
+          "ende": 4.58
+        },
+        {
+          "wort": "–",
+          "start": 4.96,
+          "ende": 5.09
+        },
+        {
+          "wort": "„Warum?“",
+          "start": 5.09,
+          "ende": 5.5
+        },
+        {
+          "wort": "Du",
+          "start": 5.88,
+          "ende": 6.07
+        },
+        {
+          "wort": "bist",
+          "start": 6.07,
+          "ende": 6.35
+        },
+        {
+          "wort": "müde.",
+          "start": 6.35,
+          "ende": 6.63
+        }
+      ]
+    },
+    {
+      "typ": "beispiel",
+      "titel": "Frag einfach zurück",
+      "highlight": "zurück",
+      "grafik": "koepfe",
+      "fortsetzung": true,
+      "momente": [
+        "glaubst",
+        "Idee.",
+        "nachschauen“,"
+      ],
+      "betonung": "zurückzugeben:",
+      "sprechtext": "Versuch mal, die Frage zurückzugeben: „Was glaubst du denn?“ Oft hat dein Kind schon eine eigene Idee. Und: „Weiß ich nicht, lass es uns nachschauen“, ist auch eine super Antwort.",
+      "effekte": [
+        {
+          "art": "blitz",
+          "wort": "glaubst"
+        },
+        {
+          "art": "stempel",
+          "wort": "super",
+          "text": "SUPER ANTWORT!"
+        }
+      ],
+      "dauer": 10.47,
+      "audio": "audio/folge-11/boom/szene-5b.mp3",
+      "woerter": [
+        {
+          "wort": "Versuch",
+          "start": 0.15,
+          "ende": 0.52
+        },
+        {
+          "wort": "mal,",
+          "start": 0.52,
+          "ende": 0.74
+        },
+        {
+          "wort": "die",
+          "start": 0.74,
+          "ende": 0.96
+        },
+        {
+          "wort": "Frage",
+          "start": 0.96,
+          "ende": 1.25
+        },
+        {
+          "wort": "zurückzugeben:",
+          "start": 1.25,
+          "ende": 1.86
+        },
+        {
+          "wort": "„Was",
+          "start": 2.24,
+          "ende": 2.43
+        },
+        {
+          "wort": "glaubst",
+          "start": 2.43,
+          "ende": 2.75
+        },
+        {
+          "wort": "du",
+          "start": 2.75,
+          "ende": 2.9
+        },
+        {
+          "wort": "denn?“",
+          "start": 2.9,
+          "ende": 3.12
+        },
+        {
+          "wort": "Oft",
+          "start": 3.5,
+          "ende": 3.69
+        },
+        {
+          "wort": "hat",
+          "start": 3.69,
+          "ende": 3.88
+        },
+        {
+          "wort": "dein",
+          "start": 3.88,
+          "ende": 4.11
+        },
+        {
+          "wort": "Kind",
+          "start": 4.11,
+          "ende": 4.33
+        },
+        {
+          "wort": "schon",
+          "start": 4.33,
+          "ende": 4.59
+        },
+        {
+          "wort": "eine",
+          "start": 4.59,
+          "ende": 4.82
+        },
+        {
+          "wort": "eigene",
+          "start": 4.82,
+          "ende": 5.11
+        },
+        {
+          "wort": "Idee.",
+          "start": 5.11,
+          "ende": 5.34
+        },
+        {
+          "wort": "Und:",
+          "start": 5.72,
+          "ende": 6.01
+        },
+        {
+          "wort": "„Weiß",
+          "start": 6.34,
+          "ende": 6.61
+        },
+        {
+          "wort": "ich",
+          "start": 6.61,
+          "ende": 6.85
+        },
+        {
+          "wort": "nicht,",
+          "start": 6.85,
+          "ende": 7.16
+        },
+        {
+          "wort": "lass",
+          "start": 7.16,
+          "ende": 7.44
+        },
+        {
+          "wort": "es",
+          "start": 7.44,
+          "ende": 7.62
+        },
+        {
+          "wort": "uns",
+          "start": 7.62,
+          "ende": 7.86
+        },
+        {
+          "wort": "nachschauen“,",
+          "start": 7.86,
+          "ende": 8.42
+        },
+        {
+          "wort": "ist",
+          "start": 8.42,
+          "ende": 8.66
+        },
+        {
+          "wort": "auch",
+          "start": 8.66,
+          "ende": 8.93
+        },
+        {
+          "wort": "eine",
+          "start": 8.93,
+          "ende": 9.2
+        },
+        {
+          "wort": "super",
+          "start": 9.2,
+          "ende": 9.52
+        },
+        {
+          "wort": "Antwort.",
+          "start": 9.52,
+          "ende": 9.92
+        }
+      ]
+    },
+    {
+      "typ": "merke",
+      "titel": "Fragen lohnt sich.",
+      "highlight": "lohnt sich",
+      "grafik": "gehirn",
+      "betonung": "lohnt",
+      "sprechtext": "Merk dir: Warum-Fragen sind Lernen in Echtzeit. Du musst nicht alles wissen. Wichtig ist, dass dein Kind merkt: Fragen lohnt sich.",
+      "effekte": [
+        {
+          "art": "einschlag",
+          "wort": "Echtzeit."
+        },
+        {
+          "art": "blitz",
+          "wort": "lohnt"
+        }
+      ],
+      "dauer": 9.01,
+      "audio": "audio/folge-11/szene-6.mp3",
+      "woerter": [
+        {
+          "wort": "Merk",
+          "start": 0.15,
+          "ende": 0.45
+        },
+        {
+          "wort": "dir:",
+          "start": 0.45,
+          "ende": 0.7
+        },
+        {
+          "wort": "Warum-Fragen",
+          "start": 1.08,
+          "ende": 1.65
+        },
+        {
+          "wort": "sind",
+          "start": 1.65,
+          "ende": 1.92
+        },
+        {
+          "wort": "Lernen",
+          "start": 1.92,
+          "ende": 2.28
+        },
+        {
+          "wort": "in",
+          "start": 2.28,
+          "ende": 2.47
+        },
+        {
+          "wort": "Echtzeit.",
+          "start": 2.47,
+          "ende": 2.91
+        },
+        {
+          "wort": "Du",
+          "start": 2.91,
+          "ende": 3.1
+        },
+        {
+          "wort": "musst",
+          "start": 3.1,
+          "ende": 3.41
+        },
+        {
+          "wort": "nicht",
+          "start": 3.79,
+          "ende": 4.16
+        },
+        {
+          "wort": "alles",
+          "start": 4.16,
+          "ende": 4.53
+        },
+        {
+          "wort": "wissen.",
+          "start": 4.53,
+          "ende": 4.95
+        },
+        {
+          "wort": "Wichtig",
+          "start": 5.33,
+          "ende": 5.74
+        },
+        {
+          "wort": "ist,",
+          "start": 5.74,
+          "ende": 5.98
+        },
+        {
+          "wort": "dass",
+          "start": 5.98,
+          "ende": 6.26
+        },
+        {
+          "wort": "dein",
+          "start": 6.26,
+          "ende": 6.54
+        },
+        {
+          "wort": "Kind",
+          "start": 6.54,
+          "ende": 6.82
+        },
+        {
+          "wort": "merkt:",
+          "start": 6.82,
+          "ende": 7.15
+        },
+        {
+          "wort": "Fragen",
+          "start": 7.46,
+          "ende": 7.84
+        },
+        {
+          "wort": "lohnt",
+          "start": 7.84,
+          "ende": 8.17
+        },
+        {
+          "wort": "sich.",
+          "start": 8.17,
+          "ende": 8.46
+        }
+      ]
+    },
+    {
+      "typ": "outro",
+      "titel": "DEINE schwierigste Warum-Frage?",
+      "highlight": "DEINE",
+      "sprechtext": "Was war die schwierigste Warum-Frage, die du je beantworten musstest? Schreib es in die Kommentare, und folg mir für mehr.",
+      "effekte": [
+        {
+          "art": "einschlag",
+          "wort": "Kommentare,"
+        }
+      ],
+      "dauer": 7.44,
+      "audio": "audio/folge-11/szene-7.mp3",
+      "woerter": [
+        {
+          "wort": "Was",
+          "start": 0.15,
+          "ende": 0.4
+        },
+        {
+          "wort": "war",
+          "start": 0.4,
+          "ende": 0.65
+        },
+        {
+          "wort": "die",
+          "start": 0.65,
+          "ende": 0.9
+        },
+        {
+          "wort": "schwierigste",
+          "start": 0.9,
+          "ende": 1.55
+        },
+        {
+          "wort": "Warum-Frage,",
+          "start": 1.55,
+          "ende": 2.12
+        },
+        {
+          "wort": "die",
+          "start": 2.12,
+          "ende": 2.37
+        },
+        {
+          "wort": "du",
+          "start": 2.37,
+          "ende": 2.57
+        },
+        {
+          "wort": "je",
+          "start": 2.57,
+          "ende": 2.77
+        },
+        {
+          "wort": "beantworten",
+          "start": 2.77,
+          "ende": 3.38
+        },
+        {
+          "wort": "musstest?",
+          "start": 3.38,
+          "ende": 3.86
+        },
+        {
+          "wort": "Schreib",
+          "start": 4.24,
+          "ende": 4.68
+        },
+        {
+          "wort": "es",
+          "start": 4.68,
+          "ende": 4.89
+        },
+        {
+          "wort": "in",
+          "start": 4.89,
+          "ende": 5.1
+        },
+        {
+          "wort": "die",
+          "start": 5.1,
+          "ende": 5.35
+        },
+        {
+          "wort": "Kommentare,",
+          "start": 5.35,
+          "ende": 5.93
+        },
+        {
+          "wort": "und",
+          "start": 6.18,
+          "ende": 6.31
+        },
+        {
+          "wort": "folg",
+          "start": 6.31,
+          "ende": 6.47
+        },
+        {
+          "wort": "mir",
+          "start": 6.47,
+          "ende": 6.61
+        },
+        {
+          "wort": "für",
+          "start": 6.61,
+          "ende": 6.74
+        },
+        {
+          "wort": "mehr.",
+          "start": 6.74,
+          "ende": 6.9
+        }
+      ]
+    }
+  ]
+}

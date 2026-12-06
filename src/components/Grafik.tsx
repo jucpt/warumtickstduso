@@ -1386,6 +1386,71 @@ const Lupe: React.FC<GrafikProps> = ({ groesse, szene, versatz = 0 }) => {
   );
 };
 
+
+// Fragezeichen: großes Fragezeichen zeichnet sich, wippt dauerhaft, kleine Fragezeichen steigen auf.
+// Ereignis 1 (z. B. „Warum?“): Schwall aus vielen Fragezeichen, gelber Punkt blitzt.
+const FRAGE = 'M70 70 C70 42 90 30 104 30 C124 30 138 44 138 62 C138 82 120 88 108 98 C102 104 100 110 100 120';
+const KLEIN = 'M-8 -8 C-8 -15 -3 -18 1 -18 C6 -18 9 -14 9 -10 C9 -5 4 -3 2 0 C1 1 0 3 0 5';
+const Fragezeichen: React.FC<GrafikProps> = ({ groesse, szene, versatz = 0 }) => {
+  const { t } = useZeit();
+  const p = useZeichnen(1);
+  const tW = ereignis(szene, versatz, 0, 'Warum');
+  const schwall = tW !== null && t >= tW ? Math.min(1, (t - tW) / 1.6) : 0;
+  const puls = ausschlag(t, tW, 0.8);
+  const wippen = Math.sin(t * 2.2) * 6 + zucken(t, tW, 10);
+  const klein = Array.from({ length: 9 }, (_, i) => {
+    const zyklus = 3 + (i % 3);
+    const phase = ((t + i * 0.7) % zyklus) / zyklus;
+    const extra = i >= 4 ? schwall : 1;
+    return { x: 30 + ((i * 37) % 140), y: 180 - phase * 160, o: Math.sin(Math.PI * phase) * extra * p, s: 0.8 + (i % 3) * 0.3 + puls * 0.4 };
+  });
+  return (
+    <SVG groesse={groesse}>
+      {klein.map((k, i) => (
+        <g key={i} transform={`translate(${k.x} ${k.y}) scale(${k.s})`} opacity={k.o * 0.8}>
+          <path d={KLEIN} stroke={i % 4 === 0 ? FARBEN.highlight : FARBEN.neben} strokeWidth={3.5} />
+          <circle cx="0" cy="11" r="2.2" fill={i % 4 === 0 ? FARBEN.highlight : FARBEN.neben} />
+        </g>
+      ))}
+      <g transform={`translate(100 100) rotate(${wippen}) scale(${1 + 0.12 * puls}) translate(-100 -100)`}>
+        <path d={FRAGE} stroke={FARBEN.akzent} strokeWidth={14} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} />
+        <circle cx="100" cy="150" r={(9 + 3 * puls) * p} fill={FARBEN.highlight} />
+        <circle cx="100" cy="150" r={16 + 3 * Math.sin(t * 4)} fill={FARBEN.highlight} opacity={0.18 * p} />
+      </g>
+    </SVG>
+  );
+};
+
+// Ampel: Gehäuse zeichnet sich, das rote Licht glüht und pulsiert. Ereignis 1 (z. B. „rot“): Rot blitzt auf.
+// Ereignis 2 (z. B. „fahren“): Ampel springt über Gelb auf Grün.
+const Ampel: React.FC<GrafikProps> = ({ groesse, szene, versatz = 0 }) => {
+  const { t } = useZeit();
+  const p = useZeichnen(1);
+  const tR = ereignis(szene, versatz, 0, 'rot');
+  const tG = ereignis(szene, versatz, 1, 'fahren');
+  const blitzR = ausschlag(t, tR, 0.8);
+  const gelb = tG !== null && t >= tG - 0.4 && t < tG ? 1 : 0;
+  const gruen = ab(t, tG, 0.2);
+  const glimmen = 0.75 + 0.25 * Math.sin(t * 3);
+  const licht = (cy: number, farbe: string, an: number) => (
+    <g>
+      <circle cx="100" cy={cy} r="20" stroke={FARBEN.neben} strokeWidth={5} opacity={p} />
+      {an > 0 ? <circle cx="100" cy={cy} r={30 + 4 * Math.sin(t * 4)} fill={farbe} opacity={0.2 * an} /> : null}
+      <circle cx="100" cy={cy} r="15" fill={farbe} opacity={an} />
+    </g>
+  );
+  const rot = (1 - gruen) * (gelb ? 0.6 : glimmen) * p;
+  return (
+    <SVG groesse={groesse}>
+      <rect x="66" y="18" width="68" height="160" rx="18" stroke={FARBEN.akzent} strokeWidth={7} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} />
+      <line x1="100" y1="178" x2="100" y2="196" stroke={FARBEN.akzent} strokeWidth={7} opacity={p} />
+      {licht(52, '#F87171', Math.min(1, rot + blitzR))}
+      {licht(98, FARBEN.highlight, gelb)}
+      {licht(144, '#4ADE80', gruen * glimmen)}
+    </SVG>
+  );
+};
+
 export const Grafik: React.FC<{ name?: GrafikName; groesse?: number; szene?: Szene; versatz?: number }> = ({
   name = 'keine',
   groesse = 520,
@@ -1454,6 +1519,10 @@ export const Grafik: React.FC<{ name?: GrafikName; groesse?: number; szene?: Sze
         return <Buch groesse={groesse} szene={szene} versatz={versatz} />;
       case 'lupe':
         return <Lupe groesse={groesse} szene={szene} versatz={versatz} />;
+      case 'fragezeichen':
+        return <Fragezeichen groesse={groesse} szene={szene} versatz={versatz} />;
+      case 'ampel':
+        return <Ampel groesse={groesse} szene={szene} versatz={versatz} />;
       default:
         return null;
     }
