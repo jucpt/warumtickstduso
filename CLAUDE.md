@@ -19,6 +19,9 @@ Juli ist angehender Erzieher und hat Erfahrung in der Kinder- und Jugendpsychiat
 | #10 | Schiebst DU auch alles auf? (Aufschieben) | fertig als Boom-Fassung `folge-10-boom.json` (Julis Stimme, Adobe-verbessert, 67,5 s) |
 | #11 | DEIN Kind fragt: WARUM? (Warum-Phase) | fertig als Boom-Fassung `folge-11-boom.json` (Julis ElevenLabs-Klon v3, 79,7 s, KI-Label setzen) |
 | #12 | Hast DU wirklich recht? (Bestätigungsfehler) | fertig als Boom-Fassung `folge-12-boom.json` (Julis ElevenLabs-Klon v3, 74,5 s, KI-Label setzen) |
+| #13 | Kuckuck! Warum lacht DEIN Baby? (Objektpermanenz) | fertig als Boom-Fassung `folge-13-boom.json` (Julis ElevenLabs-Klon v3, 77,0 s, KI-Label setzen) |
+| #14 | Ein Lied klebt in DEINEM Kopf? (Ohrwurm) | fertig als Boom-Fassung `folge-14-boom.json` (Julis ElevenLabs-Klon v3, 69,3 s, KI-Label setzen) |
+| #15 | DEIN Kind braucht IMMER sein Kuscheltier? (Übergangsobjekt) | fertig als Boom-Fassung `folge-15-boom.json` (Julis ElevenLabs-Klon v3, 78,0 s, KI-Label setzen) |
 
 Diese Tabelle nach jeder fertigen Folge aktualisieren. Themen im Wechsel: Kinder-Themen und Themen für alle (z. B. Spotlight-Effekt, Sunk Cost, Prokrastination, Teenager-Schlaf).
 
