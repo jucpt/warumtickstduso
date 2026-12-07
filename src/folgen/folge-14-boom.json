@@ -1,0 +1,1122 @@
+{
+  "nummer": 14,
+  "thema": "Ohrwurm: Warum Lieder im Kopf hängen bleiben",
+  "variante": "boom",
+  "boom": true,
+  "szenen": [
+    {
+      "typ": "hook",
+      "titel": "Ein Lied klebt in DEINEM Kopf?",
+      "highlight": "DEINEM",
+      "grafik": "noten",
+      "momente": [
+        "Kopf?"
+      ],
+      "sprechtext": "Ein Lied geht dir nicht aus dem Kopf?",
+      "effekte": [
+        {
+          "art": "glitch",
+          "bei": 0
+        },
+        {
+          "art": "wackeln",
+          "wort": "Lied"
+        },
+        {
+          "art": "slam",
+          "wort": "Kopf?",
+          "text": "OHRWURM!"
+        }
+      ],
+      "dauer": 2.47,
+      "audio": "audio/folge-14/szene-1.mp3",
+      "woerter": [
+        {
+          "wort": "Ein",
+          "start": 0.15,
+          "ende": 0.35
+        },
+        {
+          "wort": "Lied",
+          "start": 0.35,
+          "ende": 0.59
+        },
+        {
+          "wort": "geht",
+          "start": 0.59,
+          "ende": 0.82
+        },
+        {
+          "wort": "dir",
+          "start": 0.82,
+          "ende": 1.02
+        },
+        {
+          "wort": "nicht",
+          "start": 1.02,
+          "ende": 1.29
+        },
+        {
+          "wort": "aus",
+          "start": 1.29,
+          "ende": 1.49
+        },
+        {
+          "wort": "dem",
+          "start": 1.49,
+          "ende": 1.69
+        },
+        {
+          "wort": "Kopf?",
+          "start": 1.69,
+          "ende": 1.93
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "9 von 10 kennen das",
+      "highlight": "9 von 10",
+      "grafik": "gehirn",
+      "betonung": "neun",
+      "sprechtext": "Willkommen im Club. In einer großen Umfrage gaben rund neun von zehn Menschen an, mindestens einmal pro Woche einen Ohrwurm zu haben.",
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "Umfrage",
+          "text": "große Umfrage"
+        },
+        {
+          "art": "slam",
+          "wort": "neun",
+          "text": "9 VON 10"
+        },
+        {
+          "art": "einschlag",
+          "wort": "Woche"
+        }
+      ],
+      "dauer": 8.3,
+      "audio": "audio/folge-14/boom/szene-2a.mp3",
+      "woerter": [
+        {
+          "wort": "Willkommen",
+          "start": 0.15,
+          "ende": 0.68
+        },
+        {
+          "wort": "im",
+          "start": 0.68,
+          "ende": 0.87
+        },
+        {
+          "wort": "Club.",
+          "start": 0.87,
+          "ende": 1.14
+        },
+        {
+          "wort": "In",
+          "start": 1.52,
+          "ende": 1.72
+        },
+        {
+          "wort": "einer",
+          "start": 1.72,
+          "ende": 2.05
+        },
+        {
+          "wort": "großen",
+          "start": 2.05,
+          "ende": 2.42
+        },
+        {
+          "wort": "Umfrage",
+          "start": 2.42,
+          "ende": 2.84
+        },
+        {
+          "wort": "gaben",
+          "start": 2.84,
+          "ende": 3.17
+        },
+        {
+          "wort": "rund",
+          "start": 3.17,
+          "ende": 3.46
+        },
+        {
+          "wort": "neun",
+          "start": 3.46,
+          "ende": 3.74
+        },
+        {
+          "wort": "von",
+          "start": 3.74,
+          "ende": 3.98
+        },
+        {
+          "wort": "zehn",
+          "start": 3.98,
+          "ende": 4.27
+        },
+        {
+          "wort": "Menschen",
+          "start": 4.27,
+          "ende": 4.73
+        },
+        {
+          "wort": "an,",
+          "start": 4.73,
+          "ende": 4.93
+        },
+        {
+          "wort": "mindestens",
+          "start": 5.23,
+          "ende": 5.73
+        },
+        {
+          "wort": "einmal",
+          "start": 5.73,
+          "ende": 6.08
+        },
+        {
+          "wort": "pro",
+          "start": 6.08,
+          "ende": 6.3
+        },
+        {
+          "wort": "Woche",
+          "start": 6.3,
+          "ende": 6.6
+        },
+        {
+          "wort": "einen",
+          "start": 6.6,
+          "ende": 6.9
+        },
+        {
+          "wort": "Ohrwurm",
+          "start": 6.9,
+          "ende": 7.29
+        },
+        {
+          "wort": "zu",
+          "start": 7.29,
+          "ende": 7.47
+        },
+        {
+          "wort": "haben.",
+          "start": 7.47,
+          "ende": 7.77
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Musik ohne Musik",
+      "highlight": "ohne",
+      "grafik": "noten",
+      "fortsetzung": true,
+      "momente": [
+        "Vorstellung."
+      ],
+      "betonung": "unwillkürliche",
+      "sprechtext": "Psychologen nennen das unwillkürliche musikalische Vorstellung.",
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "unwillkürliche",
+          "text": "unwillkürlich"
+        }
+      ],
+      "dauer": 4.33,
+      "audio": "audio/folge-14/boom/szene-2b.mp3",
+      "woerter": [
+        {
+          "wort": "Psychologen",
+          "start": 0.15,
+          "ende": 0.83
+        },
+        {
+          "wort": "nennen",
+          "start": 0.83,
+          "ende": 1.27
+        },
+        {
+          "wort": "das",
+          "start": 1.27,
+          "ende": 1.54
+        },
+        {
+          "wort": "unwillkürliche",
+          "start": 1.54,
+          "ende": 2.38
+        },
+        {
+          "wort": "musikalische",
+          "start": 2.38,
+          "ende": 3.12
+        },
+        {
+          "wort": "Vorstellung.",
+          "start": 3.12,
+          "ende": 3.8
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Was macht einen Ohrwurm?",
+      "highlight": "Ohrwurm",
+      "grafik": "welle",
+      "betonung": "Ohrwurm-Songs",
+      "sprechtext": "Warum gerade dieses Lied? Forscher haben typische Ohrwurm-Songs verglichen: eher schnelles Tempo, eine eingängige Melodie und dazu etwas Überraschendes. Oft ist es auch ein Lied, das du kürzlich oder sehr oft gehört hast.",
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "schnelles",
+          "text": "schnell"
+        },
+        {
+          "art": "chip",
+          "wort": "eingängige",
+          "text": "eingängig"
+        },
+        {
+          "art": "chip",
+          "wort": "Überraschendes.",
+          "text": "Überraschung"
+        },
+        {
+          "art": "blitz",
+          "wort": "kürzlich"
+        }
+      ],
+      "dauer": 13.45,
+      "audio": "audio/folge-14/szene-3.mp3",
+      "woerter": [
+        {
+          "wort": "Warum",
+          "start": 0.15,
+          "ende": 0.49
+        },
+        {
+          "wort": "gerade",
+          "start": 0.49,
+          "ende": 0.88
+        },
+        {
+          "wort": "dieses",
+          "start": 0.88,
+          "ende": 1.26
+        },
+        {
+          "wort": "Lied?",
+          "start": 1.26,
+          "ende": 1.56
+        },
+        {
+          "wort": "Forscher",
+          "start": 1.94,
+          "ende": 2.38
+        },
+        {
+          "wort": "haben",
+          "start": 2.38,
+          "ende": 2.69
+        },
+        {
+          "wort": "typische",
+          "start": 2.69,
+          "ende": 3.12
+        },
+        {
+          "wort": "Ohrwurm-Songs",
+          "start": 3.12,
+          "ende": 3.72
+        },
+        {
+          "wort": "verglichen:",
+          "start": 3.72,
+          "ende": 4.24
+        },
+        {
+          "wort": "eher",
+          "start": 4.62,
+          "ende": 4.91
+        },
+        {
+          "wort": "schnelles",
+          "start": 4.91,
+          "ende": 5.41
+        },
+        {
+          "wort": "Tempo,",
+          "start": 5.41,
+          "ende": 5.74
+        },
+        {
+          "wort": "eine",
+          "start": 6.06,
+          "ende": 6.36
+        },
+        {
+          "wort": "eingängige",
+          "start": 6.36,
+          "ende": 6.93
+        },
+        {
+          "wort": "Melodie",
+          "start": 6.93,
+          "ende": 7.37
+        },
+        {
+          "wort": "und",
+          "start": 7.37,
+          "ende": 7.63
+        },
+        {
+          "wort": "dazu",
+          "start": 7.63,
+          "ende": 7.92
+        },
+        {
+          "wort": "etwas",
+          "start": 7.92,
+          "ende": 8.27
+        },
+        {
+          "wort": "Überraschendes.",
+          "start": 8.27,
+          "ende": 9.03
+        },
+        {
+          "wort": "Oft",
+          "start": 9.41,
+          "ende": 9.63
+        },
+        {
+          "wort": "ist",
+          "start": 9.63,
+          "ende": 9.85
+        },
+        {
+          "wort": "es",
+          "start": 9.85,
+          "ende": 10.03
+        },
+        {
+          "wort": "auch",
+          "start": 10.03,
+          "ende": 10.29
+        },
+        {
+          "wort": "ein",
+          "start": 10.29,
+          "ende": 10.51
+        },
+        {
+          "wort": "Lied,",
+          "start": 10.51,
+          "ende": 10.77
+        },
+        {
+          "wort": "das",
+          "start": 10.77,
+          "ende": 10.99
+        },
+        {
+          "wort": "du",
+          "start": 10.99,
+          "ende": 11.16
+        },
+        {
+          "wort": "kürzlich",
+          "start": 11.16,
+          "ende": 11.58
+        },
+        {
+          "wort": "oder",
+          "start": 11.58,
+          "ende": 11.84
+        },
+        {
+          "wort": "sehr",
+          "start": 11.84,
+          "ende": 12.1
+        },
+        {
+          "wort": "oft",
+          "start": 12.1,
+          "ende": 12.32
+        },
+        {
+          "wort": "gehört",
+          "start": 12.32,
+          "ende": 12.66
+        },
+        {
+          "wort": "hast.",
+          "start": 12.66,
+          "ende": 12.92
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Ein Lied in Schleife",
+      "highlight": "Schleife",
+      "grafik": "noten",
+      "momente": [
+        "Schleife"
+      ],
+      "betonung": "Schleife",
+      "sprechtext": "Eine Erklärung: Dein Gehirn hängt an unfertigen Dingen. Hörst du nur einen Ausschnitt, läuft das Stück im Kopf in Schleife weiter. Das ist allerdings noch nicht sicher belegt.",
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "Erklärung:",
+          "text": "eine Erklärung"
+        },
+        {
+          "art": "slam",
+          "wort": "Schleife",
+          "text": "ENDLOS SCHLEIFE"
+        },
+        {
+          "art": "stempel",
+          "wort": "belegt.",
+          "text": "NOCH NICHT SICHER"
+        }
+      ],
+      "dauer": 9.97,
+      "audio": "audio/folge-14/szene-4.mp3",
+      "woerter": [
+        {
+          "wort": "Eine",
+          "start": 0.15,
+          "ende": 0.46
+        },
+        {
+          "wort": "Erklärung:",
+          "start": 0.46,
+          "ende": 1.0
+        },
+        {
+          "wort": "Dein",
+          "start": 1.38,
+          "ende": 1.65
+        },
+        {
+          "wort": "Gehirn",
+          "start": 1.65,
+          "ende": 2.01
+        },
+        {
+          "wort": "hängt",
+          "start": 2.01,
+          "ende": 2.33
+        },
+        {
+          "wort": "an",
+          "start": 2.33,
+          "ende": 2.52
+        },
+        {
+          "wort": "unfertigen",
+          "start": 2.52,
+          "ende": 3.04
+        },
+        {
+          "wort": "Dingen.",
+          "start": 3.04,
+          "ende": 3.4
+        },
+        {
+          "wort": "Hörst",
+          "start": 3.78,
+          "ende": 4.06
+        },
+        {
+          "wort": "du",
+          "start": 4.06,
+          "ende": 4.22
+        },
+        {
+          "wort": "nur",
+          "start": 4.22,
+          "ende": 4.43
+        },
+        {
+          "wort": "einen",
+          "start": 4.43,
+          "ende": 4.7
+        },
+        {
+          "wort": "Ausschnitt,",
+          "start": 4.7,
+          "ende": 5.17
+        },
+        {
+          "wort": "läuft",
+          "start": 5.17,
+          "ende": 5.44
+        },
+        {
+          "wort": "das",
+          "start": 5.44,
+          "ende": 5.65
+        },
+        {
+          "wort": "Stück",
+          "start": 5.65,
+          "ende": 5.92
+        },
+        {
+          "wort": "im",
+          "start": 5.92,
+          "ende": 6.09
+        },
+        {
+          "wort": "Kopf",
+          "start": 6.09,
+          "ende": 6.33
+        },
+        {
+          "wort": "in",
+          "start": 6.33,
+          "ende": 6.5
+        },
+        {
+          "wort": "Schleife",
+          "start": 6.5,
+          "ende": 6.89
+        },
+        {
+          "wort": "weiter.",
+          "start": 6.89,
+          "ende": 7.2
+        },
+        {
+          "wort": "Das",
+          "start": 7.58,
+          "ende": 7.77
+        },
+        {
+          "wort": "ist",
+          "start": 7.77,
+          "ende": 7.95
+        },
+        {
+          "wort": "allerdings",
+          "start": 7.95,
+          "ende": 8.37
+        },
+        {
+          "wort": "noch",
+          "start": 8.37,
+          "ende": 8.59
+        },
+        {
+          "wort": "nicht",
+          "start": 8.59,
+          "ende": 8.85
+        },
+        {
+          "wort": "sicher",
+          "start": 8.85,
+          "ende": 9.13
+        },
+        {
+          "wort": "belegt.",
+          "start": 9.13,
+          "ende": 9.42
+        }
+      ]
+    },
+    {
+      "typ": "beispiel",
+      "titel": "Supermarkt-Song bis ins Bett",
+      "highlight": "Bett",
+      "grafik": "bett",
+      "momente": [
+        "summst",
+        "Einschlafen."
+      ],
+      "betonung": "Einschlafen.",
+      "sprechtext": "Im Supermarkt läuft ein Song, und du summst ihn noch beim Einschlafen.",
+      "effekte": [
+        {
+          "art": "wackeln",
+          "wort": "summst"
+        },
+        {
+          "art": "einschlag",
+          "wort": "Einschlafen."
+        }
+      ],
+      "dauer": 4.25,
+      "audio": "audio/folge-14/boom/szene-5a.mp3",
+      "woerter": [
+        {
+          "wort": "Im",
+          "start": 0.15,
+          "ende": 0.33
+        },
+        {
+          "wort": "Supermarkt",
+          "start": 0.33,
+          "ende": 0.85
+        },
+        {
+          "wort": "läuft",
+          "start": 0.85,
+          "ende": 1.16
+        },
+        {
+          "wort": "ein",
+          "start": 1.16,
+          "ende": 1.38
+        },
+        {
+          "wort": "Song,",
+          "start": 1.38,
+          "ende": 1.65
+        },
+        {
+          "wort": "und",
+          "start": 1.65,
+          "ende": 1.87
+        },
+        {
+          "wort": "du",
+          "start": 1.87,
+          "ende": 2.06
+        },
+        {
+          "wort": "summst",
+          "start": 2.06,
+          "ende": 2.41
+        },
+        {
+          "wort": "ihn",
+          "start": 2.41,
+          "ende": 2.63
+        },
+        {
+          "wort": "noch",
+          "start": 2.63,
+          "ende": 2.9
+        },
+        {
+          "wort": "beim",
+          "start": 2.9,
+          "ende": 3.17
+        },
+        {
+          "wort": "Einschlafen.",
+          "start": 3.17,
+          "ende": 3.72
+        }
+      ]
+    },
+    {
+      "typ": "beispiel",
+      "titel": "Kaugummi oder Sudoku",
+      "highlight": "Kaugummi",
+      "grafik": "gehirn-vorne",
+      "fortsetzung": true,
+      "betonung": "Kaugummi",
+      "sprechtext": "Was helfen kann: Kaugummi kauen. In einer Studie hatten Leute mit Kaugummi weniger Ohrwurm-Gedanken. Oder mach etwas, das dich mittelschwer fordert, zum Beispiel ein Sudoku.",
+      "effekte": [
+        {
+          "art": "slam",
+          "wort": "kauen.",
+          "text": "KAUGUMMI!"
+        },
+        {
+          "art": "chip",
+          "wort": "weniger",
+          "text": "weniger Ohrwurm"
+        },
+        {
+          "art": "stempel",
+          "wort": "Sudoku.",
+          "text": "SUDOKU!"
+        }
+      ],
+      "dauer": 11.43,
+      "audio": "audio/folge-14/boom/szene-5b.mp3",
+      "woerter": [
+        {
+          "wort": "Was",
+          "start": 0.15,
+          "ende": 0.47
+        },
+        {
+          "wort": "helfen",
+          "start": 0.85,
+          "ende": 1.31
+        },
+        {
+          "wort": "kann:",
+          "start": 1.31,
+          "ende": 1.66
+        },
+        {
+          "wort": "Kaugummi",
+          "start": 2.04,
+          "ende": 2.51
+        },
+        {
+          "wort": "kauen.",
+          "start": 2.51,
+          "ende": 2.84
+        },
+        {
+          "wort": "In",
+          "start": 3.22,
+          "ende": 3.42
+        },
+        {
+          "wort": "einer",
+          "start": 3.42,
+          "ende": 3.75
+        },
+        {
+          "wort": "Studie",
+          "start": 3.75,
+          "ende": 4.12
+        },
+        {
+          "wort": "hatten",
+          "start": 4.12,
+          "ende": 4.49
+        },
+        {
+          "wort": "Leute",
+          "start": 4.49,
+          "ende": 4.82
+        },
+        {
+          "wort": "mit",
+          "start": 4.82,
+          "ende": 5.06
+        },
+        {
+          "wort": "Kaugummi",
+          "start": 5.06,
+          "ende": 5.52
+        },
+        {
+          "wort": "weniger",
+          "start": 5.52,
+          "ende": 5.94
+        },
+        {
+          "wort": "Ohrwurm-Gedanken.",
+          "start": 5.94,
+          "ende": 6.71
+        },
+        {
+          "wort": "Oder",
+          "start": 7.09,
+          "ende": 7.36
+        },
+        {
+          "wort": "mach",
+          "start": 7.36,
+          "ende": 7.62
+        },
+        {
+          "wort": "etwas,",
+          "start": 7.62,
+          "ende": 7.93
+        },
+        {
+          "wort": "das",
+          "start": 7.93,
+          "ende": 8.15
+        },
+        {
+          "wort": "dich",
+          "start": 8.15,
+          "ende": 8.42
+        },
+        {
+          "wort": "mittelschwer",
+          "start": 8.42,
+          "ende": 9.01
+        },
+        {
+          "wort": "fordert,",
+          "start": 9.01,
+          "ende": 9.4
+        },
+        {
+          "wort": "zum",
+          "start": 9.67,
+          "ende": 9.89
+        },
+        {
+          "wort": "Beispiel",
+          "start": 9.89,
+          "ende": 10.32
+        },
+        {
+          "wort": "ein",
+          "start": 10.32,
+          "ende": 10.54
+        },
+        {
+          "wort": "Sudoku.",
+          "start": 10.54,
+          "ende": 10.89
+        }
+      ]
+    },
+    {
+      "typ": "merke",
+      "titel": "Ablenken statt ankämpfen.",
+      "highlight": "Ablenken",
+      "grafik": "herz",
+      "betonung": "ablenken",
+      "sprechtext": "Merk dir: Ein Ohrwurm ist kein Fehler, sondern ganz normales Gedächtnis. Kämpf nicht verbissen dagegen an, lenk dich lieber ab. Meistens geht er dann von allein.",
+      "effekte": [
+        {
+          "art": "einschlag",
+          "wort": "Gedächtnis."
+        },
+        {
+          "art": "blitz",
+          "wort": "lenk"
+        }
+      ],
+      "dauer": 9.82,
+      "audio": "audio/folge-14/szene-6.mp3",
+      "woerter": [
+        {
+          "wort": "Merk",
+          "start": 0.15,
+          "ende": 0.47
+        },
+        {
+          "wort": "dir:",
+          "start": 0.47,
+          "ende": 0.74
+        },
+        {
+          "wort": "Ein",
+          "start": 1.08,
+          "ende": 1.33
+        },
+        {
+          "wort": "Ohrwurm",
+          "start": 1.33,
+          "ende": 1.76
+        },
+        {
+          "wort": "ist",
+          "start": 1.76,
+          "ende": 2.02
+        },
+        {
+          "wort": "kein",
+          "start": 2.02,
+          "ende": 2.31
+        },
+        {
+          "wort": "Fehler,",
+          "start": 2.31,
+          "ende": 2.7
+        },
+        {
+          "wort": "sondern",
+          "start": 2.7,
+          "ende": 3.13
+        },
+        {
+          "wort": "ganz",
+          "start": 3.13,
+          "ende": 3.43
+        },
+        {
+          "wort": "normales",
+          "start": 3.43,
+          "ende": 3.91
+        },
+        {
+          "wort": "Gedächtnis.",
+          "start": 3.91,
+          "ende": 4.48
+        },
+        {
+          "wort": "Kämpf",
+          "start": 4.86,
+          "ende": 5.15
+        },
+        {
+          "wort": "nicht",
+          "start": 5.15,
+          "ende": 5.43
+        },
+        {
+          "wort": "verbissen",
+          "start": 5.43,
+          "ende": 5.87
+        },
+        {
+          "wort": "dagegen",
+          "start": 5.87,
+          "ende": 6.24
+        },
+        {
+          "wort": "an,",
+          "start": 6.24,
+          "ende": 6.41
+        },
+        {
+          "wort": "lenk",
+          "start": 6.41,
+          "ende": 6.66
+        },
+        {
+          "wort": "dich",
+          "start": 6.66,
+          "ende": 6.9
+        },
+        {
+          "wort": "lieber",
+          "start": 6.9,
+          "ende": 7.23
+        },
+        {
+          "wort": "ab.",
+          "start": 7.23,
+          "ende": 7.4
+        },
+        {
+          "wort": "Meistens",
+          "start": 7.78,
+          "ende": 8.15
+        },
+        {
+          "wort": "geht",
+          "start": 8.15,
+          "ende": 8.38
+        },
+        {
+          "wort": "er",
+          "start": 8.38,
+          "ende": 8.54
+        },
+        {
+          "wort": "dann",
+          "start": 8.54,
+          "ende": 8.77
+        },
+        {
+          "wort": "von",
+          "start": 8.77,
+          "ende": 8.97
+        },
+        {
+          "wort": "allein.",
+          "start": 8.97,
+          "ende": 9.27
+        }
+      ]
+    },
+    {
+      "typ": "outro",
+      "titel": "DEIN Ohrwurm gerade?",
+      "highlight": "DEIN",
+      "sprechtext": "Welcher Ohrwurm verfolgt dich gerade? Schreib es in die Kommentare und folg mir für mehr.",
+      "effekte": [
+        {
+          "art": "einschlag",
+          "wort": "Kommentare"
+        }
+      ],
+      "dauer": 5.24,
+      "audio": "audio/folge-14/szene-7.mp3",
+      "woerter": [
+        {
+          "wort": "Welcher",
+          "start": 0.15,
+          "ende": 0.54
+        },
+        {
+          "wort": "Ohrwurm",
+          "start": 0.54,
+          "ende": 0.92
+        },
+        {
+          "wort": "verfolgt",
+          "start": 0.92,
+          "ende": 1.35
+        },
+        {
+          "wort": "dich",
+          "start": 1.35,
+          "ende": 1.61
+        },
+        {
+          "wort": "gerade?",
+          "start": 1.61,
+          "ende": 1.96
+        },
+        {
+          "wort": "Schreib",
+          "start": 2.34,
+          "ende": 2.68
+        },
+        {
+          "wort": "es",
+          "start": 2.68,
+          "ende": 2.84
+        },
+        {
+          "wort": "in",
+          "start": 2.84,
+          "ende": 3.0
+        },
+        {
+          "wort": "die",
+          "start": 3.0,
+          "ende": 3.2
+        },
+        {
+          "wort": "Kommentare",
+          "start": 3.2,
+          "ende": 3.65
+        },
+        {
+          "wort": "und",
+          "start": 3.65,
+          "ende": 3.84
+        },
+        {
+          "wort": "folg",
+          "start": 3.84,
+          "ende": 4.07
+        },
+        {
+          "wort": "mir",
+          "start": 4.07,
+          "ende": 4.27
+        },
+        {
+          "wort": "für",
+          "start": 4.27,
+          "ende": 4.47
+        },
+        {
+          "wort": "mehr.",
+          "start": 4.47,
+          "ende": 4.7
+        }
+      ]
+    }
+  ]
+}

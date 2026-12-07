@@ -1537,6 +1537,122 @@ const Kalender: React.FC<GrafikProps> = ({ groesse, szene, versatz = 0 }) => {
   );
 };
 
+// Kuckuck: Babygesicht, zwei Hände verdecken die Augen und gehen alle ~2,5 s auf und zu.
+// Ereignis 1 (z. B. „Kuckuck“/„Treffer“): Hände fliegen auf, Gesicht strahlt, gelbe Funken.
+const Kuckuck: React.FC<GrafikProps> = ({ groesse, szene, versatz = 0 }) => {
+  const { t } = useZeit();
+  const p = useZeichnen(1);
+  const tK = ereignis(szene, versatz, 0, 'Kuckuck', 'Treffer');
+  const funken = ausschlag(t, tK, 1);
+  const zyklus = ((t + 0.6) % 2.5) / 2.5;
+  const ruhig = zyklus < 0.45 ? 0 : zyklus < 0.55 ? (zyklus - 0.45) / 0.1 : zyklus < 0.9 ? 1 : 1 - (zyklus - 0.9) / 0.1;
+  const offen = Math.max(ruhig, tK !== null && t >= tK && t < tK + 1.2 ? 1 : 0);
+  const lachen = offen;
+  const hand = (seite: number) => {
+    const dx = seite * (offen * 46);
+    const dy = offen * 14;
+    return (
+      <g transform={`translate(${dx} ${dy}) rotate(${seite * offen * 20} ${100 + seite * 22} 92)`}>
+        <rect x={seite < 0 ? 64 : 102} y="74" width="34" height="38" rx="15" fill={FARBEN.hintergrund} stroke={FARBEN.akzent} strokeWidth={6} opacity={p} />
+      </g>
+    );
+  };
+  const zacken = (cx: number, cy: number, r: number) =>
+    Array.from({ length: 10 }, (_, i) => {
+      const a = (Math.PI / 5) * i - Math.PI / 2;
+      const rr = i % 2 === 0 ? r : r * 0.45;
+      return `${(cx + rr * Math.cos(a)).toFixed(1)},${(cy + rr * Math.sin(a)).toFixed(1)}`;
+    }).join(' ');
+  return (
+    <SVG groesse={groesse}>
+      <circle cx="100" cy="100" r="62" stroke={FARBEN.neben} strokeWidth={7} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} />
+      <path d="M92 40 C96 30 108 30 106 40" stroke={FARBEN.neben} strokeWidth={5} opacity={p} />
+      <g opacity={p}>
+        <circle cx="80" cy="92" r="6" fill={FARBEN.text} />
+        <circle cx="120" cy="92" r="6" fill={FARBEN.text} />
+        <path d={`M80 124 Q100 ${126 + 16 * lachen} 120 124`} stroke={FARBEN.akzent} strokeWidth={6} />
+        <circle cx="66" cy="114" r="7" fill={FARBEN.akzent} opacity={0.35 * lachen} />
+        <circle cx="134" cy="114" r="7" fill={FARBEN.akzent} opacity={0.35 * lachen} />
+      </g>
+      {hand(-1)}
+      {hand(1)}
+      {funken > 0
+        ? [[34, 40], [168, 46], [26, 150], [172, 154]].map(([fx, fy], i) => (
+            <polygon key={i} points={zacken(fx, fy, 11 * funken)} fill={FARBEN.highlight} opacity={funken} />
+          ))
+        : null}
+      <circle cx="100" cy="178" r={5 + Math.sin(t * 3)} fill={FARBEN.highlight} opacity={p} />
+    </SVG>
+  );
+};
+
+// Noten: Kopf im Profil, Noten kreisen in einer Endlosschleife um den Kopf.
+// Ereignis 1 (z. B. „Schleife“/„Ohrwurm“): Kreis wird schneller und leuchtet gelb auf.
+const Noten: React.FC<GrafikProps> = ({ groesse, szene, versatz = 0 }) => {
+  const { t } = useZeit();
+  const p = useZeichnen(1);
+  const tS = ereignis(szene, versatz, 0, 'Schleife', 'Ohrwurm');
+  const puls = ausschlag(t, tS, 1);
+  const extra = tS !== null && t > tS ? Math.min(1.5, (t - tS) * 1.5) : 0;
+  const winkel = t * 1.4 + extra * 2.5;
+  const note = (i: number) => {
+    const a = winkel + (i * Math.PI * 2) / 5;
+    const x = 104 + Math.cos(a) * 70;
+    const y = 96 + Math.sin(a) * 34;
+    const gelb = i === 0 || puls > 0.3;
+    const f = gelb ? FARBEN.highlight : FARBEN.neben;
+    return (
+      <g key={i} transform={`translate(${x} ${y}) scale(${0.9 + 0.3 * puls})`} opacity={p * (0.55 + 0.45 * Math.sin(a) ** 2)}>
+        <ellipse cx="-5" cy="8" rx="7" ry="5.5" fill={f} transform="rotate(-20 -5 8)" />
+        <line x1="1" y1="7" x2="1" y2="-14" stroke={f} strokeWidth={4} />
+        {i % 2 === 0 ? <path d="M1 -14 Q10 -10 9 -2" stroke={f} strokeWidth={4} /> : null}
+      </g>
+    );
+  };
+  return (
+    <SVG groesse={groesse}>
+      <ellipse cx="104" cy="96" rx="70" ry="34" stroke={FARBEN.linie} strokeWidth={3} opacity={0.6 * p} strokeDasharray="4 10" />
+      <path d={KOPF_LINKS} stroke={FARBEN.akzent} strokeWidth={7} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} transform="translate(30 0)" />
+      {[0, 1, 2, 3, 4].map(note)}
+      <circle cx="104" cy="96" r={8 + 8 * puls} fill={FARBEN.highlight} opacity={0.15 + 0.3 * puls} />
+    </SVG>
+  );
+};
+
+// Kuscheltier: Hase mit langen Ohren, atmet ruhig, ein Ohr wackelt ab und zu.
+// Ereignis 1 (z. B. „Kuscheltier“/„eigenes“): Herz auf dem Bauch leuchtet gelb und schlägt.
+const Kuscheltier: React.FC<GrafikProps> = ({ groesse, szene, versatz = 0 }) => {
+  const { t } = useZeit();
+  const p = useZeichnen(1.2);
+  const tH = ereignis(szene, versatz, 0, 'Kuscheltier', 'eigenes');
+  const herz = ab(t, tH, 0.4);
+  const schlag = ausschlag(t, tH, 0.7) + (tH !== null && t > tH ? 0.15 * Math.max(0, Math.sin(t * 6)) : 0);
+  const atmen = 1 + 0.03 * Math.sin(t * 2);
+  const ohr = Math.sin(t * 1.7) > 0.85 ? Math.sin(t * 20) * 8 : 0;
+  const strich = (d: string, farbe = FARBEN.neben) => <path d={d} stroke={farbe} strokeWidth={6} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} />;
+  return (
+    <SVG groesse={groesse}>
+      <g transform={`translate(100 120) scale(${atmen}) translate(-100 -120)`}>
+        <g transform={`rotate(${-8 + ohr} 86 62)`}>{strich('M86 62 C70 40 70 10 82 8 C94 8 96 40 94 60', FARBEN.akzent)}</g>
+        <g transform="rotate(10 114 62)">{strich('M106 60 C104 40 106 8 118 8 C130 10 130 40 114 62', FARBEN.akzent)}</g>
+        <circle cx="100" cy="82" r="26" stroke={FARBEN.akzent} strokeWidth={7} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} />
+        <g opacity={p}>
+          <circle cx="91" cy="80" r="4" fill={FARBEN.text} />
+          <circle cx="109" cy="80" r="4" fill={FARBEN.text} />
+          <path d="M94 92 Q100 97 106 92" stroke={FARBEN.neben} strokeWidth={4} />
+        </g>
+        {strich('M78 104 C60 120 60 168 82 178 L118 178 C140 168 140 120 122 104')}
+        {strich('M74 128 C58 124 52 136 60 144')}
+        {strich('M126 128 C142 124 148 136 140 144')}
+        <g transform={`translate(100 142) scale(${0.2 * herz * (1 + 0.3 * schlag)}) translate(-100 -105)`} opacity={herz}>
+          <path d={HERZ} fill={FARBEN.highlight} />
+        </g>
+      </g>
+      <circle cx="100" cy="142" r={22 + 4 * Math.sin(t * 3)} fill={FARBEN.highlight} opacity={0.12 * herz} />
+    </SVG>
+  );
+};
+
 export const Grafik: React.FC<{ name?: GrafikName; groesse?: number; szene?: Szene; versatz?: number }> = ({
   name = 'keine',
   groesse = 520,
@@ -1613,6 +1729,12 @@ export const Grafik: React.FC<{ name?: GrafikName; groesse?: number; szene?: Sze
         return <Sieb groesse={groesse} szene={szene} versatz={versatz} />;
       case 'kalender':
         return <Kalender groesse={groesse} szene={szene} versatz={versatz} />;
+      case 'kuckuck':
+        return <Kuckuck groesse={groesse} szene={szene} versatz={versatz} />;
+      case 'noten':
+        return <Noten groesse={groesse} szene={szene} versatz={versatz} />;
+      case 'kuscheltier':
+        return <Kuscheltier groesse={groesse} szene={szene} versatz={versatz} />;
       default:
         return null;
     }

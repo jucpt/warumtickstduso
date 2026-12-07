@@ -31,6 +31,9 @@ export type GrafikName =
   | 'ampel'
   | 'sieb'
   | 'kalender'
+  | 'kuckuck'
+  | 'noten'
+  | 'kuscheltier'
   | 'keine';
 
 export type SzenenTyp = 'hook' | 'schritt' | 'beispiel' | 'merke' | 'outro';

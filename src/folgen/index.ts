@@ -13,5 +13,8 @@ import folge09Boom from './folge-09-boom.json';
 import folge10Boom from './folge-10-boom.json';
 import folge11Boom from './folge-11-boom.json';
 import folge12Boom from './folge-12-boom.json';
+import folge13Boom from './folge-13-boom.json';
+import folge14Boom from './folge-14-boom.json';
+import folge15Boom from './folge-15-boom.json';
 
-export const folgen: Folge[] = [folge01 as Folge, folge02 as Folge, folge03 as Folge, folge04 as Folge, folge05 as Folge, folge06 as Folge, folge06Boom as Folge, folge07Boom as Folge, folge08Boom as Folge, folge09Boom as Folge, folge10Boom as Folge, folge11Boom as Folge, folge12Boom as Folge];
+export const folgen: Folge[] = [folge01 as Folge, folge02 as Folge, folge03 as Folge, folge04 as Folge, folge05 as Folge, folge06 as Folge, folge06Boom as Folge, folge07Boom as Folge, folge08Boom as Folge, folge09Boom as Folge, folge10Boom as Folge, folge11Boom as Folge, folge12Boom as Folge, folge13Boom as Folge, folge14Boom as Folge, folge15Boom as Folge];

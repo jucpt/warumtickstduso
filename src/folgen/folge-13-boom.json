@@ -1,0 +1,1270 @@
+{
+  "nummer": 13,
+  "thema": "Kuckuck: Warum Babys das Spiel lieben (Objektpermanenz)",
+  "variante": "boom",
+  "boom": true,
+  "szenen": [
+    {
+      "typ": "hook",
+      "titel": "Kuckuck! Warum lacht DEIN Baby?",
+      "highlight": "DEIN Baby",
+      "grafik": "kuckuck",
+      "momente": [
+        "Kuckuck!"
+      ],
+      "sprechtext": "Kuckuck! Warum lacht dein Baby jedes Mal?",
+      "effekte": [
+        {
+          "art": "glitch",
+          "bei": 0
+        },
+        {
+          "art": "wackeln",
+          "wort": "lacht"
+        },
+        {
+          "art": "slam",
+          "wort": "Mal?",
+          "text": "JEDES MAL!"
+        }
+      ],
+      "dauer": 3.34,
+      "audio": "audio/folge-13/szene-1.mp3",
+      "woerter": [
+        {
+          "wort": "Kuckuck!",
+          "start": 0.15,
+          "ende": 0.6
+        },
+        {
+          "wort": "Warum",
+          "start": 0.98,
+          "ende": 1.31
+        },
+        {
+          "wort": "lacht",
+          "start": 1.31,
+          "ende": 1.64
+        },
+        {
+          "wort": "dein",
+          "start": 1.64,
+          "ende": 1.93
+        },
+        {
+          "wort": "Baby",
+          "start": 1.93,
+          "ende": 2.22
+        },
+        {
+          "wort": "jedes",
+          "start": 2.22,
+          "ende": 2.55
+        },
+        {
+          "wort": "Mal?",
+          "start": 2.55,
+          "ende": 2.79
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Ein echter Zaubertrick",
+      "highlight": "Zaubertrick",
+      "grafik": "gehirn",
+      "betonung": "Zaubertrick.",
+      "sprechtext": "Für ein Baby ist Kuckuck ein echter Zaubertrick. Ganz kleine Babys verstehen noch nicht sicher: Was ich nicht sehe, ist trotzdem da. Psychologen nennen das Objektpermanenz.",
+      "effekte": [
+        {
+          "art": "blitz",
+          "wort": "Zaubertrick."
+        },
+        {
+          "art": "stempel",
+          "wort": "trotzdem",
+          "text": "TROTZDEM DA!"
+        },
+        {
+          "art": "chip",
+          "wort": "Objektpermanenz.",
+          "text": "Objektpermanenz"
+        }
+      ],
+      "dauer": 10.89,
+      "audio": "audio/folge-13/szene-2.mp3",
+      "woerter": [
+        {
+          "wort": "Für",
+          "start": 0.15,
+          "ende": 0.4
+        },
+        {
+          "wort": "ein",
+          "start": 0.4,
+          "ende": 0.65
+        },
+        {
+          "wort": "Baby",
+          "start": 0.65,
+          "ende": 0.94
+        },
+        {
+          "wort": "ist",
+          "start": 0.94,
+          "ende": 1.19
+        },
+        {
+          "wort": "Kuckuck",
+          "start": 1.19,
+          "ende": 1.62
+        },
+        {
+          "wort": "ein",
+          "start": 1.62,
+          "ende": 1.87
+        },
+        {
+          "wort": "echter",
+          "start": 1.87,
+          "ende": 2.26
+        },
+        {
+          "wort": "Zaubertrick.",
+          "start": 2.26,
+          "ende": 2.87
+        },
+        {
+          "wort": "Ganz",
+          "start": 3.25,
+          "ende": 3.5
+        },
+        {
+          "wort": "kleine",
+          "start": 3.5,
+          "ende": 3.82
+        },
+        {
+          "wort": "Babys",
+          "start": 3.82,
+          "ende": 4.11
+        },
+        {
+          "wort": "verstehen",
+          "start": 4.11,
+          "ende": 4.55
+        },
+        {
+          "wort": "noch",
+          "start": 4.55,
+          "ende": 4.8
+        },
+        {
+          "wort": "nicht",
+          "start": 4.8,
+          "ende": 5.09
+        },
+        {
+          "wort": "sicher:",
+          "start": 5.09,
+          "ende": 5.41
+        },
+        {
+          "wort": "Was",
+          "start": 5.79,
+          "ende": 6.02
+        },
+        {
+          "wort": "ich",
+          "start": 6.02,
+          "ende": 6.24
+        },
+        {
+          "wort": "nicht",
+          "start": 6.24,
+          "ende": 6.55
+        },
+        {
+          "wort": "sehe,",
+          "start": 6.55,
+          "ende": 6.82
+        },
+        {
+          "wort": "ist",
+          "start": 6.82,
+          "ende": 7.05
+        },
+        {
+          "wort": "trotzdem",
+          "start": 7.05,
+          "ende": 7.48
+        },
+        {
+          "wort": "da.",
+          "start": 7.48,
+          "ende": 7.67
+        },
+        {
+          "wort": "Psychologen",
+          "start": 8.05,
+          "ende": 8.74
+        },
+        {
+          "wort": "nennen",
+          "start": 8.74,
+          "ende": 9.17
+        },
+        {
+          "wort": "das",
+          "start": 9.17,
+          "ende": 9.46
+        },
+        {
+          "wort": "Objektpermanenz.",
+          "start": 9.46,
+          "ende": 10.35
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Weg ist weg?",
+      "highlight": "weg?",
+      "grafik": "gucken",
+      "momente": [
+        "Spielzeug",
+        "Monaten"
+      ],
+      "betonung": "Decke,",
+      "sprechtext": "Der Psychologe Jean Piaget beobachtete: Versteckt man ein Spielzeug unter einer Decke, suchen Babys oft erst mit etwa acht Monaten gezielt danach.",
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "Piaget",
+          "text": "Jean Piaget"
+        },
+        {
+          "art": "slam",
+          "wort": "acht",
+          "text": "CA. 8 MONATE"
+        }
+      ],
+      "dauer": 8.85,
+      "audio": "audio/folge-13/boom/szene-3a.mp3",
+      "woerter": [
+        {
+          "wort": "Der",
+          "start": 0.15,
+          "ende": 0.42
+        },
+        {
+          "wort": "Psychologe",
+          "start": 0.42,
+          "ende": 1.04
+        },
+        {
+          "wort": "Jean",
+          "start": 1.04,
+          "ende": 1.37
+        },
+        {
+          "wort": "Piaget",
+          "start": 1.37,
+          "ende": 1.79
+        },
+        {
+          "wort": "beobachtete:",
+          "start": 1.79,
+          "ende": 2.46
+        },
+        {
+          "wort": "Versteckt",
+          "start": 2.84,
+          "ende": 3.32
+        },
+        {
+          "wort": "man",
+          "start": 3.32,
+          "ende": 3.55
+        },
+        {
+          "wort": "ein",
+          "start": 3.55,
+          "ende": 3.78
+        },
+        {
+          "wort": "Spielzeug",
+          "start": 3.78,
+          "ende": 4.26
+        },
+        {
+          "wort": "unter",
+          "start": 4.26,
+          "ende": 4.58
+        },
+        {
+          "wort": "einer",
+          "start": 4.58,
+          "ende": 4.89
+        },
+        {
+          "wort": "Decke,",
+          "start": 4.89,
+          "ende": 5.2
+        },
+        {
+          "wort": "suchen",
+          "start": 5.2,
+          "ende": 5.56
+        },
+        {
+          "wort": "Babys",
+          "start": 5.56,
+          "ende": 5.87
+        },
+        {
+          "wort": "oft",
+          "start": 5.87,
+          "ende": 6.1
+        },
+        {
+          "wort": "erst",
+          "start": 6.1,
+          "ende": 6.38
+        },
+        {
+          "wort": "mit",
+          "start": 6.38,
+          "ende": 6.61
+        },
+        {
+          "wort": "etwa",
+          "start": 6.61,
+          "ende": 6.88
+        },
+        {
+          "wort": "acht",
+          "start": 6.88,
+          "ende": 7.15
+        },
+        {
+          "wort": "Monaten",
+          "start": 7.15,
+          "ende": 7.55
+        },
+        {
+          "wort": "gezielt",
+          "start": 7.55,
+          "ende": 7.94
+        },
+        {
+          "wort": "danach.",
+          "start": 7.94,
+          "ende": 8.3
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Eine Ahnung haben sie schon",
+      "highlight": "Ahnung",
+      "grafik": "lupe",
+      "fortsetzung": true,
+      "momente": [
+        "früher."
+      ],
+      "betonung": "Ahnung",
+      "sprechtext": "Spätere Studien zeigen: Eine Ahnung haben sie schon früher. Ganz sicher sind sie sich aber noch nicht.",
+      "effekte": [
+        {
+          "art": "blitz",
+          "wort": "Ahnung"
+        },
+        {
+          "art": "wackeln",
+          "wort": "sicher"
+        }
+      ],
+      "dauer": 6.13,
+      "audio": "audio/folge-13/boom/szene-3b.mp3",
+      "woerter": [
+        {
+          "wort": "Spätere",
+          "start": 0.15,
+          "ende": 0.58
+        },
+        {
+          "wort": "Studien",
+          "start": 0.58,
+          "ende": 1.01
+        },
+        {
+          "wort": "zeigen:",
+          "start": 1.01,
+          "ende": 1.4
+        },
+        {
+          "wort": "Eine",
+          "start": 1.78,
+          "ende": 2.01
+        },
+        {
+          "wort": "Ahnung",
+          "start": 2.01,
+          "ende": 2.32
+        },
+        {
+          "wort": "haben",
+          "start": 2.32,
+          "ende": 2.59
+        },
+        {
+          "wort": "sie",
+          "start": 2.59,
+          "ende": 2.79
+        },
+        {
+          "wort": "schon",
+          "start": 2.79,
+          "ende": 3.05
+        },
+        {
+          "wort": "früher.",
+          "start": 3.05,
+          "ende": 3.36
+        },
+        {
+          "wort": "Ganz",
+          "start": 3.74,
+          "ende": 3.96
+        },
+        {
+          "wort": "sicher",
+          "start": 3.96,
+          "ende": 4.25
+        },
+        {
+          "wort": "sind",
+          "start": 4.25,
+          "ende": 4.47
+        },
+        {
+          "wort": "sie",
+          "start": 4.47,
+          "ende": 4.66
+        },
+        {
+          "wort": "sich",
+          "start": 4.66,
+          "ende": 4.88
+        },
+        {
+          "wort": "aber",
+          "start": 4.88,
+          "ende": 5.1
+        },
+        {
+          "wort": "noch",
+          "start": 5.1,
+          "ende": 5.32
+        },
+        {
+          "wort": "nicht.",
+          "start": 5.32,
+          "ende": 5.58
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Weg … und Treffer!",
+      "highlight": "Treffer!",
+      "grafik": "kuckuck",
+      "momente": [
+        "Treffer!"
+      ],
+      "betonung": "Treffer!",
+      "sprechtext": "Genau das macht Kuckuck so spannend. Dein Gesicht verschwindet, dein Baby erwartet, dass du wiederkommst, und dann Treffer!",
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "erwartet,",
+          "text": "Erwartung"
+        },
+        {
+          "art": "slam",
+          "wort": "Treffer!",
+          "text": "TREFFER!"
+        }
+      ],
+      "dauer": 8.17,
+      "audio": "audio/folge-13/boom/szene-4a.mp3",
+      "woerter": [
+        {
+          "wort": "Genau",
+          "start": 0.15,
+          "ende": 0.51
+        },
+        {
+          "wort": "das",
+          "start": 0.51,
+          "ende": 0.77
+        },
+        {
+          "wort": "macht",
+          "start": 0.77,
+          "ende": 1.12
+        },
+        {
+          "wort": "Kuckuck",
+          "start": 1.12,
+          "ende": 1.57
+        },
+        {
+          "wort": "so",
+          "start": 1.57,
+          "ende": 1.78
+        },
+        {
+          "wort": "spannend.",
+          "start": 1.78,
+          "ende": 2.28
+        },
+        {
+          "wort": "Dein",
+          "start": 2.66,
+          "ende": 2.95
+        },
+        {
+          "wort": "Gesicht",
+          "start": 2.95,
+          "ende": 3.37
+        },
+        {
+          "wort": "verschwindet,",
+          "start": 3.37,
+          "ende": 4.01
+        },
+        {
+          "wort": "dein",
+          "start": 4.01,
+          "ende": 4.3
+        },
+        {
+          "wort": "Baby",
+          "start": 4.3,
+          "ende": 4.59
+        },
+        {
+          "wort": "erwartet,",
+          "start": 4.59,
+          "ende": 5.05
+        },
+        {
+          "wort": "dass",
+          "start": 5.05,
+          "ende": 5.34
+        },
+        {
+          "wort": "du",
+          "start": 5.34,
+          "ende": 5.54
+        },
+        {
+          "wort": "wiederkommst,",
+          "start": 5.54,
+          "ende": 6.18
+        },
+        {
+          "wort": "und",
+          "start": 6.18,
+          "ende": 6.42
+        },
+        {
+          "wort": "dann",
+          "start": 6.42,
+          "ende": 6.71
+        },
+        {
+          "wort": "Treffer!",
+          "start": 7.06,
+          "ende": 7.62
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Falsches Gesicht? Weniger Lachen",
+      "highlight": "Weniger",
+      "grafik": "koepfe",
+      "fortsetzung": true,
+      "momente": [
+        "Experiment",
+        "andere",
+        "Erwartung."
+      ],
+      "betonung": "weniger,",
+      "sprechtext": "In einem Experiment lächelten Babys weniger, wenn hinter dem Tuch plötzlich eine andere Person auftauchte. Sie haben also eine klare Erwartung.",
+      "effekte": [
+        {
+          "art": "wackeln",
+          "wort": "andere"
+        },
+        {
+          "art": "stempel",
+          "wort": "Erwartung.",
+          "text": "ERWARTUNG!"
+        }
+      ],
+      "dauer": 8.25,
+      "audio": "audio/folge-13/boom/szene-4b.mp3",
+      "woerter": [
+        {
+          "wort": "In",
+          "start": 0.15,
+          "ende": 0.34
+        },
+        {
+          "wort": "einem",
+          "start": 0.34,
+          "ende": 0.65
+        },
+        {
+          "wort": "Experiment",
+          "start": 0.65,
+          "ende": 1.17
+        },
+        {
+          "wort": "lächelten",
+          "start": 1.17,
+          "ende": 1.65
+        },
+        {
+          "wort": "Babys",
+          "start": 1.65,
+          "ende": 1.97
+        },
+        {
+          "wort": "weniger,",
+          "start": 1.97,
+          "ende": 2.37
+        },
+        {
+          "wort": "wenn",
+          "start": 2.37,
+          "ende": 2.64
+        },
+        {
+          "wort": "hinter",
+          "start": 2.64,
+          "ende": 2.99
+        },
+        {
+          "wort": "dem",
+          "start": 2.99,
+          "ende": 3.22
+        },
+        {
+          "wort": "Tuch",
+          "start": 3.22,
+          "ende": 3.49
+        },
+        {
+          "wort": "plötzlich",
+          "start": 3.49,
+          "ende": 3.98
+        },
+        {
+          "wort": "eine",
+          "start": 3.98,
+          "ende": 4.25
+        },
+        {
+          "wort": "andere",
+          "start": 4.25,
+          "ende": 4.6
+        },
+        {
+          "wort": "Person",
+          "start": 4.6,
+          "ende": 4.96
+        },
+        {
+          "wort": "auftauchte.",
+          "start": 4.96,
+          "ende": 5.48
+        },
+        {
+          "wort": "Sie",
+          "start": 5.86,
+          "ende": 6.09
+        },
+        {
+          "wort": "haben",
+          "start": 6.09,
+          "ende": 6.39
+        },
+        {
+          "wort": "also",
+          "start": 6.39,
+          "ende": 6.66
+        },
+        {
+          "wort": "eine",
+          "start": 6.66,
+          "ende": 6.93
+        },
+        {
+          "wort": "klare",
+          "start": 6.93,
+          "ende": 7.24
+        },
+        {
+          "wort": "Erwartung.",
+          "start": 7.24,
+          "ende": 7.71
+        }
+      ]
+    },
+    {
+      "typ": "beispiel",
+      "titel": "Du gehst raus, Baby weint",
+      "highlight": "weint",
+      "grafik": "welle",
+      "betonung": "weint",
+      "sprechtext": "Du gehst kurz aus dem Zimmer, und dein Baby weint sofort. Klingt komisch, aber auch das ist ein Fortschritt: Dein Baby weiß jetzt, dass du irgendwo bist, nur eben nicht hier.",
+      "effekte": [
+        {
+          "art": "wackeln",
+          "wort": "weint"
+        },
+        {
+          "art": "slam",
+          "wort": "Fortschritt:",
+          "text": "FORTSCHRITT!"
+        }
+      ],
+      "dauer": 10.13,
+      "audio": "audio/folge-13/boom/szene-5a.mp3",
+      "woerter": [
+        {
+          "wort": "Du",
+          "start": 0.15,
+          "ende": 0.33
+        },
+        {
+          "wort": "gehst",
+          "start": 0.33,
+          "ende": 0.64
+        },
+        {
+          "wort": "kurz",
+          "start": 0.64,
+          "ende": 0.91
+        },
+        {
+          "wort": "aus",
+          "start": 0.91,
+          "ende": 1.13
+        },
+        {
+          "wort": "dem",
+          "start": 1.13,
+          "ende": 1.36
+        },
+        {
+          "wort": "Zimmer,",
+          "start": 1.36,
+          "ende": 1.71
+        },
+        {
+          "wort": "und",
+          "start": 1.71,
+          "ende": 1.93
+        },
+        {
+          "wort": "dein",
+          "start": 1.93,
+          "ende": 2.2
+        },
+        {
+          "wort": "Baby",
+          "start": 2.2,
+          "ende": 2.46
+        },
+        {
+          "wort": "weint",
+          "start": 2.46,
+          "ende": 2.77
+        },
+        {
+          "wort": "sofort.",
+          "start": 2.77,
+          "ende": 3.12
+        },
+        {
+          "wort": "Klingt",
+          "start": 3.5,
+          "ende": 3.84
+        },
+        {
+          "wort": "komisch,",
+          "start": 3.84,
+          "ende": 4.22
+        },
+        {
+          "wort": "aber",
+          "start": 4.6,
+          "ende": 4.8
+        },
+        {
+          "wort": "auch",
+          "start": 4.8,
+          "ende": 4.99
+        },
+        {
+          "wort": "das",
+          "start": 4.99,
+          "ende": 5.16
+        },
+        {
+          "wort": "ist",
+          "start": 5.16,
+          "ende": 5.33
+        },
+        {
+          "wort": "ein",
+          "start": 5.33,
+          "ende": 5.49
+        },
+        {
+          "wort": "Fortschritt:",
+          "start": 5.49,
+          "ende": 5.9
+        },
+        {
+          "wort": "Dein",
+          "start": 6.27,
+          "ende": 6.53
+        },
+        {
+          "wort": "Baby",
+          "start": 6.53,
+          "ende": 6.79
+        },
+        {
+          "wort": "weiß",
+          "start": 6.79,
+          "ende": 7.05
+        },
+        {
+          "wort": "jetzt,",
+          "start": 7.05,
+          "ende": 7.35
+        },
+        {
+          "wort": "dass",
+          "start": 7.35,
+          "ende": 7.61
+        },
+        {
+          "wort": "du",
+          "start": 7.61,
+          "ende": 7.79
+        },
+        {
+          "wort": "irgendwo",
+          "start": 7.79,
+          "ende": 8.21
+        },
+        {
+          "wort": "bist,",
+          "start": 8.21,
+          "ende": 8.47
+        },
+        {
+          "wort": "nur",
+          "start": 8.76,
+          "ende": 8.94
+        },
+        {
+          "wort": "eben",
+          "start": 8.94,
+          "ende": 9.14
+        },
+        {
+          "wort": "nicht",
+          "start": 9.14,
+          "ende": 9.38
+        },
+        {
+          "wort": "hier.",
+          "start": 9.38,
+          "ende": 9.59
+        }
+      ]
+    },
+    {
+      "typ": "beispiel",
+      "titel": "Tschüss sagen hilft",
+      "highlight": "Tschüss",
+      "grafik": "zusammen",
+      "fortsetzung": true,
+      "momente": [
+        "Tschüss,",
+        "Flur",
+        "zuverlässig"
+      ],
+      "betonung": "Tschüss,",
+      "sprechtext": "Was hilft: Sag kurz Tschüss, sprich vom Flur aus weiter und komm zuverlässig zurück.",
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "Tschüss,",
+          "text": "Tschüss sagen"
+        },
+        {
+          "art": "chip",
+          "wort": "Flur",
+          "text": "weiterreden"
+        },
+        {
+          "art": "einschlag",
+          "wort": "zurück."
+        }
+      ],
+      "dauer": 5.64,
+      "audio": "audio/folge-13/boom/szene-5b.mp3",
+      "woerter": [
+        {
+          "wort": "Was",
+          "start": 0.15,
+          "ende": 0.4
+        },
+        {
+          "wort": "hilft:",
+          "start": 0.4,
+          "ende": 0.75
+        },
+        {
+          "wort": "Sag",
+          "start": 1.13,
+          "ende": 1.37
+        },
+        {
+          "wort": "kurz",
+          "start": 1.37,
+          "ende": 1.66
+        },
+        {
+          "wort": "Tschüss,",
+          "start": 1.66,
+          "ende": 2.08
+        },
+        {
+          "wort": "sprich",
+          "start": 2.08,
+          "ende": 2.45
+        },
+        {
+          "wort": "vom",
+          "start": 2.45,
+          "ende": 2.69
+        },
+        {
+          "wort": "Flur",
+          "start": 2.69,
+          "ende": 2.98
+        },
+        {
+          "wort": "aus",
+          "start": 2.98,
+          "ende": 3.22
+        },
+        {
+          "wort": "weiter",
+          "start": 3.22,
+          "ende": 3.59
+        },
+        {
+          "wort": "und",
+          "start": 3.59,
+          "ende": 3.84
+        },
+        {
+          "wort": "komm",
+          "start": 3.84,
+          "ende": 4.12
+        },
+        {
+          "wort": "zuverlässig",
+          "start": 4.12,
+          "ende": 4.72
+        },
+        {
+          "wort": "zurück.",
+          "start": 4.72,
+          "ende": 5.09
+        }
+      ]
+    },
+    {
+      "typ": "merke",
+      "titel": "Was weggeht, kommt wieder.",
+      "highlight": "kommt wieder",
+      "grafik": "herz",
+      "betonung": "wieder.",
+      "sprechtext": "Merk dir: Kuckuck ist nicht nur Spaß, sondern Training. Dein Baby übt: Was weggeht, kommt wieder. Und genau das braucht es, wenn du mal kurz rausgehst.",
+      "effekte": [
+        {
+          "art": "einschlag",
+          "wort": "Training."
+        },
+        {
+          "art": "blitz",
+          "wort": "wieder."
+        }
+      ],
+      "dauer": 9.82,
+      "audio": "audio/folge-13/szene-6.mp3",
+      "woerter": [
+        {
+          "wort": "Merk",
+          "start": 0.15,
+          "ende": 0.47
+        },
+        {
+          "wort": "dir:",
+          "start": 0.47,
+          "ende": 0.74
+        },
+        {
+          "wort": "Kuckuck",
+          "start": 1.07,
+          "ende": 1.5
+        },
+        {
+          "wort": "ist",
+          "start": 1.5,
+          "ende": 1.74
+        },
+        {
+          "wort": "nicht",
+          "start": 1.74,
+          "ende": 2.08
+        },
+        {
+          "wort": "nur",
+          "start": 2.08,
+          "ende": 2.32
+        },
+        {
+          "wort": "Spaß,",
+          "start": 2.32,
+          "ende": 2.61
+        },
+        {
+          "wort": "sondern",
+          "start": 2.61,
+          "ende": 3.04
+        },
+        {
+          "wort": "Training.",
+          "start": 3.04,
+          "ende": 3.51
+        },
+        {
+          "wort": "Dein",
+          "start": 3.89,
+          "ende": 4.19
+        },
+        {
+          "wort": "Baby",
+          "start": 4.19,
+          "ende": 4.49
+        },
+        {
+          "wort": "übt:",
+          "start": 4.49,
+          "ende": 4.74
+        },
+        {
+          "wort": "Was",
+          "start": 5.03,
+          "ende": 5.27
+        },
+        {
+          "wort": "weggeht,",
+          "start": 5.27,
+          "ende": 5.7
+        },
+        {
+          "wort": "kommt",
+          "start": 5.7,
+          "ende": 6.03
+        },
+        {
+          "wort": "wieder.",
+          "start": 6.03,
+          "ende": 6.41
+        },
+        {
+          "wort": "Und",
+          "start": 6.79,
+          "ende": 6.99
+        },
+        {
+          "wort": "genau",
+          "start": 6.99,
+          "ende": 7.27
+        },
+        {
+          "wort": "das",
+          "start": 7.27,
+          "ende": 7.48
+        },
+        {
+          "wort": "braucht",
+          "start": 7.48,
+          "ende": 7.83
+        },
+        {
+          "wort": "es,",
+          "start": 7.83,
+          "ende": 8.0
+        },
+        {
+          "wort": "wenn",
+          "start": 8.0,
+          "ende": 8.24
+        },
+        {
+          "wort": "du",
+          "start": 8.24,
+          "ende": 8.41
+        },
+        {
+          "wort": "mal",
+          "start": 8.41,
+          "ende": 8.61
+        },
+        {
+          "wort": "kurz",
+          "start": 8.61,
+          "ende": 8.85
+        },
+        {
+          "wort": "rausgehst.",
+          "start": 8.85,
+          "ende": 9.28
+        }
+      ]
+    },
+    {
+      "typ": "outro",
+      "titel": "Wobei lacht DEIN Baby am meisten?",
+      "highlight": "DEIN Baby",
+      "sprechtext": "Bei welchem Spiel lacht dein Baby am meisten? Schreib es in die Kommentare und folg mir für mehr.",
+      "effekte": [
+        {
+          "art": "einschlag",
+          "wort": "Kommentare"
+        }
+      ],
+      "dauer": 5.74,
+      "audio": "audio/folge-13/szene-7.mp3",
+      "woerter": [
+        {
+          "wort": "Bei",
+          "start": 0.15,
+          "ende": 0.37
+        },
+        {
+          "wort": "welchem",
+          "start": 0.37,
+          "ende": 0.74
+        },
+        {
+          "wort": "Spiel",
+          "start": 0.74,
+          "ende": 1.04
+        },
+        {
+          "wort": "lacht",
+          "start": 1.04,
+          "ende": 1.33
+        },
+        {
+          "wort": "dein",
+          "start": 1.33,
+          "ende": 1.59
+        },
+        {
+          "wort": "Baby",
+          "start": 1.59,
+          "ende": 1.85
+        },
+        {
+          "wort": "am",
+          "start": 1.85,
+          "ende": 2.02
+        },
+        {
+          "wort": "meisten?",
+          "start": 2.02,
+          "ende": 2.4
+        },
+        {
+          "wort": "Schreib",
+          "start": 2.78,
+          "ende": 3.13
+        },
+        {
+          "wort": "es",
+          "start": 3.13,
+          "ende": 3.3
+        },
+        {
+          "wort": "in",
+          "start": 3.3,
+          "ende": 3.46
+        },
+        {
+          "wort": "die",
+          "start": 3.46,
+          "ende": 3.66
+        },
+        {
+          "wort": "Kommentare",
+          "start": 3.66,
+          "ende": 4.12
+        },
+        {
+          "wort": "und",
+          "start": 4.12,
+          "ende": 4.33
+        },
+        {
+          "wort": "folg",
+          "start": 4.33,
+          "ende": 4.57
+        },
+        {
+          "wort": "mir",
+          "start": 4.57,
+          "ende": 4.77
+        },
+        {
+          "wort": "für",
+          "start": 4.77,
+          "ende": 4.97
+        },
+        {
+          "wort": "mehr.",
+          "start": 4.97,
+          "ende": 5.21
+        }
+      ]
+    }
+  ]
+}

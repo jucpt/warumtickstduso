@@ -1,0 +1,1340 @@
+{
+  "nummer": 15,
+  "thema": "Kuscheltier: Warum Kinder ihr Übergangsobjekt brauchen",
+  "variante": "boom",
+  "boom": true,
+  "szenen": [
+    {
+      "typ": "hook",
+      "titel": "DEIN Kind braucht IMMER sein Kuscheltier?",
+      "highlight": "DEIN Kind",
+      "grafik": "kuscheltier",
+      "momente": [
+        "Kuscheltier?"
+      ],
+      "sprechtext": "Dein Kind braucht IMMER sein Kuscheltier?",
+      "effekte": [
+        {
+          "art": "glitch",
+          "bei": 0
+        },
+        {
+          "art": "wackeln",
+          "wort": "IMMER"
+        },
+        {
+          "art": "slam",
+          "wort": "Kuscheltier?",
+          "text": "IMMER!"
+        }
+      ],
+      "dauer": 2.74,
+      "audio": "audio/folge-15/szene-1.mp3",
+      "woerter": [
+        {
+          "wort": "Dein",
+          "start": 0.15,
+          "ende": 0.42
+        },
+        {
+          "wort": "Kind",
+          "start": 0.42,
+          "ende": 0.68
+        },
+        {
+          "wort": "braucht",
+          "start": 0.68,
+          "ende": 1.07
+        },
+        {
+          "wort": "IMMER",
+          "start": 1.07,
+          "ende": 1.38
+        },
+        {
+          "wort": "sein",
+          "start": 1.38,
+          "ende": 1.65
+        },
+        {
+          "wort": "Kuscheltier?",
+          "start": 1.65,
+          "ende": 2.2
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Das Übergangsobjekt",
+      "highlight": "Übergangsobjekt",
+      "grafik": "buch",
+      "momente": [
+        "Winnicott."
+      ],
+      "betonung": "Übergangsobjekt.",
+      "sprechtext": "Psychologen nennen das ein Übergangsobjekt. Geprägt hat den Begriff der Kinderarzt Donald Winnicott.",
+      "effekte": [
+        {
+          "art": "slam",
+          "wort": "Übergangsobjekt.",
+          "text": "ÜBERGANGS- OBJEKT"
+        },
+        {
+          "art": "chip",
+          "wort": "Winnicott.",
+          "text": "Donald Winnicott"
+        }
+      ],
+      "dauer": 6.16,
+      "audio": "audio/folge-15/boom/szene-2a.mp3",
+      "woerter": [
+        {
+          "wort": "Psychologen",
+          "start": 0.15,
+          "ende": 0.78
+        },
+        {
+          "wort": "nennen",
+          "start": 0.78,
+          "ende": 1.17
+        },
+        {
+          "wort": "das",
+          "start": 1.17,
+          "ende": 1.42
+        },
+        {
+          "wort": "ein",
+          "start": 1.42,
+          "ende": 1.68
+        },
+        {
+          "wort": "Übergangsobjekt.",
+          "start": 1.68,
+          "ende": 2.49
+        },
+        {
+          "wort": "Geprägt",
+          "start": 2.87,
+          "ende": 3.26
+        },
+        {
+          "wort": "hat",
+          "start": 3.26,
+          "ende": 3.48
+        },
+        {
+          "wort": "den",
+          "start": 3.48,
+          "ende": 3.7
+        },
+        {
+          "wort": "Begriff",
+          "start": 3.7,
+          "ende": 4.09
+        },
+        {
+          "wort": "der",
+          "start": 4.09,
+          "ende": 4.31
+        },
+        {
+          "wort": "Kinderarzt",
+          "start": 4.31,
+          "ende": 4.82
+        },
+        {
+          "wort": "Donald",
+          "start": 4.82,
+          "ende": 5.16
+        },
+        {
+          "wort": "Winnicott.",
+          "start": 5.16,
+          "ende": 5.63
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Ein Stück Geborgenheit",
+      "highlight": "Geborgenheit",
+      "grafik": "kuscheltier",
+      "fortsetzung": true,
+      "momente": [
+        "Geborgenheit"
+      ],
+      "betonung": "Geborgenheit",
+      "sprechtext": "Gemeint ist ein Ding, das ein Stück Geborgenheit trägt: das Kuscheltier, die Schmusedecke, das Spucktuch.",
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "Kuscheltier,",
+          "text": "Kuscheltier"
+        },
+        {
+          "art": "chip",
+          "wort": "Schmusedecke,",
+          "text": "Schmusedecke"
+        },
+        {
+          "art": "chip",
+          "wort": "Spucktuch.",
+          "text": "Spucktuch"
+        }
+      ],
+      "dauer": 6.24,
+      "audio": "audio/folge-15/boom/szene-2b.mp3",
+      "woerter": [
+        {
+          "wort": "Gemeint",
+          "start": 0.15,
+          "ende": 0.54
+        },
+        {
+          "wort": "ist",
+          "start": 0.54,
+          "ende": 0.76
+        },
+        {
+          "wort": "ein",
+          "start": 0.76,
+          "ende": 0.98
+        },
+        {
+          "wort": "Ding,",
+          "start": 0.98,
+          "ende": 1.25
+        },
+        {
+          "wort": "das",
+          "start": 1.25,
+          "ende": 1.47
+        },
+        {
+          "wort": "ein",
+          "start": 1.47,
+          "ende": 1.7
+        },
+        {
+          "wort": "Stück",
+          "start": 1.7,
+          "ende": 2.0
+        },
+        {
+          "wort": "Geborgenheit",
+          "start": 2.0,
+          "ende": 2.59
+        },
+        {
+          "wort": "trägt:",
+          "start": 2.97,
+          "ende": 3.29
+        },
+        {
+          "wort": "das",
+          "start": 3.29,
+          "ende": 3.53
+        },
+        {
+          "wort": "Kuscheltier,",
+          "start": 3.53,
+          "ende": 4.11
+        },
+        {
+          "wort": "die",
+          "start": 4.11,
+          "ende": 4.34
+        },
+        {
+          "wort": "Schmusedecke,",
+          "start": 4.34,
+          "ende": 4.96
+        },
+        {
+          "wort": "das",
+          "start": 4.96,
+          "ende": 5.2
+        },
+        {
+          "wort": "Spucktuch.",
+          "start": 5.2,
+          "ende": 5.69
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Eine Brücke zu dir",
+      "highlight": "Brücke",
+      "grafik": "zusammen",
+      "momente": [
+        "Brücke"
+      ],
+      "betonung": "Brücke",
+      "sprechtext": "Es hilft deinem Kind bei Übergängen: vom Wachsein zum Schlafen, von zu Hause in die Kita. Wenn du nicht da bist, ist das Kuscheltier eine Art Brücke zu dir. Das ist kein Zeichen von Schwäche, sondern eine Strategie, sich selbst zu beruhigen.",
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "Schlafen,",
+          "text": "Einschlafen"
+        },
+        {
+          "art": "chip",
+          "wort": "Kita.",
+          "text": "Kita"
+        },
+        {
+          "art": "einschlag",
+          "wort": "Brücke"
+        },
+        {
+          "art": "stempel",
+          "wort": "Strategie,",
+          "text": "STRATEGIE!"
+        }
+      ],
+      "dauer": 14.02,
+      "audio": "audio/folge-15/szene-3.mp3",
+      "woerter": [
+        {
+          "wort": "Es",
+          "start": 0.15,
+          "ende": 0.32
+        },
+        {
+          "wort": "hilft",
+          "start": 0.32,
+          "ende": 0.62
+        },
+        {
+          "wort": "deinem",
+          "start": 0.62,
+          "ende": 0.95
+        },
+        {
+          "wort": "Kind",
+          "start": 0.95,
+          "ende": 1.2
+        },
+        {
+          "wort": "bei",
+          "start": 1.2,
+          "ende": 1.41
+        },
+        {
+          "wort": "Übergängen:",
+          "start": 1.41,
+          "ende": 1.9
+        },
+        {
+          "wort": "vom",
+          "start": 2.28,
+          "ende": 2.54
+        },
+        {
+          "wort": "Wachsein",
+          "start": 2.54,
+          "ende": 3.04
+        },
+        {
+          "wort": "zum",
+          "start": 3.04,
+          "ende": 3.3
+        },
+        {
+          "wort": "Schlafen,",
+          "start": 3.3,
+          "ende": 3.8
+        },
+        {
+          "wort": "von",
+          "start": 4.16,
+          "ende": 4.37
+        },
+        {
+          "wort": "zu",
+          "start": 4.37,
+          "ende": 4.55
+        },
+        {
+          "wort": "Hause",
+          "start": 4.55,
+          "ende": 4.83
+        },
+        {
+          "wort": "in",
+          "start": 4.83,
+          "ende": 5.01
+        },
+        {
+          "wort": "die",
+          "start": 5.01,
+          "ende": 5.22
+        },
+        {
+          "wort": "Kita.",
+          "start": 5.22,
+          "ende": 5.47
+        },
+        {
+          "wort": "Wenn",
+          "start": 5.85,
+          "ende": 6.09
+        },
+        {
+          "wort": "du",
+          "start": 6.09,
+          "ende": 6.26
+        },
+        {
+          "wort": "nicht",
+          "start": 6.26,
+          "ende": 6.54
+        },
+        {
+          "wort": "da",
+          "start": 6.54,
+          "ende": 6.71
+        },
+        {
+          "wort": "bist,",
+          "start": 6.71,
+          "ende": 6.95
+        },
+        {
+          "wort": "ist",
+          "start": 6.95,
+          "ende": 7.16
+        },
+        {
+          "wort": "das",
+          "start": 7.16,
+          "ende": 7.36
+        },
+        {
+          "wort": "Kuscheltier",
+          "start": 7.36,
+          "ende": 7.87
+        },
+        {
+          "wort": "eine",
+          "start": 7.87,
+          "ende": 8.11
+        },
+        {
+          "wort": "Art",
+          "start": 8.11,
+          "ende": 8.32
+        },
+        {
+          "wort": "Brücke",
+          "start": 8.32,
+          "ende": 8.64
+        },
+        {
+          "wort": "zu",
+          "start": 8.64,
+          "ende": 8.8
+        },
+        {
+          "wort": "dir.",
+          "start": 8.8,
+          "ende": 9.01
+        },
+        {
+          "wort": "Das",
+          "start": 9.39,
+          "ende": 9.61
+        },
+        {
+          "wort": "ist",
+          "start": 9.61,
+          "ende": 9.83
+        },
+        {
+          "wort": "kein",
+          "start": 9.83,
+          "ende": 10.1
+        },
+        {
+          "wort": "Zeichen",
+          "start": 10.1,
+          "ende": 10.48
+        },
+        {
+          "wort": "von",
+          "start": 10.48,
+          "ende": 10.7
+        },
+        {
+          "wort": "Schwäche,",
+          "start": 10.7,
+          "ende": 11.12
+        },
+        {
+          "wort": "sondern",
+          "start": 11.12,
+          "ende": 11.51
+        },
+        {
+          "wort": "eine",
+          "start": 11.51,
+          "ende": 11.77
+        },
+        {
+          "wort": "Strategie,",
+          "start": 11.77,
+          "ende": 12.23
+        },
+        {
+          "wort": "sich",
+          "start": 12.23,
+          "ende": 12.49
+        },
+        {
+          "wort": "selbst",
+          "start": 12.49,
+          "ende": 12.84
+        },
+        {
+          "wort": "zu",
+          "start": 12.84,
+          "ende": 13.02
+        },
+        {
+          "wort": "beruhigen.",
+          "start": 13.02,
+          "ende": 13.48
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Die Kopiermaschine",
+      "highlight": "Kopiermaschine",
+      "grafik": "fragezeichen",
+      "momente": [
+        "kopieren."
+      ],
+      "betonung": "Maschine",
+      "sprechtext": "Wie besonders es ist, zeigt ein Experiment: Man erzählte Kindern, eine Maschine könne Dinge exakt kopieren.",
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "Experiment:",
+          "text": "Experiment"
+        },
+        {
+          "art": "wackeln",
+          "wort": "exakt"
+        }
+      ],
+      "dauer": 6.94,
+      "audio": "audio/folge-15/boom/szene-4a.mp3",
+      "woerter": [
+        {
+          "wort": "Wie",
+          "start": 0.15,
+          "ende": 0.4
+        },
+        {
+          "wort": "besonders",
+          "start": 0.4,
+          "ende": 0.91
+        },
+        {
+          "wort": "es",
+          "start": 0.91,
+          "ende": 1.12
+        },
+        {
+          "wort": "ist,",
+          "start": 1.12,
+          "ende": 1.36
+        },
+        {
+          "wort": "zeigt",
+          "start": 1.36,
+          "ende": 1.7
+        },
+        {
+          "wort": "ein",
+          "start": 1.7,
+          "ende": 1.95
+        },
+        {
+          "wort": "Experiment:",
+          "start": 1.95,
+          "ende": 2.51
+        },
+        {
+          "wort": "Man",
+          "start": 2.89,
+          "ende": 3.14
+        },
+        {
+          "wort": "erzählte",
+          "start": 3.14,
+          "ende": 3.63
+        },
+        {
+          "wort": "Kindern,",
+          "start": 3.63,
+          "ende": 4.07
+        },
+        {
+          "wort": "eine",
+          "start": 4.07,
+          "ende": 4.37
+        },
+        {
+          "wort": "Maschine",
+          "start": 4.37,
+          "ende": 4.86
+        },
+        {
+          "wort": "könne",
+          "start": 4.86,
+          "ende": 5.21
+        },
+        {
+          "wort": "Dinge",
+          "start": 5.21,
+          "ende": 5.56
+        },
+        {
+          "wort": "exakt",
+          "start": 5.56,
+          "ende": 5.9
+        },
+        {
+          "wort": "kopieren.",
+          "start": 5.9,
+          "ende": 6.39
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Nur das Original zählt",
+      "highlight": "Original",
+      "grafik": "kuscheltier",
+      "fortsetzung": true,
+      "momente": [
+        "eigenes"
+      ],
+      "betonung": "eigenes",
+      "sprechtext": "Die meisten wollten trotzdem ihr eigenes Kuscheltier zurück, nicht die Kopie. Es zählt nicht, wie es aussieht, sondern dass es genau dieses ist.",
+      "effekte": [
+        {
+          "art": "stempel",
+          "wort": "Kopie.",
+          "text": "ORIGINAL!"
+        },
+        {
+          "art": "einschlag",
+          "wort": "dieses"
+        }
+      ],
+      "dauer": 8.14,
+      "audio": "audio/folge-15/boom/szene-4b.mp3",
+      "woerter": [
+        {
+          "wort": "Die",
+          "start": 0.15,
+          "ende": 0.36
+        },
+        {
+          "wort": "meisten",
+          "start": 0.36,
+          "ende": 0.73
+        },
+        {
+          "wort": "wollten",
+          "start": 0.73,
+          "ende": 1.1
+        },
+        {
+          "wort": "trotzdem",
+          "start": 1.1,
+          "ende": 1.5
+        },
+        {
+          "wort": "ihr",
+          "start": 1.5,
+          "ende": 1.72
+        },
+        {
+          "wort": "eigenes",
+          "start": 1.72,
+          "ende": 2.09
+        },
+        {
+          "wort": "Kuscheltier",
+          "start": 2.09,
+          "ende": 2.61
+        },
+        {
+          "wort": "zurück,",
+          "start": 2.61,
+          "ende": 2.94
+        },
+        {
+          "wort": "nicht",
+          "start": 2.94,
+          "ende": 3.23
+        },
+        {
+          "wort": "die",
+          "start": 3.23,
+          "ende": 3.44
+        },
+        {
+          "wort": "Kopie.",
+          "start": 3.44,
+          "ende": 3.73
+        },
+        {
+          "wort": "Es",
+          "start": 4.11,
+          "ende": 4.3
+        },
+        {
+          "wort": "zählt",
+          "start": 4.3,
+          "ende": 4.62
+        },
+        {
+          "wort": "nicht,",
+          "start": 4.62,
+          "ende": 4.94
+        },
+        {
+          "wort": "wie",
+          "start": 4.94,
+          "ende": 5.17
+        },
+        {
+          "wort": "es",
+          "start": 5.17,
+          "ende": 5.37
+        },
+        {
+          "wort": "aussieht,",
+          "start": 5.37,
+          "ende": 5.81
+        },
+        {
+          "wort": "sondern",
+          "start": 5.81,
+          "ende": 6.22
+        },
+        {
+          "wort": "dass",
+          "start": 6.22,
+          "ende": 6.49
+        },
+        {
+          "wort": "es",
+          "start": 6.49,
+          "ende": 6.68
+        },
+        {
+          "wort": "genau",
+          "start": 6.68,
+          "ende": 7.0
+        },
+        {
+          "wort": "dieses",
+          "start": 7.0,
+          "ende": 7.37
+        },
+        {
+          "wort": "ist.",
+          "start": 7.37,
+          "ende": 7.6
+        }
+      ]
+    },
+    {
+      "typ": "beispiel",
+      "titel": "Abends ist der Hase weg",
+      "highlight": "weg",
+      "grafik": "sonne",
+      "momente": [
+        "Urlaub,",
+        "abends"
+      ],
+      "betonung": "weg.",
+      "sprechtext": "Ihr seid im Urlaub, und abends ist der Hase weg. Dein Kind ist untröstlich. Für dein Kind ist das kein Spielzeug, sondern ein Freund.",
+      "effekte": [
+        {
+          "art": "wackeln",
+          "wort": "untröstlich."
+        },
+        {
+          "art": "slam",
+          "wort": "Freund.",
+          "text": "EIN FREUND!"
+        }
+      ],
+      "dauer": 9.45,
+      "audio": "audio/folge-15/boom/szene-5a.mp3",
+      "woerter": [
+        {
+          "wort": "Ihr",
+          "start": 0.15,
+          "ende": 0.33
+        },
+        {
+          "wort": "seid",
+          "start": 0.33,
+          "ende": 0.54
+        },
+        {
+          "wort": "im",
+          "start": 0.54,
+          "ende": 0.69
+        },
+        {
+          "wort": "Urlaub,",
+          "start": 0.69,
+          "ende": 0.97
+        },
+        {
+          "wort": "und",
+          "start": 1.35,
+          "ende": 1.63
+        },
+        {
+          "wort": "abends",
+          "start": 1.63,
+          "ende": 2.07
+        },
+        {
+          "wort": "ist",
+          "start": 2.07,
+          "ende": 2.36
+        },
+        {
+          "wort": "der",
+          "start": 2.36,
+          "ende": 2.64
+        },
+        {
+          "wort": "Hase",
+          "start": 2.64,
+          "ende": 2.98
+        },
+        {
+          "wort": "weg.",
+          "start": 3.36,
+          "ende": 3.66
+        },
+        {
+          "wort": "Dein",
+          "start": 4.04,
+          "ende": 4.39
+        },
+        {
+          "wort": "Kind",
+          "start": 4.39,
+          "ende": 4.74
+        },
+        {
+          "wort": "ist",
+          "start": 4.74,
+          "ende": 5.03
+        },
+        {
+          "wort": "untröstlich.",
+          "start": 5.03,
+          "ende": 5.76
+        },
+        {
+          "wort": "Für",
+          "start": 6.14,
+          "ende": 6.35
+        },
+        {
+          "wort": "dein",
+          "start": 6.35,
+          "ende": 6.61
+        },
+        {
+          "wort": "Kind",
+          "start": 6.61,
+          "ende": 6.86
+        },
+        {
+          "wort": "ist",
+          "start": 6.86,
+          "ende": 7.07
+        },
+        {
+          "wort": "das",
+          "start": 7.07,
+          "ende": 7.29
+        },
+        {
+          "wort": "kein",
+          "start": 7.29,
+          "ende": 7.54
+        },
+        {
+          "wort": "Spielzeug,",
+          "start": 7.54,
+          "ende": 7.99
+        },
+        {
+          "wort": "sondern",
+          "start": 7.99,
+          "ende": 8.36
+        },
+        {
+          "wort": "ein",
+          "start": 8.36,
+          "ende": 8.57
+        },
+        {
+          "wort": "Freund.",
+          "start": 8.57,
+          "ende": 8.9
+        }
+      ]
+    },
+    {
+      "typ": "beispiel",
+      "titel": "Zweiter Hase als Reserve",
+      "highlight": "Reserve",
+      "grafik": "herz",
+      "fortsetzung": true,
+      "betonung": "zweiten,",
+      "sprechtext": "Ein Tipp aus der Praxis: Kauf früh einen zweiten, gleichen Hasen und tausch ab und zu, damit beide gleich riechen.",
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "zweiten,",
+          "text": "2 × gleich"
+        },
+        {
+          "art": "blitz",
+          "wort": "riechen."
+        }
+      ],
+      "dauer": 6.99,
+      "audio": "audio/folge-15/boom/szene-5b.mp3",
+      "woerter": [
+        {
+          "wort": "Ein",
+          "start": 0.15,
+          "ende": 0.36
+        },
+        {
+          "wort": "Tipp",
+          "start": 0.36,
+          "ende": 0.61
+        },
+        {
+          "wort": "aus",
+          "start": 0.61,
+          "ende": 0.82
+        },
+        {
+          "wort": "der",
+          "start": 0.82,
+          "ende": 1.03
+        },
+        {
+          "wort": "Praxis:",
+          "start": 1.03,
+          "ende": 1.35
+        },
+        {
+          "wort": "Kauf",
+          "start": 1.7,
+          "ende": 1.97
+        },
+        {
+          "wort": "früh",
+          "start": 1.97,
+          "ende": 2.24
+        },
+        {
+          "wort": "einen",
+          "start": 2.24,
+          "ende": 2.55
+        },
+        {
+          "wort": "zweiten,",
+          "start": 2.55,
+          "ende": 2.95
+        },
+        {
+          "wort": "gleichen",
+          "start": 2.95,
+          "ende": 3.39
+        },
+        {
+          "wort": "Hasen",
+          "start": 3.39,
+          "ende": 3.7
+        },
+        {
+          "wort": "und",
+          "start": 3.7,
+          "ende": 3.93
+        },
+        {
+          "wort": "tausch",
+          "start": 3.93,
+          "ende": 4.29
+        },
+        {
+          "wort": "ab",
+          "start": 4.29,
+          "ende": 4.47
+        },
+        {
+          "wort": "und",
+          "start": 4.47,
+          "ende": 4.7
+        },
+        {
+          "wort": "zu,",
+          "start": 4.7,
+          "ende": 4.89
+        },
+        {
+          "wort": "damit",
+          "start": 5.19,
+          "ende": 5.48
+        },
+        {
+          "wort": "beide",
+          "start": 5.48,
+          "ende": 5.76
+        },
+        {
+          "wort": "gleich",
+          "start": 5.76,
+          "ende": 6.09
+        },
+        {
+          "wort": "riechen.",
+          "start": 6.09,
+          "ende": 6.45
+        }
+      ]
+    },
+    {
+      "typ": "merke",
+      "titel": "Es macht mutig.",
+      "highlight": "mutig",
+      "grafik": "wegweiser",
+      "betonung": "mutig",
+      "sprechtext": "Merk dir: Ein Kuscheltier macht dein Kind nicht unselbstständig. Es hilft ihm, mutig zu sein. Abgewöhnen musst du es meistens nicht. Die meisten Kinder lassen es von selbst los, wenn sie so weit sind.",
+      "effekte": [
+        {
+          "art": "einschlag",
+          "wort": "mutig"
+        },
+        {
+          "art": "blitz",
+          "wort": "selbst"
+        }
+      ],
+      "dauer": 11.17,
+      "audio": "audio/folge-15/szene-6.mp3",
+      "woerter": [
+        {
+          "wort": "Merk",
+          "start": 0.15,
+          "ende": 0.49
+        },
+        {
+          "wort": "dir:",
+          "start": 0.49,
+          "ende": 0.77
+        },
+        {
+          "wort": "Ein",
+          "start": 1.12,
+          "ende": 1.34
+        },
+        {
+          "wort": "Kuscheltier",
+          "start": 1.34,
+          "ende": 1.89
+        },
+        {
+          "wort": "macht",
+          "start": 1.89,
+          "ende": 2.19
+        },
+        {
+          "wort": "dein",
+          "start": 2.19,
+          "ende": 2.46
+        },
+        {
+          "wort": "Kind",
+          "start": 2.46,
+          "ende": 2.72
+        },
+        {
+          "wort": "nicht",
+          "start": 2.72,
+          "ende": 3.02
+        },
+        {
+          "wort": "unselbstständig.",
+          "start": 3.02,
+          "ende": 3.73
+        },
+        {
+          "wort": "Es",
+          "start": 4.11,
+          "ende": 4.29
+        },
+        {
+          "wort": "hilft",
+          "start": 4.29,
+          "ende": 4.58
+        },
+        {
+          "wort": "ihm,",
+          "start": 4.58,
+          "ende": 4.8
+        },
+        {
+          "wort": "mutig",
+          "start": 4.8,
+          "ende": 5.1
+        },
+        {
+          "wort": "zu",
+          "start": 5.1,
+          "ende": 5.27
+        },
+        {
+          "wort": "sein.",
+          "start": 5.27,
+          "ende": 5.53
+        },
+        {
+          "wort": "Abgewöhnen",
+          "start": 5.91,
+          "ende": 6.34
+        },
+        {
+          "wort": "musst",
+          "start": 6.34,
+          "ende": 6.6
+        },
+        {
+          "wort": "du",
+          "start": 6.6,
+          "ende": 6.75
+        },
+        {
+          "wort": "es",
+          "start": 6.75,
+          "ende": 6.9
+        },
+        {
+          "wort": "meistens",
+          "start": 6.9,
+          "ende": 7.26
+        },
+        {
+          "wort": "nicht.",
+          "start": 7.26,
+          "ende": 7.52
+        },
+        {
+          "wort": "Die",
+          "start": 7.9,
+          "ende": 8.08
+        },
+        {
+          "wort": "meisten",
+          "start": 8.08,
+          "ende": 8.38
+        },
+        {
+          "wort": "Kinder",
+          "start": 8.38,
+          "ende": 8.65
+        },
+        {
+          "wort": "lassen",
+          "start": 8.65,
+          "ende": 8.93
+        },
+        {
+          "wort": "es",
+          "start": 8.93,
+          "ende": 9.07
+        },
+        {
+          "wort": "von",
+          "start": 9.07,
+          "ende": 9.25
+        },
+        {
+          "wort": "selbst",
+          "start": 9.25,
+          "ende": 9.52
+        },
+        {
+          "wort": "los,",
+          "start": 9.52,
+          "ende": 9.69
+        },
+        {
+          "wort": "wenn",
+          "start": 9.69,
+          "ende": 9.9
+        },
+        {
+          "wort": "sie",
+          "start": 9.9,
+          "ende": 10.08
+        },
+        {
+          "wort": "so",
+          "start": 10.08,
+          "ende": 10.22
+        },
+        {
+          "wort": "weit",
+          "start": 10.22,
+          "ende": 10.43
+        },
+        {
+          "wort": "sind.",
+          "start": 10.43,
+          "ende": 10.64
+        }
+      ]
+    },
+    {
+      "typ": "outro",
+      "titel": "Wie heißt EUER Kuscheltier?",
+      "highlight": "EUER",
+      "sprechtext": "Wie heißt das Kuscheltier, das bei euch nie fehlen darf? Schreib es in die Kommentare und folg mir für mehr.",
+      "effekte": [
+        {
+          "art": "einschlag",
+          "wort": "Kommentare"
+        }
+      ],
+      "dauer": 6.13,
+      "audio": "audio/folge-15/szene-7.mp3",
+      "woerter": [
+        {
+          "wort": "Wie",
+          "start": 0.15,
+          "ende": 0.36
+        },
+        {
+          "wort": "heißt",
+          "start": 0.36,
+          "ende": 0.66
+        },
+        {
+          "wort": "das",
+          "start": 0.66,
+          "ende": 0.87
+        },
+        {
+          "wort": "Kuscheltier,",
+          "start": 0.87,
+          "ende": 1.4
+        },
+        {
+          "wort": "das",
+          "start": 1.4,
+          "ende": 1.61
+        },
+        {
+          "wort": "bei",
+          "start": 1.61,
+          "ende": 1.83
+        },
+        {
+          "wort": "euch",
+          "start": 1.83,
+          "ende": 2.08
+        },
+        {
+          "wort": "nie",
+          "start": 2.08,
+          "ende": 2.3
+        },
+        {
+          "wort": "fehlen",
+          "start": 2.3,
+          "ende": 2.63
+        },
+        {
+          "wort": "darf?",
+          "start": 2.63,
+          "ende": 2.88
+        },
+        {
+          "wort": "Schreib",
+          "start": 3.26,
+          "ende": 3.59
+        },
+        {
+          "wort": "es",
+          "start": 3.59,
+          "ende": 3.75
+        },
+        {
+          "wort": "in",
+          "start": 3.75,
+          "ende": 3.91
+        },
+        {
+          "wort": "die",
+          "start": 3.91,
+          "ende": 4.1
+        },
+        {
+          "wort": "Kommentare",
+          "start": 4.1,
+          "ende": 4.54
+        },
+        {
+          "wort": "und",
+          "start": 4.54,
+          "ende": 4.74
+        },
+        {
+          "wort": "folg",
+          "start": 4.74,
+          "ende": 4.96
+        },
+        {
+          "wort": "mir",
+          "start": 4.96,
+          "ende": 5.16
+        },
+        {
+          "wort": "für",
+          "start": 5.16,
+          "ende": 5.35
+        },
+        {
+          "wort": "mehr.",
+          "start": 5.35,
+          "ende": 5.58
+        }
+      ]
+    }
+  ]
+}
