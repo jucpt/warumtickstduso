@@ -1,0 +1,1107 @@
+{
+  "nummer": 25,
+  "thema": "Teilen: Warum dein Kind nicht teilen will",
+  "variante": "boom",
+  "musik": "musik/marimba.mp3",
+  "boom": true,
+  "szenen": [
+    {
+      "typ": "hook",
+      "titel": "DEIN Kind will nicht teilen?",
+      "highlight": "DEIN Kind",
+      "grafik": "geschenk",
+      "momente": [
+        "teilen"
+      ],
+      "effekte": [
+        {
+          "art": "glitch",
+          "bei": 0
+        },
+        {
+          "art": "slam",
+          "wort": "teilen",
+          "text": "NICHT TEILEN?!"
+        }
+      ],
+      "sprechtext": "Dein Kind will einfach nicht teilen?",
+      "dauer": 2.8,
+      "audio": "audio/folge-25/szene-1.mp3",
+      "woerter": [
+        {
+          "wort": "Dein",
+          "start": 0.224,
+          "ende": 0.372
+        },
+        {
+          "wort": "Kind",
+          "start": 0.52,
+          "ende": 0.743
+        },
+        {
+          "wort": "will",
+          "start": 0.854,
+          "ende": 0.965
+        },
+        {
+          "wort": "einfach",
+          "start": 1.039,
+          "ende": 1.335
+        },
+        {
+          "wort": "nicht",
+          "start": 1.409,
+          "ende": 1.631
+        },
+        {
+          "wort": "teilen?",
+          "start": 1.706,
+          "ende": 2.446
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Meins! ist normal",
+      "highlight": "normal",
+      "grafik": "gucken",
+      "momente": [
+        "Meins"
+      ],
+      "effekte": [
+        {
+          "art": "slam",
+          "wort": "Meins",
+          "text": "MEINS!"
+        },
+        {
+          "art": "wackeln",
+          "wort": "Peinlich"
+        },
+        {
+          "art": "stempel",
+          "wort": "normal",
+          "text": "NORMAL!"
+        }
+      ],
+      "sprechtext": "Die neuen Geschenke liegen da, ein anderes Kind will mitspielen, und dein Kind schreit: Meins! Peinlich? Vielleicht. Aber für sein Alter ganz normal.",
+      "dauer": 9.17,
+      "audio": "audio/folge-25/szene-2.mp3",
+      "woerter": [
+        {
+          "wort": "Die",
+          "start": 0.15,
+          "ende": 0.298
+        },
+        {
+          "wort": "neuen",
+          "start": 0.335,
+          "ende": 0.52
+        },
+        {
+          "wort": "Geschenke",
+          "start": 0.569,
+          "ende": 0.891
+        },
+        {
+          "wort": "liegen",
+          "start": 0.965,
+          "ende": 1.113
+        },
+        {
+          "wort": "da,",
+          "start": 1.187,
+          "ende": 1.631
+        },
+        {
+          "wort": "ein",
+          "start": 1.706,
+          "ende": 1.854
+        },
+        {
+          "wort": "anderes",
+          "start": 1.965,
+          "ende": 2.15
+        },
+        {
+          "wort": "Kind",
+          "start": 2.224,
+          "ende": 2.372
+        },
+        {
+          "wort": "will",
+          "start": 2.446,
+          "ende": 2.52
+        },
+        {
+          "wort": "mitspielen,",
+          "start": 2.631,
+          "ende": 3.187
+        },
+        {
+          "wort": "und",
+          "start": 3.261,
+          "ende": 3.335
+        },
+        {
+          "wort": "dein",
+          "start": 3.409,
+          "ende": 3.557
+        },
+        {
+          "wort": "Kind",
+          "start": 3.631,
+          "ende": 3.78
+        },
+        {
+          "wort": "schreit:",
+          "start": 3.817,
+          "ende": 4.298
+        },
+        {
+          "wort": "Meins!",
+          "start": 4.372,
+          "ende": 4.965
+        },
+        {
+          "wort": "Peinlich?",
+          "start": 5.409,
+          "ende": 6.113
+        },
+        {
+          "wort": "Vielleicht.",
+          "start": 6.298,
+          "ende": 6.928
+        },
+        {
+          "wort": "Aber",
+          "start": 7.113,
+          "ende": 7.261
+        },
+        {
+          "wort": "für",
+          "start": 7.335,
+          "ende": 7.409
+        },
+        {
+          "wort": "sein",
+          "start": 7.52,
+          "ende": 7.631
+        },
+        {
+          "wort": "Alter",
+          "start": 7.78,
+          "ende": 7.928
+        },
+        {
+          "wort": "ganz",
+          "start": 8.002,
+          "ende": 8.224
+        },
+        {
+          "wort": "normal.",
+          "start": 8.409,
+          "ende": 8.891
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Erst mit 7 wird’s gerecht",
+      "highlight": "gerecht",
+      "grafik": "keks",
+      "momente": [
+        "gerecht"
+      ],
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "Schweiz",
+          "text": "Studie Schweiz"
+        },
+        {
+          "art": "chip",
+          "wort": "Vierjährigen",
+          "text": "3–4: für sich"
+        },
+        {
+          "art": "slam",
+          "wort": "gerecht",
+          "text": "GERECHT!"
+        }
+      ],
+      "sprechtext": "Forschende in der Schweiz haben Kinder Süßigkeiten verteilen lassen. Die Drei- bis Vierjährigen behielten meistens lieber mehr für sich. Mit sieben bis acht Jahren teilten deutlich mehr Kinder gerecht.",
+      "dauer": 10.63,
+      "audio": "audio/folge-25/szene-3.mp3",
+      "woerter": [
+        {
+          "wort": "Forschende",
+          "start": 0.15,
+          "ende": 0.594
+        },
+        {
+          "wort": "in",
+          "start": 0.669,
+          "ende": 0.706
+        },
+        {
+          "wort": "der",
+          "start": 0.743,
+          "ende": 0.817
+        },
+        {
+          "wort": "Schweiz",
+          "start": 0.891,
+          "ende": 1.261
+        },
+        {
+          "wort": "haben",
+          "start": 1.335,
+          "ende": 1.483
+        },
+        {
+          "wort": "Kinder",
+          "start": 1.557,
+          "ende": 1.854
+        },
+        {
+          "wort": "Süßigkeiten",
+          "start": 1.891,
+          "ende": 2.446
+        },
+        {
+          "wort": "verteilen",
+          "start": 2.557,
+          "ende": 2.817
+        },
+        {
+          "wort": "lassen.",
+          "start": 2.891,
+          "ende": 3.409
+        },
+        {
+          "wort": "Die",
+          "start": 3.631,
+          "ende": 3.706
+        },
+        {
+          "wort": "Drei-",
+          "start": 3.78,
+          "ende": 4.002
+        },
+        {
+          "wort": "bis",
+          "start": 4.076,
+          "ende": 4.15
+        },
+        {
+          "wort": "Vierjährigen",
+          "start": 4.224,
+          "ende": 4.817
+        },
+        {
+          "wort": "behielten",
+          "start": 4.891,
+          "ende": 5.261
+        },
+        {
+          "wort": "meistens",
+          "start": 5.298,
+          "ende": 5.706
+        },
+        {
+          "wort": "lieber",
+          "start": 5.78,
+          "ende": 6.002
+        },
+        {
+          "wort": "mehr",
+          "start": 6.051,
+          "ende": 6.15
+        },
+        {
+          "wort": "für",
+          "start": 6.224,
+          "ende": 6.298
+        },
+        {
+          "wort": "sich.",
+          "start": 6.372,
+          "ende": 6.891
+        },
+        {
+          "wort": "Mit",
+          "start": 7.113,
+          "ende": 7.261
+        },
+        {
+          "wort": "sieben",
+          "start": 7.335,
+          "ende": 7.483
+        },
+        {
+          "wort": "bis",
+          "start": 7.557,
+          "ende": 7.631
+        },
+        {
+          "wort": "acht",
+          "start": 7.78,
+          "ende": 7.928
+        },
+        {
+          "wort": "Jahren",
+          "start": 8.002,
+          "ende": 8.298
+        },
+        {
+          "wort": "teilten",
+          "start": 8.372,
+          "ende": 8.743
+        },
+        {
+          "wort": "deutlich",
+          "start": 8.817,
+          "ende": 9.187
+        },
+        {
+          "wort": "mehr",
+          "start": 9.261,
+          "ende": 9.409
+        },
+        {
+          "wort": "Kinder",
+          "start": 9.483,
+          "ende": 9.706
+        },
+        {
+          "wort": "gerecht.",
+          "start": 9.817,
+          "ende": 10.372
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Wissen ja, tun nein",
+      "highlight": "tun nein",
+      "grafik": "koepfe",
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "früh",
+          "text": "wissen es früh"
+        },
+        {
+          "art": "stempel",
+          "wort": "nicht",
+          "text": "NOCH NICHT"
+        }
+      ],
+      "sprechtext": "Spannend: Kinder wissen oft schon früh, dass man teilen sollte. Eine andere Studie zeigte: Sie sagen es, tun es aber noch nicht.",
+      "dauer": 8.36,
+      "audio": "audio/folge-25/boom/szene-4a.mp3",
+      "woerter": [
+        {
+          "wort": "Spannend:",
+          "start": 0.15,
+          "ende": 0.965
+        },
+        {
+          "wort": "Kinder",
+          "start": 1.187,
+          "ende": 1.483
+        },
+        {
+          "wort": "wissen",
+          "start": 1.557,
+          "ende": 1.706
+        },
+        {
+          "wort": "oft",
+          "start": 1.817,
+          "ende": 1.928
+        },
+        {
+          "wort": "schon",
+          "start": 1.965,
+          "ende": 2.076
+        },
+        {
+          "wort": "früh,",
+          "start": 2.15,
+          "ende": 2.409
+        },
+        {
+          "wort": "dass",
+          "start": 2.446,
+          "ende": 2.52
+        },
+        {
+          "wort": "man",
+          "start": 2.594,
+          "ende": 2.669
+        },
+        {
+          "wort": "teilen",
+          "start": 2.743,
+          "ende": 3.039
+        },
+        {
+          "wort": "sollte.",
+          "start": 3.113,
+          "ende": 3.669
+        },
+        {
+          "wort": "Eine",
+          "start": 3.928,
+          "ende": 4.076
+        },
+        {
+          "wort": "andere",
+          "start": 4.15,
+          "ende": 4.372
+        },
+        {
+          "wort": "Studie",
+          "start": 4.446,
+          "ende": 4.743
+        },
+        {
+          "wort": "zeigte:",
+          "start": 4.817,
+          "ende": 5.409
+        },
+        {
+          "wort": "Sie",
+          "start": 5.631,
+          "ende": 5.78
+        },
+        {
+          "wort": "sagen",
+          "start": 5.854,
+          "ende": 6.076
+        },
+        {
+          "wort": "es,",
+          "start": 6.15,
+          "ende": 6.594
+        },
+        {
+          "wort": "tun",
+          "start": 6.669,
+          "ende": 6.817
+        },
+        {
+          "wort": "es",
+          "start": 6.891,
+          "ende": 6.965
+        },
+        {
+          "wort": "aber",
+          "start": 7.039,
+          "ende": 7.113
+        },
+        {
+          "wort": "noch",
+          "start": 7.187,
+          "ende": 7.335
+        },
+        {
+          "wort": "nicht.",
+          "start": 7.409,
+          "ende": 8.002
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Vom Wissen zum Tun",
+      "highlight": "Tun",
+      "grafik": "wegweiser",
+      "momente": [
+        "Weg"
+      ],
+      "betonung": "Tun",
+      "fortsetzung": true,
+      "effekte": [
+        {
+          "art": "einschlag",
+          "wort": "Weg"
+        },
+        {
+          "art": "chip",
+          "wort": "Vertrauen",
+          "text": "Vertrauen"
+        }
+      ],
+      "sprechtext": "Zwischen Wissen und Tun liegt ein Weg. Dafür braucht dein Kind Geduld und das Vertrauen, dass es sein Spielzeug zurückbekommt.",
+      "dauer": 6.71,
+      "audio": "audio/folge-25/boom/szene-4b.mp3",
+      "woerter": [
+        {
+          "wort": "Zwischen",
+          "start": 0.169,
+          "ende": 0.428
+        },
+        {
+          "wort": "Wissen",
+          "start": 0.502,
+          "ende": 0.798
+        },
+        {
+          "wort": "und",
+          "start": 0.835,
+          "ende": 0.872
+        },
+        {
+          "wort": "Tun",
+          "start": 1.02,
+          "ende": 1.317
+        },
+        {
+          "wort": "liegt",
+          "start": 1.354,
+          "ende": 1.539
+        },
+        {
+          "wort": "ein",
+          "start": 1.613,
+          "ende": 1.687
+        },
+        {
+          "wort": "Weg.",
+          "start": 1.761,
+          "ende": 2.354
+        },
+        {
+          "wort": "Dafür",
+          "start": 2.391,
+          "ende": 2.65
+        },
+        {
+          "wort": "braucht",
+          "start": 2.687,
+          "ende": 2.872
+        },
+        {
+          "wort": "dein",
+          "start": 2.909,
+          "ende": 3.02
+        },
+        {
+          "wort": "Kind",
+          "start": 3.131,
+          "ende": 3.243
+        },
+        {
+          "wort": "Geduld",
+          "start": 3.317,
+          "ende": 3.687
+        },
+        {
+          "wort": "und",
+          "start": 3.835,
+          "ende": 3.909
+        },
+        {
+          "wort": "das",
+          "start": 3.983,
+          "ende": 4.057
+        },
+        {
+          "wort": "Vertrauen,",
+          "start": 4.131,
+          "ende": 4.601
+        },
+        {
+          "wort": "dass",
+          "start": 4.625,
+          "ende": 4.724
+        },
+        {
+          "wort": "es",
+          "start": 4.761,
+          "ende": 4.798
+        },
+        {
+          "wort": "sein",
+          "start": 4.872,
+          "ende": 5.02
+        },
+        {
+          "wort": "Spielzeug",
+          "start": 5.057,
+          "ende": 5.539
+        },
+        {
+          "wort": "zurückbekommt.",
+          "start": 5.576,
+          "ende": 6.428
+        }
+      ]
+    },
+    {
+      "typ": "beispiel",
+      "titel": "Die Sanduhr hilft",
+      "highlight": "Sanduhr",
+      "grafik": "sanduhr",
+      "momente": [
+        "Sanduhr"
+      ],
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "probier",
+          "text": "Tipp"
+        },
+        {
+          "art": "chip",
+          "wort": "Mia",
+          "text": "dann Mia"
+        }
+      ],
+      "sprechtext": "Statt zu sagen: Gib ihm das jetzt, probier mal: Du darfst spielen, bis die Sanduhr durch ist, dann ist Mia dran.",
+      "dauer": 7.05,
+      "audio": "audio/folge-25/boom/szene-5a.mp3",
+      "woerter": [
+        {
+          "wort": "Statt",
+          "start": 0.15,
+          "ende": 0.372
+        },
+        {
+          "wort": "zu",
+          "start": 0.446,
+          "ende": 0.52
+        },
+        {
+          "wort": "sagen:",
+          "start": 0.594,
+          "ende": 0.965
+        },
+        {
+          "wort": "Gib",
+          "start": 1.187,
+          "ende": 1.335
+        },
+        {
+          "wort": "ihm",
+          "start": 1.372,
+          "ende": 1.483
+        },
+        {
+          "wort": "das",
+          "start": 1.557,
+          "ende": 1.631
+        },
+        {
+          "wort": "jetzt,",
+          "start": 1.706,
+          "ende": 2.224
+        },
+        {
+          "wort": "probier",
+          "start": 2.335,
+          "ende": 2.52
+        },
+        {
+          "wort": "mal:",
+          "start": 2.594,
+          "ende": 3.039
+        },
+        {
+          "wort": "Du",
+          "start": 3.261,
+          "ende": 3.335
+        },
+        {
+          "wort": "darfst",
+          "start": 3.372,
+          "ende": 3.631
+        },
+        {
+          "wort": "spielen,",
+          "start": 3.743,
+          "ende": 4.039
+        },
+        {
+          "wort": "bis",
+          "start": 4.076,
+          "ende": 4.224
+        },
+        {
+          "wort": "die",
+          "start": 4.261,
+          "ende": 4.298
+        },
+        {
+          "wort": "Sanduhr",
+          "start": 4.372,
+          "ende": 4.743
+        },
+        {
+          "wort": "durch",
+          "start": 4.78,
+          "ende": 4.965
+        },
+        {
+          "wort": "ist,",
+          "start": 5.039,
+          "ende": 5.409
+        },
+        {
+          "wort": "dann",
+          "start": 5.483,
+          "ende": 5.631
+        },
+        {
+          "wort": "ist",
+          "start": 5.706,
+          "ende": 5.78
+        },
+        {
+          "wort": "Mia",
+          "start": 5.854,
+          "ende": 6.076
+        },
+        {
+          "wort": "dran.",
+          "start": 6.113,
+          "ende": 6.594
+        }
+      ]
+    },
+    {
+      "typ": "beispiel",
+      "titel": "Abwechseln statt hergeben",
+      "highlight": "Abwechseln",
+      "grafik": "zusammen",
+      "fortsetzung": true,
+      "effekte": [
+        {
+          "art": "einschlag",
+          "wort": "immer"
+        },
+        {
+          "art": "slam",
+          "wort": "Abwechseln",
+          "text": "ABWECHSELN!"
+        }
+      ],
+      "sprechtext": "So weiß dein Kind: Ich verliere es nicht für immer. Abwechseln fällt viel leichter als hergeben.",
+      "dauer": 5.72,
+      "audio": "audio/folge-25/boom/szene-5b.mp3",
+      "woerter": [
+        {
+          "wort": "So",
+          "start": 0.261,
+          "ende": 0.409
+        },
+        {
+          "wort": "weiß",
+          "start": 0.483,
+          "ende": 0.631
+        },
+        {
+          "wort": "dein",
+          "start": 0.669,
+          "ende": 0.78
+        },
+        {
+          "wort": "Kind:",
+          "start": 0.854,
+          "ende": 1.261
+        },
+        {
+          "wort": "Ich",
+          "start": 1.446,
+          "ende": 1.52
+        },
+        {
+          "wort": "verliere",
+          "start": 1.594,
+          "ende": 1.891
+        },
+        {
+          "wort": "es",
+          "start": 1.965,
+          "ende": 2.039
+        },
+        {
+          "wort": "nicht",
+          "start": 2.088,
+          "ende": 2.187
+        },
+        {
+          "wort": "für",
+          "start": 2.261,
+          "ende": 2.409
+        },
+        {
+          "wort": "immer.",
+          "start": 2.52,
+          "ende": 2.706
+        },
+        {
+          "wort": "Abwechseln",
+          "start": 3.076,
+          "ende": 3.594
+        },
+        {
+          "wort": "fällt",
+          "start": 3.669,
+          "ende": 3.891
+        },
+        {
+          "wort": "viel",
+          "start": 3.965,
+          "ende": 4.113
+        },
+        {
+          "wort": "leichter",
+          "start": 4.187,
+          "ende": 4.483
+        },
+        {
+          "wort": "als",
+          "start": 4.557,
+          "ende": 4.631
+        },
+        {
+          "wort": "hergeben.",
+          "start": 4.706,
+          "ende": 5.446
+        }
+      ]
+    },
+    {
+      "typ": "merke",
+      "titel": "Teilen ist ein Lernweg.",
+      "highlight": "Lernweg",
+      "grafik": "gehirn-vorne",
+      "effekte": [
+        {
+          "art": "einschlag",
+          "wort": "Lernweg"
+        },
+        {
+          "art": "chip",
+          "wort": "Gerechtigkeit",
+          "text": "lernt Gerechtigkeit"
+        }
+      ],
+      "sprechtext": "Merk dir: Teilen ist keine Charakterfrage, sondern ein Lernweg. Dein Kind ist nicht egoistisch. Es lernt gerade, wie Gerechtigkeit geht.",
+      "dauer": 8.57,
+      "audio": "audio/folge-25/szene-6.mp3",
+      "woerter": [
+        {
+          "wort": "Merk",
+          "start": 0.298,
+          "ende": 0.52
+        },
+        {
+          "wort": "dir:",
+          "start": 0.631,
+          "ende": 0.965
+        },
+        {
+          "wort": "Teilen",
+          "start": 1.187,
+          "ende": 1.557
+        },
+        {
+          "wort": "ist",
+          "start": 1.669,
+          "ende": 1.78
+        },
+        {
+          "wort": "keine",
+          "start": 1.817,
+          "ende": 2.002
+        },
+        {
+          "wort": "Charakterfrage,",
+          "start": 2.076,
+          "ende": 3.039
+        },
+        {
+          "wort": "sondern",
+          "start": 3.113,
+          "ende": 3.335
+        },
+        {
+          "wort": "ein",
+          "start": 3.409,
+          "ende": 3.483
+        },
+        {
+          "wort": "Lernweg.",
+          "start": 3.557,
+          "ende": 4.52
+        },
+        {
+          "wort": "Dein",
+          "start": 4.557,
+          "ende": 4.669
+        },
+        {
+          "wort": "Kind",
+          "start": 4.743,
+          "ende": 4.891
+        },
+        {
+          "wort": "ist",
+          "start": 4.965,
+          "ende": 5.113
+        },
+        {
+          "wort": "nicht",
+          "start": 5.162,
+          "ende": 5.261
+        },
+        {
+          "wort": "egoistisch.",
+          "start": 5.335,
+          "ende": 6.224
+        },
+        {
+          "wort": "Es",
+          "start": 6.298,
+          "ende": 6.372
+        },
+        {
+          "wort": "lernt",
+          "start": 6.446,
+          "ende": 6.669
+        },
+        {
+          "wort": "gerade,",
+          "start": 6.78,
+          "ende": 7.039
+        },
+        {
+          "wort": "wie",
+          "start": 7.076,
+          "ende": 7.113
+        },
+        {
+          "wort": "Gerechtigkeit",
+          "start": 7.187,
+          "ende": 7.78
+        },
+        {
+          "wort": "geht.",
+          "start": 7.854,
+          "ende": 8.298
+        }
+      ]
+    },
+    {
+      "typ": "outro",
+      "titel": "Wie klappt Teilen bei EUCH?",
+      "highlight": "EUCH",
+      "effekte": [
+        {
+          "art": "einschlag",
+          "wort": "Kommentare"
+        }
+      ],
+      "sprechtext": "Wie klappt das Teilen bei euch zu Hause? Schreib es in die Kommentare und folg mir für mehr.",
+      "dauer": 5.02,
+      "audio": "audio/folge-25/szene-7.mp3",
+      "woerter": [
+        {
+          "wort": "Wie",
+          "start": 0.15,
+          "ende": 0.298
+        },
+        {
+          "wort": "klappt",
+          "start": 0.335,
+          "ende": 0.52
+        },
+        {
+          "wort": "das",
+          "start": 0.594,
+          "ende": 0.669
+        },
+        {
+          "wort": "Teilen",
+          "start": 0.743,
+          "ende": 0.965
+        },
+        {
+          "wort": "bei",
+          "start": 1.039,
+          "ende": 1.113
+        },
+        {
+          "wort": "euch",
+          "start": 1.15,
+          "ende": 1.261
+        },
+        {
+          "wort": "zu",
+          "start": 1.335,
+          "ende": 1.483
+        },
+        {
+          "wort": "Hause?",
+          "start": 1.582,
+          "ende": 2.002
+        },
+        {
+          "wort": "Schreib",
+          "start": 2.224,
+          "ende": 2.446
+        },
+        {
+          "wort": "es",
+          "start": 2.52,
+          "ende": 2.594
+        },
+        {
+          "wort": "in",
+          "start": 2.631,
+          "ende": 2.669
+        },
+        {
+          "wort": "die",
+          "start": 2.706,
+          "ende": 2.743
+        },
+        {
+          "wort": "Kommentare",
+          "start": 2.817,
+          "ende": 3.335
+        },
+        {
+          "wort": "und",
+          "start": 3.557,
+          "ende": 3.706
+        },
+        {
+          "wort": "folg",
+          "start": 3.78,
+          "ende": 3.928
+        },
+        {
+          "wort": "mir",
+          "start": 4.002,
+          "ende": 4.076
+        },
+        {
+          "wort": "für",
+          "start": 4.15,
+          "ende": 4.224
+        },
+        {
+          "wort": "mehr.",
+          "start": 4.298,
+          "ende": 4.743
+        }
+      ]
+    }
+  ]
+}

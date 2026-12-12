@@ -21,5 +21,10 @@ import folge17Boom from './folge-17-boom.json';
 import folge18Boom from './folge-18-boom.json';
 import folge19Boom from './folge-19-boom.json';
 import folge20Boom from './folge-20-boom.json';
+import folge21Boom from './folge-21-boom.json';
+import folge22Boom from './folge-22-boom.json';
+import folge23Boom from './folge-23-boom.json';
+import folge24Boom from './folge-24-boom.json';
+import folge25Boom from './folge-25-boom.json';
 
-export const folgen: Folge[] = [folge01 as Folge, folge02 as Folge, folge03 as Folge, folge04 as Folge, folge05 as Folge, folge06 as Folge, folge06Boom as Folge, folge07Boom as Folge, folge08Boom as Folge, folge09Boom as Folge, folge10Boom as Folge, folge11Boom as Folge, folge12Boom as Folge, folge13Boom as Folge, folge14Boom as Folge, folge15Boom as Folge, folge16Boom as Folge, folge17Boom as Folge, folge18Boom as Folge, folge19Boom as Folge, folge20Boom as Folge];
+export const folgen: Folge[] = [folge01 as Folge, folge02 as Folge, folge03 as Folge, folge04 as Folge, folge05 as Folge, folge06 as Folge, folge06Boom as Folge, folge07Boom as Folge, folge08Boom as Folge, folge09Boom as Folge, folge10Boom as Folge, folge11Boom as Folge, folge12Boom as Folge, folge13Boom as Folge, folge14Boom as Folge, folge15Boom as Folge, folge16Boom as Folge, folge17Boom as Folge, folge18Boom as Folge, folge19Boom as Folge, folge20Boom as Folge, folge21Boom as Folge, folge22Boom as Folge, folge23Boom as Folge, folge24Boom as Folge, folge25Boom as Folge];

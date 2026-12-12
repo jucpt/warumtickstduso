@@ -1,0 +1,1170 @@
+{
+  "nummer": 24,
+  "thema": "Vorfreude: Warum sie oft am schönsten ist",
+  "variante": "boom",
+  "musik": "musik/marimba.mp3",
+  "boom": true,
+  "szenen": [
+    {
+      "typ": "hook",
+      "titel": "Warum ist DEINE Vorfreude am schönsten?",
+      "highlight": "DEINE Vorfreude",
+      "grafik": "geschenk",
+      "momente": [
+        "Vorfreude"
+      ],
+      "effekte": [
+        {
+          "art": "glitch",
+          "bei": 0
+        },
+        {
+          "art": "slam",
+          "wort": "schönsten",
+          "text": "VORFREUDE!"
+        }
+      ],
+      "sprechtext": "Warum ist deine Vorfreude oft am schönsten?",
+      "dauer": 3.32,
+      "audio": "audio/folge-24/szene-1.mp3",
+      "woerter": [
+        {
+          "wort": "Warum",
+          "start": 0.298,
+          "ende": 0.594
+        },
+        {
+          "wort": "ist",
+          "start": 0.669,
+          "ende": 0.743
+        },
+        {
+          "wort": "deine",
+          "start": 0.817,
+          "ende": 1.039
+        },
+        {
+          "wort": "Vorfreude",
+          "start": 1.187,
+          "ende": 1.706
+        },
+        {
+          "wort": "oft",
+          "start": 1.78,
+          "ende": 1.928
+        },
+        {
+          "wort": "am",
+          "start": 2.002,
+          "ende": 2.076
+        },
+        {
+          "wort": "schönsten?",
+          "start": 2.15,
+          "ende": 2.965
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Und plötzlich vorbei",
+      "highlight": "vorbei",
+      "grafik": "kalender",
+      "momente": [
+        "Wochenlang",
+        "vorbei"
+      ],
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "Urlaub",
+          "text": "Urlaub"
+        },
+        {
+          "art": "chip",
+          "wort": "Konzert",
+          "text": "Konzert"
+        },
+        {
+          "art": "stempel",
+          "wort": "Psychologie",
+          "text": "PSYCHOLOGIE"
+        }
+      ],
+      "sprechtext": "Wochenlang freust du dich auf Weihnachten, auf den Urlaub, aufs Konzert. Dann ist der Tag da, und irgendwie ist er schnell vorbei. Das ist kein Pech. Das ist Psychologie.",
+      "dauer": 10.71,
+      "audio": "audio/folge-24/szene-2.mp3",
+      "woerter": [
+        {
+          "wort": "Wochenlang",
+          "start": 0.15,
+          "ende": 0.669
+        },
+        {
+          "wort": "freust",
+          "start": 0.743,
+          "ende": 1.039
+        },
+        {
+          "wort": "du",
+          "start": 1.076,
+          "ende": 1.113
+        },
+        {
+          "wort": "dich",
+          "start": 1.162,
+          "ende": 1.261
+        },
+        {
+          "wort": "auf",
+          "start": 1.335,
+          "ende": 1.409
+        },
+        {
+          "wort": "Weihnachten,",
+          "start": 1.483,
+          "ende": 2.224
+        },
+        {
+          "wort": "auf",
+          "start": 2.298,
+          "ende": 2.372
+        },
+        {
+          "wort": "den",
+          "start": 2.446,
+          "ende": 2.52
+        },
+        {
+          "wort": "Urlaub,",
+          "start": 2.594,
+          "ende": 3.187
+        },
+        {
+          "wort": "aufs",
+          "start": 3.261,
+          "ende": 3.372
+        },
+        {
+          "wort": "Konzert.",
+          "start": 3.409,
+          "ende": 4.187
+        },
+        {
+          "wort": "Dann",
+          "start": 4.446,
+          "ende": 4.594
+        },
+        {
+          "wort": "ist",
+          "start": 4.631,
+          "ende": 4.669
+        },
+        {
+          "wort": "der",
+          "start": 4.743,
+          "ende": 4.817
+        },
+        {
+          "wort": "Tag",
+          "start": 4.891,
+          "ende": 5.039
+        },
+        {
+          "wort": "da,",
+          "start": 5.113,
+          "ende": 5.557
+        },
+        {
+          "wort": "und",
+          "start": 5.669,
+          "ende": 5.78
+        },
+        {
+          "wort": "irgendwie",
+          "start": 6.002,
+          "ende": 6.372
+        },
+        {
+          "wort": "ist",
+          "start": 6.446,
+          "ende": 6.52
+        },
+        {
+          "wort": "er",
+          "start": 6.594,
+          "ende": 6.669
+        },
+        {
+          "wort": "schnell",
+          "start": 6.718,
+          "ende": 6.891
+        },
+        {
+          "wort": "vorbei.",
+          "start": 7.002,
+          "ende": 7.594
+        },
+        {
+          "wort": "Das",
+          "start": 7.854,
+          "ende": 7.928
+        },
+        {
+          "wort": "ist",
+          "start": 8.002,
+          "ende": 8.076
+        },
+        {
+          "wort": "kein",
+          "start": 8.15,
+          "ende": 8.224
+        },
+        {
+          "wort": "Pech.",
+          "start": 8.298,
+          "ende": 8.965
+        },
+        {
+          "wort": "Das",
+          "start": 9.113,
+          "ende": 9.261
+        },
+        {
+          "wort": "ist",
+          "start": 9.409,
+          "ende": 9.483
+        },
+        {
+          "wort": "Psychologie.",
+          "start": 9.557,
+          "ende": 10.446
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Vor der Reise glücklicher",
+      "highlight": "glücklicher",
+      "grafik": "sonne",
+      "momente": [
+        "glücklicher"
+      ],
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "Niederlanden",
+          "text": "über 1.000 Befragte"
+        },
+        {
+          "art": "blitz",
+          "wort": "glücklicher"
+        }
+      ],
+      "sprechtext": "Eine Studie aus den Niederlanden hat über tausend Menschen befragt. Wer eine Reise vor sich hatte, war vorher glücklicher als andere.",
+      "dauer": 7.78,
+      "audio": "audio/folge-24/boom/szene-3a.mp3",
+      "woerter": [
+        {
+          "wort": "Eine",
+          "start": 0.15,
+          "ende": 0.372
+        },
+        {
+          "wort": "Studie",
+          "start": 0.446,
+          "ende": 0.743
+        },
+        {
+          "wort": "aus",
+          "start": 0.817,
+          "ende": 0.891
+        },
+        {
+          "wort": "den",
+          "start": 0.965,
+          "ende": 1.039
+        },
+        {
+          "wort": "Niederlanden",
+          "start": 1.113,
+          "ende": 1.706
+        },
+        {
+          "wort": "hat",
+          "start": 1.817,
+          "ende": 1.928
+        },
+        {
+          "wort": "über",
+          "start": 2.039,
+          "ende": 2.15
+        },
+        {
+          "wort": "tausend",
+          "start": 2.224,
+          "ende": 2.594
+        },
+        {
+          "wort": "Menschen",
+          "start": 2.669,
+          "ende": 2.891
+        },
+        {
+          "wort": "befragt.",
+          "start": 2.965,
+          "ende": 3.483
+        },
+        {
+          "wort": "Wer",
+          "start": 3.928,
+          "ende": 4.076
+        },
+        {
+          "wort": "eine",
+          "start": 4.125,
+          "ende": 4.224
+        },
+        {
+          "wort": "Reise",
+          "start": 4.298,
+          "ende": 4.52
+        },
+        {
+          "wort": "vor",
+          "start": 4.594,
+          "ende": 4.743
+        },
+        {
+          "wort": "sich",
+          "start": 4.792,
+          "ende": 4.891
+        },
+        {
+          "wort": "hatte,",
+          "start": 4.965,
+          "ende": 5.335
+        },
+        {
+          "wort": "war",
+          "start": 5.446,
+          "ende": 5.557
+        },
+        {
+          "wort": "vorher",
+          "start": 5.669,
+          "ende": 5.928
+        },
+        {
+          "wort": "glücklicher",
+          "start": 6.002,
+          "ende": 6.446
+        },
+        {
+          "wort": "als",
+          "start": 6.52,
+          "ende": 6.594
+        },
+        {
+          "wort": "andere.",
+          "start": 6.669,
+          "ende": 7.298
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Danach wie vorher",
+      "highlight": "wie vorher",
+      "grafik": "akku",
+      "momente": [
+        "weg"
+      ],
+      "betonung": "weg",
+      "fortsetzung": true,
+      "effekte": [
+        {
+          "art": "einschlag",
+          "wort": "weg"
+        },
+        {
+          "art": "slam",
+          "wort": "Vorfreude",
+          "text": "VORFREUDE!"
+        }
+      ],
+      "sprechtext": "Nach der Reise war der Unterschied meist schnell wieder weg. Den größten Glücksschub brachte also die Vorfreude.",
+      "dauer": 6.24,
+      "audio": "audio/folge-24/boom/szene-3b.mp3",
+      "woerter": [
+        {
+          "wort": "Nach",
+          "start": 0.28,
+          "ende": 0.428
+        },
+        {
+          "wort": "der",
+          "start": 0.502,
+          "ende": 0.576
+        },
+        {
+          "wort": "Reise",
+          "start": 0.65,
+          "ende": 0.946
+        },
+        {
+          "wort": "war",
+          "start": 1.02,
+          "ende": 1.169
+        },
+        {
+          "wort": "der",
+          "start": 1.206,
+          "ende": 1.243
+        },
+        {
+          "wort": "Unterschied",
+          "start": 1.317,
+          "ende": 1.687
+        },
+        {
+          "wort": "meist",
+          "start": 1.724,
+          "ende": 1.983
+        },
+        {
+          "wort": "schnell",
+          "start": 2.02,
+          "ende": 2.206
+        },
+        {
+          "wort": "wieder",
+          "start": 2.28,
+          "ende": 2.428
+        },
+        {
+          "wort": "weg.",
+          "start": 2.502,
+          "ende": 2.946
+        },
+        {
+          "wort": "Den",
+          "start": 3.169,
+          "ende": 3.317
+        },
+        {
+          "wort": "größten",
+          "start": 3.391,
+          "ende": 3.687
+        },
+        {
+          "wort": "Glücksschub",
+          "start": 3.761,
+          "ende": 4.28
+        },
+        {
+          "wort": "brachte",
+          "start": 4.354,
+          "ende": 4.65
+        },
+        {
+          "wort": "also",
+          "start": 4.761,
+          "ende": 4.872
+        },
+        {
+          "wort": "die",
+          "start": 4.946,
+          "ende": 5.02
+        },
+        {
+          "wort": "Vorfreude.",
+          "start": 5.094,
+          "ende": 5.983
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Im Kopf ist alles perfekt",
+      "highlight": "perfekt",
+      "grafik": "gehirn",
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "Belohnung",
+          "text": "Belohnung"
+        },
+        {
+          "art": "blitz",
+          "wort": "perfekt"
+        }
+      ],
+      "sprechtext": "Dein Gehirn reagiert stark auf die Erwartung einer Belohnung. Beim Vorfreuen malst du dir alles perfekt aus.",
+      "dauer": 6.45,
+      "audio": "audio/folge-24/boom/szene-4a.mp3",
+      "woerter": [
+        {
+          "wort": "Dein",
+          "start": 0.15,
+          "ende": 0.298
+        },
+        {
+          "wort": "Gehirn",
+          "start": 0.335,
+          "ende": 0.669
+        },
+        {
+          "wort": "reagiert",
+          "start": 0.743,
+          "ende": 1.113
+        },
+        {
+          "wort": "stark",
+          "start": 1.187,
+          "ende": 1.483
+        },
+        {
+          "wort": "auf",
+          "start": 1.557,
+          "ende": 1.631
+        },
+        {
+          "wort": "die",
+          "start": 1.669,
+          "ende": 1.706
+        },
+        {
+          "wort": "Erwartung",
+          "start": 1.78,
+          "ende": 2.15
+        },
+        {
+          "wort": "einer",
+          "start": 2.224,
+          "ende": 2.372
+        },
+        {
+          "wort": "Belohnung.",
+          "start": 2.446,
+          "ende": 3.113
+        },
+        {
+          "wort": "Beim",
+          "start": 3.335,
+          "ende": 3.483
+        },
+        {
+          "wort": "Vorfreuen",
+          "start": 3.557,
+          "ende": 4.076
+        },
+        {
+          "wort": "malst",
+          "start": 4.15,
+          "ende": 4.298
+        },
+        {
+          "wort": "du",
+          "start": 4.335,
+          "ende": 4.372
+        },
+        {
+          "wort": "dir",
+          "start": 4.446,
+          "ende": 4.594
+        },
+        {
+          "wort": "alles",
+          "start": 4.743,
+          "ende": 4.891
+        },
+        {
+          "wort": "perfekt",
+          "start": 4.965,
+          "ende": 5.409
+        },
+        {
+          "wort": "aus.",
+          "start": 5.483,
+          "ende": 6.002
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Der echte Tag: Stress",
+      "highlight": "Stress",
+      "grafik": "stolpern",
+      "momente": [
+        "Stress",
+        "Pommes"
+      ],
+      "fortsetzung": true,
+      "effekte": [
+        {
+          "art": "wackeln",
+          "wort": "Stress"
+        },
+        {
+          "art": "chip",
+          "wort": "Pommes",
+          "text": "kalte Pommes"
+        },
+        {
+          "art": "einschlag",
+          "wort": "Version"
+        }
+      ],
+      "sprechtext": "Der echte Tag hat dagegen Stress, Wartezeiten und kalte Pommes. In deinem Kopf läuft nur die perfekte Version.",
+      "dauer": 6.97,
+      "audio": "audio/folge-24/boom/szene-4b.mp3",
+      "woerter": [
+        {
+          "wort": "Der",
+          "start": 0.261,
+          "ende": 0.409
+        },
+        {
+          "wort": "echte",
+          "start": 0.483,
+          "ende": 0.631
+        },
+        {
+          "wort": "Tag",
+          "start": 0.706,
+          "ende": 0.928
+        },
+        {
+          "wort": "hat",
+          "start": 1.002,
+          "ende": 1.076
+        },
+        {
+          "wort": "dagegen",
+          "start": 1.15,
+          "ende": 1.372
+        },
+        {
+          "wort": "Stress,",
+          "start": 1.446,
+          "ende": 1.965
+        },
+        {
+          "wort": "Wartezeiten",
+          "start": 2.039,
+          "ende": 2.706
+        },
+        {
+          "wort": "und",
+          "start": 2.78,
+          "ende": 2.928
+        },
+        {
+          "wort": "kalte",
+          "start": 3.002,
+          "ende": 3.224
+        },
+        {
+          "wort": "Pommes.",
+          "start": 3.298,
+          "ende": 3.928
+        },
+        {
+          "wort": "In",
+          "start": 4.113,
+          "ende": 4.187
+        },
+        {
+          "wort": "deinem",
+          "start": 4.261,
+          "ende": 4.409
+        },
+        {
+          "wort": "Kopf",
+          "start": 4.483,
+          "ende": 4.78
+        },
+        {
+          "wort": "läuft",
+          "start": 4.928,
+          "ende": 5.076
+        },
+        {
+          "wort": "nur",
+          "start": 5.15,
+          "ende": 5.298
+        },
+        {
+          "wort": "die",
+          "start": 5.372,
+          "ende": 5.446
+        },
+        {
+          "wort": "perfekte",
+          "start": 5.594,
+          "ende": 5.965
+        },
+        {
+          "wort": "Version.",
+          "start": 6.187,
+          "ende": 6.706
+        }
+      ]
+    },
+    {
+      "typ": "beispiel",
+      "titel": "Das war’s schon?",
+      "highlight": "schon",
+      "grafik": "geschenk",
+      "momente": [
+        "ausgepackt"
+      ],
+      "betonung": "schon",
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "Heiligabend",
+          "text": "Heiligabend"
+        },
+        {
+          "art": "wackeln",
+          "wort": "schon"
+        },
+        {
+          "art": "einschlag",
+          "wort": "davor"
+        }
+      ],
+      "sprechtext": "Heiligabend. Du hast seit Wochen geplant. Dann sind die Geschenke in zehn Minuten ausgepackt, und du denkst: Das war's schon? Das ist normal. Ein großer Teil deiner Freude war schon in den Wochen davor.",
+      "dauer": 11.47,
+      "audio": "audio/folge-24/szene-5.mp3",
+      "woerter": [
+        {
+          "wort": "Heiligabend.",
+          "start": 0.15,
+          "ende": 1.039
+        },
+        {
+          "wort": "Du",
+          "start": 1.335,
+          "ende": 1.409
+        },
+        {
+          "wort": "hast",
+          "start": 1.458,
+          "ende": 1.557
+        },
+        {
+          "wort": "seit",
+          "start": 1.594,
+          "ende": 1.78
+        },
+        {
+          "wort": "Wochen",
+          "start": 1.854,
+          "ende": 2.15
+        },
+        {
+          "wort": "geplant.",
+          "start": 2.224,
+          "ende": 2.854
+        },
+        {
+          "wort": "Dann",
+          "start": 3.039,
+          "ende": 3.187
+        },
+        {
+          "wort": "sind",
+          "start": 3.224,
+          "ende": 3.335
+        },
+        {
+          "wort": "die",
+          "start": 3.372,
+          "ende": 3.409
+        },
+        {
+          "wort": "Geschenke",
+          "start": 3.483,
+          "ende": 3.854
+        },
+        {
+          "wort": "in",
+          "start": 3.928,
+          "ende": 4.002
+        },
+        {
+          "wort": "zehn",
+          "start": 4.076,
+          "ende": 4.261
+        },
+        {
+          "wort": "Minuten",
+          "start": 4.298,
+          "ende": 4.594
+        },
+        {
+          "wort": "ausgepackt,",
+          "start": 4.669,
+          "ende": 5.224
+        },
+        {
+          "wort": "und",
+          "start": 5.261,
+          "ende": 5.335
+        },
+        {
+          "wort": "du",
+          "start": 5.372,
+          "ende": 5.409
+        },
+        {
+          "wort": "denkst:",
+          "start": 5.483,
+          "ende": 5.78
+        },
+        {
+          "wort": "Das",
+          "start": 6.076,
+          "ende": 6.224
+        },
+        {
+          "wort": "war's",
+          "start": 6.298,
+          "ende": 6.52
+        },
+        {
+          "wort": "schon?",
+          "start": 6.594,
+          "ende": 6.891
+        },
+        {
+          "wort": "Das",
+          "start": 7.261,
+          "ende": 7.335
+        },
+        {
+          "wort": "ist",
+          "start": 7.409,
+          "ende": 7.483
+        },
+        {
+          "wort": "normal.",
+          "start": 7.557,
+          "ende": 8.002
+        },
+        {
+          "wort": "Ein",
+          "start": 8.372,
+          "ende": 8.446
+        },
+        {
+          "wort": "großer",
+          "start": 8.52,
+          "ende": 8.743
+        },
+        {
+          "wort": "Teil",
+          "start": 8.817,
+          "ende": 9.039
+        },
+        {
+          "wort": "deiner",
+          "start": 9.076,
+          "ende": 9.261
+        },
+        {
+          "wort": "Freude",
+          "start": 9.335,
+          "ende": 9.631
+        },
+        {
+          "wort": "war",
+          "start": 9.706,
+          "ende": 9.78
+        },
+        {
+          "wort": "schon",
+          "start": 9.817,
+          "ende": 9.928
+        },
+        {
+          "wort": "in",
+          "start": 10.002,
+          "ende": 10.076
+        },
+        {
+          "wort": "den",
+          "start": 10.113,
+          "ende": 10.15
+        },
+        {
+          "wort": "Wochen",
+          "start": 10.224,
+          "ende": 10.446
+        },
+        {
+          "wort": "davor.",
+          "start": 10.483,
+          "ende": 11.187
+        }
+      ]
+    },
+    {
+      "typ": "merke",
+      "titel": "Vorfreude ist echte Freude.",
+      "highlight": "echte Freude",
+      "grafik": "herz",
+      "betonung": "echte",
+      "effekte": [
+        {
+          "art": "einschlag",
+          "wort": "Freude"
+        },
+        {
+          "art": "chip",
+          "wort": "zweimal",
+          "text": "2× Glück"
+        }
+      ],
+      "sprechtext": "Merk dir: Vorfreude ist echte Freude. Plan dir kleine Dinge, auf die du dich freuen kannst, auch nach Weihnachten. Dann hast du das Glück gleich zweimal.",
+      "dauer": 8.93,
+      "audio": "audio/folge-24/szene-6.mp3",
+      "woerter": [
+        {
+          "wort": "Merk",
+          "start": 0.298,
+          "ende": 0.52
+        },
+        {
+          "wort": "dir:",
+          "start": 0.631,
+          "ende": 0.928
+        },
+        {
+          "wort": "Vorfreude",
+          "start": 1.113,
+          "ende": 1.78
+        },
+        {
+          "wort": "ist",
+          "start": 1.854,
+          "ende": 2.076
+        },
+        {
+          "wort": "echte",
+          "start": 2.15,
+          "ende": 2.446
+        },
+        {
+          "wort": "Freude.",
+          "start": 2.52,
+          "ende": 3.076
+        },
+        {
+          "wort": "Plan",
+          "start": 3.261,
+          "ende": 3.483
+        },
+        {
+          "wort": "dir",
+          "start": 3.557,
+          "ende": 3.631
+        },
+        {
+          "wort": "kleine",
+          "start": 3.706,
+          "ende": 3.928
+        },
+        {
+          "wort": "Dinge,",
+          "start": 4.002,
+          "ende": 4.273
+        },
+        {
+          "wort": "auf",
+          "start": 4.323,
+          "ende": 4.372
+        },
+        {
+          "wort": "die",
+          "start": 4.409,
+          "ende": 4.446
+        },
+        {
+          "wort": "du",
+          "start": 4.52,
+          "ende": 4.594
+        },
+        {
+          "wort": "dich",
+          "start": 4.644,
+          "ende": 4.743
+        },
+        {
+          "wort": "freuen",
+          "start": 4.817,
+          "ende": 5.039
+        },
+        {
+          "wort": "kannst,",
+          "start": 5.088,
+          "ende": 5.557
+        },
+        {
+          "wort": "auch",
+          "start": 5.594,
+          "ende": 5.78
+        },
+        {
+          "wort": "nach",
+          "start": 5.817,
+          "ende": 6.002
+        },
+        {
+          "wort": "Weihnachten.",
+          "start": 6.039,
+          "ende": 6.817
+        },
+        {
+          "wort": "Dann",
+          "start": 6.854,
+          "ende": 6.965
+        },
+        {
+          "wort": "hast",
+          "start": 7.039,
+          "ende": 7.187
+        },
+        {
+          "wort": "du",
+          "start": 7.224,
+          "ende": 7.261
+        },
+        {
+          "wort": "das",
+          "start": 7.335,
+          "ende": 7.409
+        },
+        {
+          "wort": "Glück",
+          "start": 7.483,
+          "ende": 7.631
+        },
+        {
+          "wort": "gleich",
+          "start": 7.706,
+          "ende": 7.928
+        },
+        {
+          "wort": "zweimal.",
+          "start": 8.002,
+          "ende": 8.669
+        }
+      ]
+    },
+    {
+      "typ": "outro",
+      "titel": "Worauf freust DU dich?",
+      "highlight": "DU",
+      "effekte": [
+        {
+          "art": "einschlag",
+          "wort": "Kommentare"
+        }
+      ],
+      "sprechtext": "Worauf freust du dich gerade am meisten? Schreib es in die Kommentare und folg mir für mehr.",
+      "dauer": 4.94,
+      "audio": "audio/folge-24/szene-7.mp3",
+      "woerter": [
+        {
+          "wort": "Worauf",
+          "start": 0.15,
+          "ende": 0.446
+        },
+        {
+          "wort": "freust",
+          "start": 0.52,
+          "ende": 0.743
+        },
+        {
+          "wort": "du",
+          "start": 0.78,
+          "ende": 0.817
+        },
+        {
+          "wort": "dich",
+          "start": 0.866,
+          "ende": 0.965
+        },
+        {
+          "wort": "gerade",
+          "start": 1.039,
+          "ende": 1.261
+        },
+        {
+          "wort": "am",
+          "start": 1.335,
+          "ende": 1.409
+        },
+        {
+          "wort": "meisten?",
+          "start": 1.446,
+          "ende": 2.224
+        },
+        {
+          "wort": "Schreib",
+          "start": 2.298,
+          "ende": 2.446
+        },
+        {
+          "wort": "es",
+          "start": 2.52,
+          "ende": 2.594
+        },
+        {
+          "wort": "in",
+          "start": 2.631,
+          "ende": 2.669
+        },
+        {
+          "wort": "die",
+          "start": 2.706,
+          "ende": 2.743
+        },
+        {
+          "wort": "Kommentare",
+          "start": 2.817,
+          "ende": 3.409
+        },
+        {
+          "wort": "und",
+          "start": 3.483,
+          "ende": 3.631
+        },
+        {
+          "wort": "folg",
+          "start": 3.706,
+          "ende": 3.854
+        },
+        {
+          "wort": "mir",
+          "start": 3.928,
+          "ende": 4.002
+        },
+        {
+          "wort": "für",
+          "start": 4.076,
+          "ende": 4.15
+        },
+        {
+          "wort": "mehr.",
+          "start": 4.187,
+          "ende": 4.669
+        }
+      ]
+    }
+  ]
+}

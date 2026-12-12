@@ -1,0 +1,1225 @@
+{
+  "nummer": 22,
+  "thema": "Namen vergessen: Das Bäcker-Paradox",
+  "variante": "boom",
+  "musik": "musik/marimba.mp3",
+  "boom": true,
+  "szenen": [
+    {
+      "typ": "hook",
+      "titel": "Vergisst DU Namen sofort?",
+      "highlight": "DU",
+      "grafik": "namensschild",
+      "momente": [
+        "Sekunden"
+      ],
+      "effekte": [
+        {
+          "art": "glitch",
+          "bei": 0
+        },
+        {
+          "art": "slam",
+          "wort": "Sekunden",
+          "text": "WEG!"
+        }
+      ],
+      "sprechtext": "Du vergisst Namen nach drei Sekunden?",
+      "dauer": 3.0,
+      "audio": "audio/folge-22/szene-1.mp3",
+      "woerter": [
+        {
+          "wort": "Du",
+          "start": 0.224,
+          "ende": 0.298
+        },
+        {
+          "wort": "vergisst",
+          "start": 0.372,
+          "ende": 0.817
+        },
+        {
+          "wort": "Namen",
+          "start": 0.891,
+          "ende": 1.187
+        },
+        {
+          "wort": "nach",
+          "start": 1.261,
+          "ende": 1.483
+        },
+        {
+          "wort": "drei",
+          "start": 1.52,
+          "ende": 1.706
+        },
+        {
+          "wort": "Sekunden?",
+          "start": 1.78,
+          "ende": 2.669
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Name weg, Gesicht da",
+      "highlight": "Name weg",
+      "grafik": "stolpern",
+      "momente": [
+        "zack",
+        "weg"
+      ],
+      "betonung": "weg",
+      "effekte": [
+        {
+          "art": "wackeln",
+          "wort": "zack"
+        },
+        {
+          "art": "chip",
+          "wort": "Gesicht",
+          "text": "Gesicht ✓"
+        },
+        {
+          "art": "chip",
+          "wort": "Job",
+          "text": "Job ✓"
+        },
+        {
+          "art": "einschlag",
+          "wort": "dir"
+        }
+      ],
+      "sprechtext": "Jemand stellt sich vor, ihr gebt euch die Hand, und zack: Der Name ist weg. Das Gesicht weißt du noch, den Job auch. Nur der Name fehlt. Das liegt nicht an dir.",
+      "dauer": 9.69,
+      "audio": "audio/folge-22/szene-2.mp3",
+      "woerter": [
+        {
+          "wort": "Jemand",
+          "start": 0.15,
+          "ende": 0.446
+        },
+        {
+          "wort": "stellt",
+          "start": 0.483,
+          "ende": 0.669
+        },
+        {
+          "wort": "sich",
+          "start": 0.743,
+          "ende": 0.891
+        },
+        {
+          "wort": "vor,",
+          "start": 1.039,
+          "ende": 1.409
+        },
+        {
+          "wort": "ihr",
+          "start": 1.446,
+          "ende": 1.557
+        },
+        {
+          "wort": "gebt",
+          "start": 1.594,
+          "ende": 1.706
+        },
+        {
+          "wort": "euch",
+          "start": 1.743,
+          "ende": 1.854
+        },
+        {
+          "wort": "die",
+          "start": 1.928,
+          "ende": 2.002
+        },
+        {
+          "wort": "Hand,",
+          "start": 2.076,
+          "ende": 2.52
+        },
+        {
+          "wort": "und",
+          "start": 2.631,
+          "ende": 2.743
+        },
+        {
+          "wort": "zack:",
+          "start": 2.817,
+          "ende": 3.335
+        },
+        {
+          "wort": "Der",
+          "start": 3.409,
+          "ende": 3.483
+        },
+        {
+          "wort": "Name",
+          "start": 3.594,
+          "ende": 3.706
+        },
+        {
+          "wort": "ist",
+          "start": 3.78,
+          "ende": 3.854
+        },
+        {
+          "wort": "weg.",
+          "start": 3.928,
+          "ende": 4.372
+        },
+        {
+          "wort": "Das",
+          "start": 4.594,
+          "ende": 4.743
+        },
+        {
+          "wort": "Gesicht",
+          "start": 4.817,
+          "ende": 5.113
+        },
+        {
+          "wort": "weißt",
+          "start": 5.15,
+          "ende": 5.335
+        },
+        {
+          "wort": "du",
+          "start": 5.372,
+          "ende": 5.409
+        },
+        {
+          "wort": "noch,",
+          "start": 5.483,
+          "ende": 5.854
+        },
+        {
+          "wort": "den",
+          "start": 5.928,
+          "ende": 6.002
+        },
+        {
+          "wort": "Job",
+          "start": 6.113,
+          "ende": 6.224
+        },
+        {
+          "wort": "auch.",
+          "start": 6.298,
+          "ende": 6.891
+        },
+        {
+          "wort": "Nur",
+          "start": 6.965,
+          "ende": 7.039
+        },
+        {
+          "wort": "der",
+          "start": 7.113,
+          "ende": 7.187
+        },
+        {
+          "wort": "Name",
+          "start": 7.261,
+          "ende": 7.483
+        },
+        {
+          "wort": "fehlt.",
+          "start": 7.557,
+          "ende": 8.15
+        },
+        {
+          "wort": "Das",
+          "start": 8.224,
+          "ende": 8.298
+        },
+        {
+          "wort": "liegt",
+          "start": 8.372,
+          "ende": 8.52
+        },
+        {
+          "wort": "nicht",
+          "start": 8.569,
+          "ende": 8.669
+        },
+        {
+          "wort": "an",
+          "start": 8.743,
+          "ende": 8.817
+        },
+        {
+          "wort": "dir.",
+          "start": 8.891,
+          "ende": 9.409
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Herr Bäcker?",
+      "highlight": "Bäcker",
+      "grafik": "sieb",
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "Forschende",
+          "text": "Studie"
+        },
+        {
+          "art": "chip",
+          "wort": "Nachnamen",
+          "text": "Name: Bäcker"
+        },
+        {
+          "art": "wackeln",
+          "wort": "vergessen"
+        }
+      ],
+      "sprechtext": "Forschende haben das getestet. Menschen sollten sich Gesichter merken. Hieß die Person mit Nachnamen Bäcker, war das Wort schnell vergessen.",
+      "dauer": 7.84,
+      "audio": "audio/folge-22/boom/szene-3a.mp3",
+      "woerter": [
+        {
+          "wort": "Forschende",
+          "start": 0.15,
+          "ende": 0.594
+        },
+        {
+          "wort": "haben",
+          "start": 0.669,
+          "ende": 0.817
+        },
+        {
+          "wort": "das",
+          "start": 0.891,
+          "ende": 0.965
+        },
+        {
+          "wort": "getestet.",
+          "start": 1.076,
+          "ende": 1.631
+        },
+        {
+          "wort": "Menschen",
+          "start": 2.076,
+          "ende": 2.446
+        },
+        {
+          "wort": "sollten",
+          "start": 2.483,
+          "ende": 2.743
+        },
+        {
+          "wort": "sich",
+          "start": 2.792,
+          "ende": 2.891
+        },
+        {
+          "wort": "Gesichter",
+          "start": 2.965,
+          "ende": 3.335
+        },
+        {
+          "wort": "merken.",
+          "start": 3.409,
+          "ende": 3.78
+        },
+        {
+          "wort": "Hieß",
+          "start": 4.15,
+          "ende": 4.298
+        },
+        {
+          "wort": "die",
+          "start": 4.372,
+          "ende": 4.446
+        },
+        {
+          "wort": "Person",
+          "start": 4.52,
+          "ende": 4.743
+        },
+        {
+          "wort": "mit",
+          "start": 4.817,
+          "ende": 4.891
+        },
+        {
+          "wort": "Nachnamen",
+          "start": 4.965,
+          "ende": 5.409
+        },
+        {
+          "wort": "Bäcker,",
+          "start": 5.483,
+          "ende": 6.002
+        },
+        {
+          "wort": "war",
+          "start": 6.076,
+          "ende": 6.15
+        },
+        {
+          "wort": "das",
+          "start": 6.224,
+          "ende": 6.298
+        },
+        {
+          "wort": "Wort",
+          "start": 6.335,
+          "ende": 6.446
+        },
+        {
+          "wort": "schnell",
+          "start": 6.52,
+          "ende": 6.743
+        },
+        {
+          "wort": "vergessen.",
+          "start": 6.817,
+          "ende": 7.261
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Bäcker von Beruf",
+      "highlight": "von Beruf",
+      "grafik": "lupe",
+      "momente": [
+        "Beruf"
+      ],
+      "betonung": "Beruf",
+      "fortsetzung": true,
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "Beruf",
+          "text": "Beruf: Bäcker"
+        },
+        {
+          "art": "slam",
+          "wort": "hängen",
+          "text": "BLEIBT!"
+        },
+        {
+          "art": "einschlag",
+          "wort": "Ergebnis"
+        }
+      ],
+      "sprechtext": "War sie aber von Beruf Bäcker, blieb es viel besser hängen. Gleiches Wort, ganz anderes Ergebnis.",
+      "dauer": 6.14,
+      "audio": "audio/folge-22/boom/szene-3b.mp3",
+      "woerter": [
+        {
+          "wort": "War",
+          "start": 0.372,
+          "ende": 0.446
+        },
+        {
+          "wort": "sie",
+          "start": 0.52,
+          "ende": 0.594
+        },
+        {
+          "wort": "aber",
+          "start": 0.706,
+          "ende": 0.817
+        },
+        {
+          "wort": "von",
+          "start": 0.891,
+          "ende": 0.965
+        },
+        {
+          "wort": "Beruf",
+          "start": 1.076,
+          "ende": 1.409
+        },
+        {
+          "wort": "Bäcker,",
+          "start": 1.446,
+          "ende": 1.928
+        },
+        {
+          "wort": "blieb",
+          "start": 1.965,
+          "ende": 2.076
+        },
+        {
+          "wort": "es",
+          "start": 2.15,
+          "ende": 2.224
+        },
+        {
+          "wort": "viel",
+          "start": 2.298,
+          "ende": 2.446
+        },
+        {
+          "wort": "besser",
+          "start": 2.52,
+          "ende": 2.743
+        },
+        {
+          "wort": "hängen.",
+          "start": 2.817,
+          "ende": 3.113
+        },
+        {
+          "wort": "Gleiches",
+          "start": 3.483,
+          "ende": 3.854
+        },
+        {
+          "wort": "Wort,",
+          "start": 3.928,
+          "ende": 4.372
+        },
+        {
+          "wort": "ganz",
+          "start": 4.446,
+          "ende": 4.669
+        },
+        {
+          "wort": "anderes",
+          "start": 4.743,
+          "ende": 5.039
+        },
+        {
+          "wort": "Ergebnis.",
+          "start": 5.113,
+          "ende": 5.854
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Ein Beruf macht Bilder",
+      "highlight": "Bilder",
+      "grafik": "gehirn",
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "Brot",
+          "text": "Brot"
+        },
+        {
+          "art": "chip",
+          "wort": "Mehl",
+          "text": "Mehl"
+        },
+        {
+          "art": "stempel",
+          "wort": "Etikett",
+          "text": "NUR ETIKETT"
+        }
+      ],
+      "sprechtext": "Warum? Bei einem Beruf hat dein Gehirn sofort Bilder: Brot, Mehl, früh aufstehen. Ein Name ist nur ein Etikett ohne Bedeutung.",
+      "dauer": 8.7,
+      "audio": "audio/folge-22/boom/szene-4a.mp3",
+      "woerter": [
+        {
+          "wort": "Warum?",
+          "start": 0.15,
+          "ende": 0.669
+        },
+        {
+          "wort": "Bei",
+          "start": 1.039,
+          "ende": 1.113
+        },
+        {
+          "wort": "einem",
+          "start": 1.187,
+          "ende": 1.335
+        },
+        {
+          "wort": "Beruf",
+          "start": 1.446,
+          "ende": 1.706
+        },
+        {
+          "wort": "hat",
+          "start": 1.78,
+          "ende": 1.854
+        },
+        {
+          "wort": "dein",
+          "start": 1.891,
+          "ende": 2.002
+        },
+        {
+          "wort": "Gehirn",
+          "start": 2.039,
+          "ende": 2.298
+        },
+        {
+          "wort": "sofort",
+          "start": 2.409,
+          "ende": 2.743
+        },
+        {
+          "wort": "Bilder:",
+          "start": 2.817,
+          "ende": 3.483
+        },
+        {
+          "wort": "Brot,",
+          "start": 3.52,
+          "ende": 4.15
+        },
+        {
+          "wort": "Mehl,",
+          "start": 4.224,
+          "ende": 4.743
+        },
+        {
+          "wort": "früh",
+          "start": 4.817,
+          "ende": 4.965
+        },
+        {
+          "wort": "aufstehen.",
+          "start": 5.039,
+          "ende": 5.557
+        },
+        {
+          "wort": "Ein",
+          "start": 6.002,
+          "ende": 6.15
+        },
+        {
+          "wort": "Name",
+          "start": 6.298,
+          "ende": 6.446
+        },
+        {
+          "wort": "ist",
+          "start": 6.52,
+          "ende": 6.594
+        },
+        {
+          "wort": "nur",
+          "start": 6.669,
+          "ende": 6.743
+        },
+        {
+          "wort": "ein",
+          "start": 6.78,
+          "ende": 6.817
+        },
+        {
+          "wort": "Etikett",
+          "start": 6.891,
+          "ende": 7.335
+        },
+        {
+          "wort": "ohne",
+          "start": 7.409,
+          "ende": 7.557
+        },
+        {
+          "wort": "Bedeutung.",
+          "start": 7.631,
+          "ende": 8.15
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Du denkst an dich",
+      "highlight": "an dich",
+      "grafik": "sprechblase",
+      "betonung": "Satz",
+      "fortsetzung": true,
+      "effekte": [
+        {
+          "art": "wackeln",
+          "wort": "Satz"
+        },
+        {
+          "art": "einschlag",
+          "wort": "richtig"
+        }
+      ],
+      "sprechtext": "Und beim Vorstellen denkst du oft schon an deinen eigenen Satz. Dann hört dein Gehirn gar nicht richtig zu.",
+      "dauer": 5.43,
+      "audio": "audio/folge-22/boom/szene-4b.mp3",
+      "woerter": [
+        {
+          "wort": "Und",
+          "start": 0.335,
+          "ende": 0.409
+        },
+        {
+          "wort": "beim",
+          "start": 0.446,
+          "ende": 0.631
+        },
+        {
+          "wort": "Vorstellen",
+          "start": 0.669,
+          "ende": 1.15
+        },
+        {
+          "wort": "denkst",
+          "start": 1.224,
+          "ende": 1.372
+        },
+        {
+          "wort": "du",
+          "start": 1.446,
+          "ende": 1.52
+        },
+        {
+          "wort": "oft",
+          "start": 1.631,
+          "ende": 1.743
+        },
+        {
+          "wort": "schon",
+          "start": 1.78,
+          "ende": 1.891
+        },
+        {
+          "wort": "an",
+          "start": 1.928,
+          "ende": 1.965
+        },
+        {
+          "wort": "deinen",
+          "start": 2.039,
+          "ende": 2.261
+        },
+        {
+          "wort": "eigenen",
+          "start": 2.298,
+          "ende": 2.557
+        },
+        {
+          "wort": "Satz.",
+          "start": 2.631,
+          "ende": 3.002
+        },
+        {
+          "wort": "Dann",
+          "start": 3.298,
+          "ende": 3.446
+        },
+        {
+          "wort": "hört",
+          "start": 3.495,
+          "ende": 3.594
+        },
+        {
+          "wort": "dein",
+          "start": 3.619,
+          "ende": 3.669
+        },
+        {
+          "wort": "Gehirn",
+          "start": 3.743,
+          "ende": 3.965
+        },
+        {
+          "wort": "gar",
+          "start": 4.039,
+          "ende": 4.113
+        },
+        {
+          "wort": "nicht",
+          "start": 4.162,
+          "ende": 4.261
+        },
+        {
+          "wort": "richtig",
+          "start": 4.335,
+          "ende": 4.557
+        },
+        {
+          "wort": "zu.",
+          "start": 4.631,
+          "ende": 5.15
+        }
+      ]
+    },
+    {
+      "typ": "beispiel",
+      "titel": "Hi, ich bin Lena",
+      "highlight": "Lena",
+      "grafik": "namensschild",
+      "momente": [
+        "Minuten",
+        "—",
+        "LENA"
+      ],
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "Lena",
+          "text": "Lena"
+        },
+        {
+          "art": "wackeln",
+          "wort": "dich"
+        },
+        {
+          "art": "slam",
+          "wort": "irgendwas",
+          "text": "IRGENDWAS MIT L?!"
+        }
+      ],
+      "sprechtext": "Du bist auf einer Feier. Jemand sagt: Hi, ich bin Lena. Du antwortest: Freut mich, ich bin … und denkst nur an dich. Zwei Minuten später willst du sie ansprechen und weißt nur noch: irgendwas mit L.",
+      "dauer": 12.64,
+      "audio": "audio/folge-22/szene-5.mp3",
+      "woerter": [
+        {
+          "wort": "Du",
+          "start": 0.15,
+          "ende": 0.298
+        },
+        {
+          "wort": "bist",
+          "start": 0.347,
+          "ende": 0.446
+        },
+        {
+          "wort": "auf",
+          "start": 0.52,
+          "ende": 0.594
+        },
+        {
+          "wort": "einer",
+          "start": 0.669,
+          "ende": 0.817
+        },
+        {
+          "wort": "Feier.",
+          "start": 0.891,
+          "ende": 1.335
+        },
+        {
+          "wort": "Jemand",
+          "start": 1.483,
+          "ende": 1.78
+        },
+        {
+          "wort": "sagt:",
+          "start": 1.879,
+          "ende": 2.261
+        },
+        {
+          "wort": "Hi,",
+          "start": 2.446,
+          "ende": 2.817
+        },
+        {
+          "wort": "ich",
+          "start": 2.891,
+          "ende": 2.965
+        },
+        {
+          "wort": "bin",
+          "start": 3.039,
+          "ende": 3.113
+        },
+        {
+          "wort": "Lena.",
+          "start": 3.15,
+          "ende": 3.854
+        },
+        {
+          "wort": "Du",
+          "start": 3.928,
+          "ende": 4.002
+        },
+        {
+          "wort": "antwortest:",
+          "start": 4.187,
+          "ende": 4.78
+        },
+        {
+          "wort": "Freut",
+          "start": 4.965,
+          "ende": 5.261
+        },
+        {
+          "wort": "mich,",
+          "start": 5.335,
+          "ende": 5.557
+        },
+        {
+          "wort": "ich",
+          "start": 5.631,
+          "ende": 5.706
+        },
+        {
+          "wort": "bin",
+          "start": 5.78,
+          "ende": 6.002
+        },
+        {
+          "wort": "…",
+          "start": 6.446,
+          "ende": 6.483
+        },
+        {
+          "wort": "und",
+          "start": 6.52,
+          "ende": 6.594
+        },
+        {
+          "wort": "denkst",
+          "start": 6.669,
+          "ende": 6.965
+        },
+        {
+          "wort": "nur",
+          "start": 7.039,
+          "ende": 7.261
+        },
+        {
+          "wort": "an",
+          "start": 7.335,
+          "ende": 7.409
+        },
+        {
+          "wort": "dich.",
+          "start": 7.483,
+          "ende": 8.076
+        },
+        {
+          "wort": "Zwei",
+          "start": 8.15,
+          "ende": 8.298
+        },
+        {
+          "wort": "Minuten",
+          "start": 8.372,
+          "ende": 8.669
+        },
+        {
+          "wort": "später",
+          "start": 8.706,
+          "ende": 8.965
+        },
+        {
+          "wort": "willst",
+          "start": 9.039,
+          "ende": 9.236
+        },
+        {
+          "wort": "du",
+          "start": 9.286,
+          "ende": 9.335
+        },
+        {
+          "wort": "sie",
+          "start": 9.372,
+          "ende": 9.409
+        },
+        {
+          "wort": "ansprechen",
+          "start": 9.483,
+          "ende": 10.002
+        },
+        {
+          "wort": "und",
+          "start": 10.076,
+          "ende": 10.15
+        },
+        {
+          "wort": "weißt",
+          "start": 10.187,
+          "ende": 10.372
+        },
+        {
+          "wort": "nur",
+          "start": 10.446,
+          "ende": 10.52
+        },
+        {
+          "wort": "noch:",
+          "start": 10.631,
+          "ende": 11.113
+        },
+        {
+          "wort": "irgendwas",
+          "start": 11.187,
+          "ende": 11.557
+        },
+        {
+          "wort": "mit",
+          "start": 11.631,
+          "ende": 11.706
+        },
+        {
+          "wort": "L.",
+          "start": 11.78,
+          "ende": 12.372
+        }
+      ]
+    },
+    {
+      "typ": "merke",
+      "titel": "Gib dem Namen ein Bild.",
+      "highlight": "Bild",
+      "grafik": "namensschild",
+      "momente": [
+        "—",
+        "Lenkrad",
+        "LENA"
+      ],
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "laut",
+          "text": "laut sagen"
+        },
+        {
+          "art": "chip",
+          "wort": "Bild",
+          "text": "Bild dazu"
+        },
+        {
+          "art": "einschlag",
+          "wort": "Lenkrad"
+        }
+      ],
+      "sprechtext": "Merk dir: Gib dem Namen eine Bedeutung. Sag ihn einmal laut: Hi Lena! Und verknüpf ihn mit einem Bild, zum Beispiel Lena am Lenkrad.",
+      "dauer": 8.78,
+      "audio": "audio/folge-22/szene-6.mp3",
+      "woerter": [
+        {
+          "wort": "Merk",
+          "start": 0.283,
+          "ende": 0.446
+        },
+        {
+          "wort": "dir:",
+          "start": 0.557,
+          "ende": 0.891
+        },
+        {
+          "wort": "Gib",
+          "start": 1.113,
+          "ende": 1.261
+        },
+        {
+          "wort": "dem",
+          "start": 1.335,
+          "ende": 1.409
+        },
+        {
+          "wort": "Namen",
+          "start": 1.483,
+          "ende": 1.706
+        },
+        {
+          "wort": "eine",
+          "start": 1.78,
+          "ende": 1.928
+        },
+        {
+          "wort": "Bedeutung.",
+          "start": 2.002,
+          "ende": 2.817
+        },
+        {
+          "wort": "Sag",
+          "start": 2.854,
+          "ende": 3.039
+        },
+        {
+          "wort": "ihn",
+          "start": 3.076,
+          "ende": 3.113
+        },
+        {
+          "wort": "einmal",
+          "start": 3.187,
+          "ende": 3.409
+        },
+        {
+          "wort": "laut:",
+          "start": 3.483,
+          "ende": 4.002
+        },
+        {
+          "wort": "Hi",
+          "start": 4.113,
+          "ende": 4.224
+        },
+        {
+          "wort": "Lena!",
+          "start": 4.298,
+          "ende": 5.039
+        },
+        {
+          "wort": "Und",
+          "start": 5.113,
+          "ende": 5.187
+        },
+        {
+          "wort": "verknüpf",
+          "start": 5.261,
+          "ende": 5.557
+        },
+        {
+          "wort": "ihn",
+          "start": 5.631,
+          "ende": 5.706
+        },
+        {
+          "wort": "mit",
+          "start": 5.78,
+          "ende": 5.854
+        },
+        {
+          "wort": "einem",
+          "start": 5.928,
+          "ende": 6.076
+        },
+        {
+          "wort": "Bild,",
+          "start": 6.15,
+          "ende": 6.52
+        },
+        {
+          "wort": "zum",
+          "start": 6.594,
+          "ende": 6.669
+        },
+        {
+          "wort": "Beispiel",
+          "start": 6.706,
+          "ende": 7.039
+        },
+        {
+          "wort": "Lena",
+          "start": 7.335,
+          "ende": 7.631
+        },
+        {
+          "wort": "am",
+          "start": 7.706,
+          "ende": 7.78
+        },
+        {
+          "wort": "Lenkrad.",
+          "start": 7.854,
+          "ende": 8.52
+        }
+      ]
+    },
+    {
+      "typ": "outro",
+      "titel": "Welchen Namen vergisst DU?",
+      "highlight": "DU",
+      "effekte": [
+        {
+          "art": "einschlag",
+          "wort": "Kommentare"
+        }
+      ],
+      "sprechtext": "Welchen Namen hast du schon mal sofort vergessen? Schreib es in die Kommentare und folg mir für mehr.",
+      "dauer": 5.59,
+      "audio": "audio/folge-22/szene-7.mp3",
+      "woerter": [
+        {
+          "wort": "Welchen",
+          "start": 0.15,
+          "ende": 0.446
+        },
+        {
+          "wort": "Namen",
+          "start": 0.52,
+          "ende": 0.743
+        },
+        {
+          "wort": "hast",
+          "start": 0.78,
+          "ende": 0.965
+        },
+        {
+          "wort": "du",
+          "start": 1.039,
+          "ende": 1.113
+        },
+        {
+          "wort": "schon",
+          "start": 1.15,
+          "ende": 1.261
+        },
+        {
+          "wort": "mal",
+          "start": 1.335,
+          "ende": 1.409
+        },
+        {
+          "wort": "sofort",
+          "start": 1.483,
+          "ende": 1.928
+        },
+        {
+          "wort": "vergessen?",
+          "start": 2.002,
+          "ende": 2.669
+        },
+        {
+          "wort": "Schreib",
+          "start": 2.891,
+          "ende": 3.113
+        },
+        {
+          "wort": "es",
+          "start": 3.15,
+          "ende": 3.187
+        },
+        {
+          "wort": "in",
+          "start": 3.261,
+          "ende": 3.298
+        },
+        {
+          "wort": "die",
+          "start": 3.335,
+          "ende": 3.409
+        },
+        {
+          "wort": "Kommentare",
+          "start": 3.446,
+          "ende": 4.002
+        },
+        {
+          "wort": "und",
+          "start": 4.076,
+          "ende": 4.224
+        },
+        {
+          "wort": "folg",
+          "start": 4.298,
+          "ende": 4.52
+        },
+        {
+          "wort": "mir",
+          "start": 4.594,
+          "ende": 4.669
+        },
+        {
+          "wort": "für",
+          "start": 4.743,
+          "ende": 4.817
+        },
+        {
+          "wort": "mehr.",
+          "start": 4.854,
+          "ende": 5.335
+        }
+      ]
+    }
+  ]
+}

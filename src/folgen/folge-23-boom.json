@@ -1,0 +1,1130 @@
+{
+  "nummer": 23,
+  "thema": "Weihnachtsmann: Warum Kinder daran glauben und wann sie es merken",
+  "variante": "boom",
+  "musik": "musik/marimba.mp3",
+  "boom": true,
+  "szenen": [
+    {
+      "typ": "hook",
+      "titel": "Glaubt DEIN Kind an den Weihnachtsmann?",
+      "highlight": "DEIN Kind",
+      "grafik": "geschenk",
+      "momente": [
+        "Weihnachtsmann"
+      ],
+      "effekte": [
+        {
+          "art": "glitch",
+          "bei": 0
+        },
+        {
+          "art": "slam",
+          "wort": "Weihnachtsmann",
+          "text": "NOCH?!"
+        }
+      ],
+      "sprechtext": "Glaubt dein Kind noch an den Weihnachtsmann?",
+      "dauer": 2.87,
+      "audio": "audio/folge-23/szene-1.mp3",
+      "woerter": [
+        {
+          "wort": "Glaubt",
+          "start": 0.298,
+          "ende": 0.594
+        },
+        {
+          "wort": "dein",
+          "start": 0.631,
+          "ende": 0.743
+        },
+        {
+          "wort": "Kind",
+          "start": 0.817,
+          "ende": 1.039
+        },
+        {
+          "wort": "noch",
+          "start": 1.113,
+          "ende": 1.187
+        },
+        {
+          "wort": "an",
+          "start": 1.261,
+          "ende": 1.335
+        },
+        {
+          "wort": "den",
+          "start": 1.409,
+          "ende": 1.483
+        },
+        {
+          "wort": "Weihnachtsmann?",
+          "start": 1.557,
+          "ende": 2.52
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Ein kleiner Detektiv",
+      "highlight": "Detektiv",
+      "grafik": "lupe",
+      "momente": [
+        "Detektiv"
+      ],
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "Christkind",
+          "text": "oder Christkind"
+        },
+        {
+          "art": "stempel",
+          "wort": "naiv",
+          "text": "NICHT NAIV"
+        }
+      ],
+      "sprechtext": "Oder ans Christkind? Dann ist dein Kind damit nicht allein. Viele Kinder glauben fest daran, und das heißt nicht, dass sie naiv sind. Im Gegenteil: Ihr Gehirn arbeitet dabei wie ein kleiner Detektiv.",
+      "dauer": 11.02,
+      "audio": "audio/folge-23/szene-2.mp3",
+      "woerter": [
+        {
+          "wort": "Oder",
+          "start": 0.15,
+          "ende": 0.372
+        },
+        {
+          "wort": "ans",
+          "start": 0.483,
+          "ende": 0.594
+        },
+        {
+          "wort": "Christkind?",
+          "start": 0.669,
+          "ende": 1.261
+        },
+        {
+          "wort": "Dann",
+          "start": 1.631,
+          "ende": 1.706
+        },
+        {
+          "wort": "ist",
+          "start": 1.78,
+          "ende": 1.854
+        },
+        {
+          "wort": "dein",
+          "start": 1.891,
+          "ende": 2.002
+        },
+        {
+          "wort": "Kind",
+          "start": 2.076,
+          "ende": 2.224
+        },
+        {
+          "wort": "damit",
+          "start": 2.298,
+          "ende": 2.446
+        },
+        {
+          "wort": "nicht",
+          "start": 2.52,
+          "ende": 2.669
+        },
+        {
+          "wort": "allein.",
+          "start": 2.78,
+          "ende": 3.113
+        },
+        {
+          "wort": "Viele",
+          "start": 3.483,
+          "ende": 3.706
+        },
+        {
+          "wort": "Kinder",
+          "start": 3.78,
+          "ende": 4.002
+        },
+        {
+          "wort": "glauben",
+          "start": 4.027,
+          "ende": 4.224
+        },
+        {
+          "wort": "fest",
+          "start": 4.298,
+          "ende": 4.52
+        },
+        {
+          "wort": "daran,",
+          "start": 4.557,
+          "ende": 5.113
+        },
+        {
+          "wort": "und",
+          "start": 5.15,
+          "ende": 5.187
+        },
+        {
+          "wort": "das",
+          "start": 5.261,
+          "ende": 5.335
+        },
+        {
+          "wort": "heißt",
+          "start": 5.372,
+          "ende": 5.631
+        },
+        {
+          "wort": "nicht,",
+          "start": 5.669,
+          "ende": 5.891
+        },
+        {
+          "wort": "dass",
+          "start": 5.928,
+          "ende": 6.002
+        },
+        {
+          "wort": "sie",
+          "start": 6.039,
+          "ende": 6.076
+        },
+        {
+          "wort": "naiv",
+          "start": 6.15,
+          "ende": 6.446
+        },
+        {
+          "wort": "sind.",
+          "start": 6.483,
+          "ende": 6.891
+        },
+        {
+          "wort": "Im",
+          "start": 7.039,
+          "ende": 7.113
+        },
+        {
+          "wort": "Gegenteil:",
+          "start": 7.187,
+          "ende": 7.706
+        },
+        {
+          "wort": "Ihr",
+          "start": 8.076,
+          "ende": 8.15
+        },
+        {
+          "wort": "Gehirn",
+          "start": 8.187,
+          "ende": 8.52
+        },
+        {
+          "wort": "arbeitet",
+          "start": 8.669,
+          "ende": 8.891
+        },
+        {
+          "wort": "dabei",
+          "start": 8.965,
+          "ende": 9.187
+        },
+        {
+          "wort": "wie",
+          "start": 9.261,
+          "ende": 9.409
+        },
+        {
+          "wort": "ein",
+          "start": 9.483,
+          "ende": 9.557
+        },
+        {
+          "wort": "kleiner",
+          "start": 9.631,
+          "ende": 9.854
+        },
+        {
+          "wort": "Detektiv.",
+          "start": 9.928,
+          "ende": 10.743
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Beweise unterm Baum",
+      "highlight": "Beweise",
+      "grafik": "geschenk",
+      "momente": [
+        "Geschenke"
+      ],
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "vertrauen",
+          "text": "Vertrauen"
+        },
+        {
+          "art": "chip",
+          "wort": "Krümeln",
+          "text": "Krümel"
+        },
+        {
+          "art": "einschlag",
+          "wort": "Beweise"
+        }
+      ],
+      "sprechtext": "Kinder glauben, was Menschen erzählen, denen sie vertrauen. Und was sie mit eigenen Augen sehen: der leere Teller mit Krümeln, die Geschenke unterm Baum. Für ein Kind sind das echte Beweise.",
+      "dauer": 10.63,
+      "audio": "audio/folge-23/szene-3.mp3",
+      "woerter": [
+        {
+          "wort": "Kinder",
+          "start": 0.15,
+          "ende": 0.446
+        },
+        {
+          "wort": "glauben,",
+          "start": 0.52,
+          "ende": 0.891
+        },
+        {
+          "wort": "was",
+          "start": 1.002,
+          "ende": 1.113
+        },
+        {
+          "wort": "Menschen",
+          "start": 1.15,
+          "ende": 1.409
+        },
+        {
+          "wort": "erzählen,",
+          "start": 1.483,
+          "ende": 1.965
+        },
+        {
+          "wort": "denen",
+          "start": 2.002,
+          "ende": 2.187
+        },
+        {
+          "wort": "sie",
+          "start": 2.224,
+          "ende": 2.298
+        },
+        {
+          "wort": "vertrauen.",
+          "start": 2.372,
+          "ende": 3.113
+        },
+        {
+          "wort": "Und",
+          "start": 3.335,
+          "ende": 3.409
+        },
+        {
+          "wort": "was",
+          "start": 3.483,
+          "ende": 3.557
+        },
+        {
+          "wort": "sie",
+          "start": 3.594,
+          "ende": 3.631
+        },
+        {
+          "wort": "mit",
+          "start": 3.743,
+          "ende": 3.854
+        },
+        {
+          "wort": "eigenen",
+          "start": 3.891,
+          "ende": 4.224
+        },
+        {
+          "wort": "Augen",
+          "start": 4.298,
+          "ende": 4.52
+        },
+        {
+          "wort": "sehen:",
+          "start": 4.669,
+          "ende": 4.891
+        },
+        {
+          "wort": "der",
+          "start": 5.261,
+          "ende": 5.335
+        },
+        {
+          "wort": "leere",
+          "start": 5.409,
+          "ende": 5.631
+        },
+        {
+          "wort": "Teller",
+          "start": 5.706,
+          "ende": 5.854
+        },
+        {
+          "wort": "mit",
+          "start": 5.928,
+          "ende": 6.002
+        },
+        {
+          "wort": "Krümeln,",
+          "start": 6.076,
+          "ende": 6.743
+        },
+        {
+          "wort": "die",
+          "start": 6.78,
+          "ende": 6.817
+        },
+        {
+          "wort": "Geschenke",
+          "start": 6.854,
+          "ende": 7.261
+        },
+        {
+          "wort": "unterm",
+          "start": 7.298,
+          "ende": 7.557
+        },
+        {
+          "wort": "Baum.",
+          "start": 7.594,
+          "ende": 8.076
+        },
+        {
+          "wort": "Für",
+          "start": 8.298,
+          "ende": 8.372
+        },
+        {
+          "wort": "ein",
+          "start": 8.409,
+          "ende": 8.446
+        },
+        {
+          "wort": "Kind",
+          "start": 8.594,
+          "ende": 8.817
+        },
+        {
+          "wort": "sind",
+          "start": 8.891,
+          "ende": 9.039
+        },
+        {
+          "wort": "das",
+          "start": 9.15,
+          "ende": 9.261
+        },
+        {
+          "wort": "echte",
+          "start": 9.335,
+          "ende": 9.557
+        },
+        {
+          "wort": "Beweise.",
+          "start": 9.631,
+          "ende": 10.372
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Erste Zweifel",
+      "highlight": "Zweifel",
+      "grafik": "fragezeichen",
+      "effekte": [
+        {
+          "art": "wackeln",
+          "wort": "Zweifel"
+        },
+        {
+          "art": "chip",
+          "wort": "Nacht",
+          "text": "alle Häuser?"
+        }
+      ],
+      "sprechtext": "Mit der Zeit kommen Zweifel. Wie schafft er alle Häuser in einer Nacht?",
+      "dauer": 4.88,
+      "audio": "audio/folge-23/boom/szene-4a.mp3",
+      "woerter": [
+        {
+          "wort": "Mit",
+          "start": 0.15,
+          "ende": 0.298
+        },
+        {
+          "wort": "der",
+          "start": 0.335,
+          "ende": 0.372
+        },
+        {
+          "wort": "Zeit",
+          "start": 0.52,
+          "ende": 0.743
+        },
+        {
+          "wort": "kommen",
+          "start": 0.891,
+          "ende": 1.039
+        },
+        {
+          "wort": "Zweifel.",
+          "start": 1.076,
+          "ende": 1.817
+        },
+        {
+          "wort": "Wie",
+          "start": 2.076,
+          "ende": 2.224
+        },
+        {
+          "wort": "schafft",
+          "start": 2.298,
+          "ende": 2.52
+        },
+        {
+          "wort": "er",
+          "start": 2.631,
+          "ende": 2.743
+        },
+        {
+          "wort": "alle",
+          "start": 2.854,
+          "ende": 2.965
+        },
+        {
+          "wort": "Häuser",
+          "start": 3.039,
+          "ende": 3.335
+        },
+        {
+          "wort": "in",
+          "start": 3.409,
+          "ende": 3.483
+        },
+        {
+          "wort": "einer",
+          "start": 3.557,
+          "ende": 3.78
+        },
+        {
+          "wort": "Nacht?",
+          "start": 3.854,
+          "ende": 4.409
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Mit etwa 8 Jahren",
+      "highlight": "8 Jahren",
+      "grafik": "gehirn-vorne",
+      "betonung": "acht",
+      "fortsetzung": true,
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "USA",
+          "text": "Studien USA"
+        },
+        {
+          "art": "slam",
+          "wort": "acht",
+          "text": "CA. 8 JAHRE"
+        },
+        {
+          "art": "einschlag",
+          "wort": "Nachdenken"
+        }
+      ],
+      "sprechtext": "In Studien aus den USA haben Kinder es im Schnitt mit etwa acht Jahren herausgefunden. Viele ganz allein, durch eigenes Nachdenken.",
+      "dauer": 7.89,
+      "audio": "audio/folge-23/boom/szene-4b.mp3",
+      "woerter": [
+        {
+          "wort": "In",
+          "start": 0.28,
+          "ende": 0.354
+        },
+        {
+          "wort": "Studien",
+          "start": 0.428,
+          "ende": 0.798
+        },
+        {
+          "wort": "aus",
+          "start": 0.872,
+          "ende": 0.946
+        },
+        {
+          "wort": "den",
+          "start": 1.02,
+          "ende": 1.094
+        },
+        {
+          "wort": "USA",
+          "start": 1.169,
+          "ende": 1.613
+        },
+        {
+          "wort": "haben",
+          "start": 1.687,
+          "ende": 1.909
+        },
+        {
+          "wort": "Kinder",
+          "start": 1.983,
+          "ende": 2.206
+        },
+        {
+          "wort": "es",
+          "start": 2.28,
+          "ende": 2.354
+        },
+        {
+          "wort": "im",
+          "start": 2.391,
+          "ende": 2.428
+        },
+        {
+          "wort": "Schnitt",
+          "start": 2.502,
+          "ende": 2.724
+        },
+        {
+          "wort": "mit",
+          "start": 2.798,
+          "ende": 2.872
+        },
+        {
+          "wort": "etwa",
+          "start": 2.946,
+          "ende": 3.169
+        },
+        {
+          "wort": "acht",
+          "start": 3.28,
+          "ende": 3.391
+        },
+        {
+          "wort": "Jahren",
+          "start": 3.465,
+          "ende": 3.687
+        },
+        {
+          "wort": "herausgefunden.",
+          "start": 3.761,
+          "ende": 4.946
+        },
+        {
+          "wort": "Viele",
+          "start": 5.02,
+          "ende": 5.243
+        },
+        {
+          "wort": "ganz",
+          "start": 5.391,
+          "ende": 5.613
+        },
+        {
+          "wort": "allein,",
+          "start": 5.724,
+          "ende": 6.206
+        },
+        {
+          "wort": "durch",
+          "start": 6.255,
+          "ende": 6.354
+        },
+        {
+          "wort": "eigenes",
+          "start": 6.428,
+          "ende": 6.798
+        },
+        {
+          "wort": "Nachdenken.",
+          "start": 6.909,
+          "ende": 7.613
+        }
+      ]
+    },
+    {
+      "typ": "beispiel",
+      "titel": "Gleiche Schrift wie Papa?",
+      "highlight": "Papa",
+      "grafik": "sprechblase",
+      "effekte": [
+        {
+          "art": "wackeln",
+          "wort": "Papa"
+        }
+      ],
+      "sprechtext": "Dein Kind fragt: Warum hat der Weihnachtsmann die gleiche Schrift wie Papa?",
+      "dauer": 4.26,
+      "audio": "audio/folge-23/boom/szene-5a.mp3",
+      "woerter": [
+        {
+          "wort": "Dein",
+          "start": 0.15,
+          "ende": 0.298
+        },
+        {
+          "wort": "Kind",
+          "start": 0.372,
+          "ende": 0.52
+        },
+        {
+          "wort": "fragt:",
+          "start": 0.594,
+          "ende": 0.965
+        },
+        {
+          "wort": "Warum",
+          "start": 1.335,
+          "ende": 1.557
+        },
+        {
+          "wort": "hat",
+          "start": 1.631,
+          "ende": 1.706
+        },
+        {
+          "wort": "der",
+          "start": 1.743,
+          "ende": 1.78
+        },
+        {
+          "wort": "Weihnachtsmann",
+          "start": 1.854,
+          "ende": 2.372
+        },
+        {
+          "wort": "die",
+          "start": 2.409,
+          "ende": 2.446
+        },
+        {
+          "wort": "gleiche",
+          "start": 2.52,
+          "ende": 2.817
+        },
+        {
+          "wort": "Schrift",
+          "start": 2.891,
+          "ende": 3.113
+        },
+        {
+          "wort": "wie",
+          "start": 3.187,
+          "ende": 3.261
+        },
+        {
+          "wort": "Papa?",
+          "start": 3.335,
+          "ende": 3.706
+        }
+      ]
+    },
+    {
+      "typ": "beispiel",
+      "titel": "Frag zurück",
+      "highlight": "zurück",
+      "grafik": "koepfe",
+      "betonung": "zurück",
+      "fortsetzung": true,
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "zurück",
+          "text": "Tipp"
+        },
+        {
+          "art": "blitz",
+          "wort": "Wahrheit"
+        }
+      ],
+      "sprechtext": "Statt schnell auszuweichen, frag zurück: Was glaubst du denn? So merkst du, ob es noch glauben will oder schon bereit für die Wahrheit ist.",
+      "dauer": 7.68,
+      "audio": "audio/folge-23/boom/szene-5b.mp3",
+      "woerter": [
+        {
+          "wort": "Statt",
+          "start": 0.372,
+          "ende": 0.52
+        },
+        {
+          "wort": "schnell",
+          "start": 0.557,
+          "ende": 0.817
+        },
+        {
+          "wort": "auszuweichen,",
+          "start": 0.928,
+          "ende": 1.631
+        },
+        {
+          "wort": "frag",
+          "start": 1.743,
+          "ende": 1.854
+        },
+        {
+          "wort": "zurück:",
+          "start": 1.928,
+          "ende": 2.224
+        },
+        {
+          "wort": "Was",
+          "start": 2.52,
+          "ende": 2.669
+        },
+        {
+          "wort": "glaubst",
+          "start": 2.694,
+          "ende": 2.891
+        },
+        {
+          "wort": "du",
+          "start": 2.965,
+          "ende": 3.039
+        },
+        {
+          "wort": "denn?",
+          "start": 3.076,
+          "ende": 3.706
+        },
+        {
+          "wort": "So",
+          "start": 3.78,
+          "ende": 3.928
+        },
+        {
+          "wort": "merkst",
+          "start": 4.002,
+          "ende": 4.224
+        },
+        {
+          "wort": "du,",
+          "start": 4.298,
+          "ende": 4.446
+        },
+        {
+          "wort": "ob",
+          "start": 4.483,
+          "ende": 4.52
+        },
+        {
+          "wort": "es",
+          "start": 4.594,
+          "ende": 4.669
+        },
+        {
+          "wort": "noch",
+          "start": 4.743,
+          "ende": 4.817
+        },
+        {
+          "wort": "glauben",
+          "start": 4.854,
+          "ende": 5.113
+        },
+        {
+          "wort": "will",
+          "start": 5.187,
+          "ende": 5.409
+        },
+        {
+          "wort": "oder",
+          "start": 5.631,
+          "ende": 5.78
+        },
+        {
+          "wort": "schon",
+          "start": 5.854,
+          "ende": 6.002
+        },
+        {
+          "wort": "bereit",
+          "start": 6.076,
+          "ende": 6.298
+        },
+        {
+          "wort": "für",
+          "start": 6.372,
+          "ende": 6.446
+        },
+        {
+          "wort": "die",
+          "start": 6.483,
+          "ende": 6.52
+        },
+        {
+          "wort": "Wahrheit",
+          "start": 6.594,
+          "ende": 6.891
+        },
+        {
+          "wort": "ist.",
+          "start": 6.965,
+          "ende": 7.409
+        }
+      ]
+    },
+    {
+      "typ": "merke",
+      "titel": "Ein Denk-Erfolg.",
+      "highlight": "Denk-Erfolg",
+      "grafik": "gehirn",
+      "effekte": [
+        {
+          "art": "einschlag",
+          "wort": "Denk-Erfolg"
+        },
+        {
+          "art": "chip",
+          "wort": "gelassener",
+          "text": "oft gelassener"
+        }
+      ],
+      "sprechtext": "Merk dir: Wenn dein Kind es herausfindet, ist das kein Drama, sondern ein Denk-Erfolg. Viele Kinder nehmen es gelassener als ihre Eltern.",
+      "dauer": 8.05,
+      "audio": "audio/folge-23/szene-6.mp3",
+      "woerter": [
+        {
+          "wort": "Merk",
+          "start": 0.298,
+          "ende": 0.52
+        },
+        {
+          "wort": "dir:",
+          "start": 0.631,
+          "ende": 0.928
+        },
+        {
+          "wort": "Wenn",
+          "start": 1.113,
+          "ende": 1.187
+        },
+        {
+          "wort": "dein",
+          "start": 1.261,
+          "ende": 1.409
+        },
+        {
+          "wort": "Kind",
+          "start": 1.483,
+          "ende": 1.557
+        },
+        {
+          "wort": "es",
+          "start": 1.631,
+          "ende": 1.706
+        },
+        {
+          "wort": "herausfindet,",
+          "start": 1.78,
+          "ende": 2.594
+        },
+        {
+          "wort": "ist",
+          "start": 2.669,
+          "ende": 2.743
+        },
+        {
+          "wort": "das",
+          "start": 2.817,
+          "ende": 2.891
+        },
+        {
+          "wort": "kein",
+          "start": 2.965,
+          "ende": 3.113
+        },
+        {
+          "wort": "Drama,",
+          "start": 3.187,
+          "ende": 3.78
+        },
+        {
+          "wort": "sondern",
+          "start": 3.854,
+          "ende": 4.076
+        },
+        {
+          "wort": "ein",
+          "start": 4.187,
+          "ende": 4.298
+        },
+        {
+          "wort": "Denk-Erfolg.",
+          "start": 4.372,
+          "ende": 5.409
+        },
+        {
+          "wort": "Viele",
+          "start": 5.446,
+          "ende": 5.631
+        },
+        {
+          "wort": "Kinder",
+          "start": 5.706,
+          "ende": 5.928
+        },
+        {
+          "wort": "nehmen",
+          "start": 6.039,
+          "ende": 6.15
+        },
+        {
+          "wort": "es",
+          "start": 6.224,
+          "ende": 6.298
+        },
+        {
+          "wort": "gelassener",
+          "start": 6.372,
+          "ende": 6.743
+        },
+        {
+          "wort": "als",
+          "start": 6.817,
+          "ende": 6.891
+        },
+        {
+          "wort": "ihre",
+          "start": 6.928,
+          "ende": 7.113
+        },
+        {
+          "wort": "Eltern.",
+          "start": 7.187,
+          "ende": 7.78
+        }
+      ]
+    },
+    {
+      "typ": "outro",
+      "titel": "Wann hast DU es gemerkt?",
+      "highlight": "DU",
+      "effekte": [
+        {
+          "art": "einschlag",
+          "wort": "Kommentare"
+        }
+      ],
+      "sprechtext": "Wie alt warst du, als du es herausgefunden hast? Schreib es in die Kommentare und folg mir für mehr.",
+      "dauer": 5.54,
+      "audio": "audio/folge-23/szene-7.mp3",
+      "woerter": [
+        {
+          "wort": "Wie",
+          "start": 0.15,
+          "ende": 0.298
+        },
+        {
+          "wort": "alt",
+          "start": 0.372,
+          "ende": 0.52
+        },
+        {
+          "wort": "warst",
+          "start": 0.631,
+          "ende": 0.817
+        },
+        {
+          "wort": "du,",
+          "start": 0.891,
+          "ende": 1.039
+        },
+        {
+          "wort": "als",
+          "start": 1.113,
+          "ende": 1.187
+        },
+        {
+          "wort": "du",
+          "start": 1.224,
+          "ende": 1.261
+        },
+        {
+          "wort": "es",
+          "start": 1.335,
+          "ende": 1.409
+        },
+        {
+          "wort": "herausgefunden",
+          "start": 1.483,
+          "ende": 2.076
+        },
+        {
+          "wort": "hast?",
+          "start": 2.113,
+          "ende": 2.594
+        },
+        {
+          "wort": "Schreib",
+          "start": 2.817,
+          "ende": 2.965
+        },
+        {
+          "wort": "es",
+          "start": 3.039,
+          "ende": 3.113
+        },
+        {
+          "wort": "in",
+          "start": 3.15,
+          "ende": 3.187
+        },
+        {
+          "wort": "die",
+          "start": 3.224,
+          "ende": 3.261
+        },
+        {
+          "wort": "Kommentare",
+          "start": 3.335,
+          "ende": 3.928
+        },
+        {
+          "wort": "und",
+          "start": 4.002,
+          "ende": 4.15
+        },
+        {
+          "wort": "folg",
+          "start": 4.224,
+          "ende": 4.446
+        },
+        {
+          "wort": "mir",
+          "start": 4.52,
+          "ende": 4.594
+        },
+        {
+          "wort": "für",
+          "start": 4.669,
+          "ende": 4.743
+        },
+        {
+          "wort": "mehr.",
+          "start": 4.78,
+          "ende": 5.261
+        }
+      ]
+    }
+  ]
+}

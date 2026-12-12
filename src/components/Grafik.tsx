@@ -1,6 +1,6 @@
 import React from 'react';
 import { interpolate, spring, useCurrentFrame, useVideoConfig } from 'remotion';
-import { FARBEN } from '../brand';
+import { FARBEN, SCHRIFT } from '../brand';
 import { GrafikName, Szene } from '../types';
 import { Gehirn } from './Gehirn';
 import { ab, ausschlag, betonungsZeit, wortStart, zucken } from './momente';
@@ -1850,6 +1850,152 @@ const Steckdose: React.FC<GrafikProps> = ({ groesse, szene, versatz = 0 }) => {
   );
 };
 
+
+// Sandkiste: zwei Kinder buddeln nebeneinander, jedes mit eigener Schaufel.
+// Ereignis 1 (z. B. „Parallelspiel“/„Schaufel“): Schaufeln leuchten gelb, gestrichelter Blick-Bogen zwischen den Köpfen (abschauen).
+// Ereignis 2 (z. B. „miteinander“): Kinder rücken zusammen, Herz erscheint zwischen ihnen.
+const Sandkiste: React.FC<GrafikProps> = ({ groesse, szene, versatz = 0 }) => {
+  const { t } = useZeit();
+  const p = useZeichnen(1.1);
+  const tA = ereignis(szene, versatz, 0, 'Parallelspiel', 'Schaufel');
+  const tM = ereignis(szene, versatz, 1, 'miteinander');
+  const ab1 = ab(t, tA, 0.4);
+  const nah = ab(t, tM, 0.8);
+  const herz = ausschlag(t, tM, 1.4) * 0.5 + nah * 0.6;
+  const kind = (cx: number, phase: number, spiegel: number) => {
+    const grab = Math.sin(t * 5 + phase);
+    const sx = cx + spiegel * (24 + 4 * grab);
+    const sy = 150 + 6 * grab;
+    return (
+      <g>
+        <circle cx={cx} cy="92" r="16" stroke={FARBEN.akzent} strokeWidth={7} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} />
+        <path d={`M${cx} 108 V140 M${cx} 140 L${cx - 14} 160 M${cx} 140 L${cx + 14} 160 M${cx} 118 L${sx - spiegel * 6} ${sy - 18}`} stroke={FARBEN.akzent} strokeWidth={7} opacity={p} />
+        <path d={`M${sx - spiegel * 6} ${sy - 18} L${sx} ${sy}`} stroke={ab1 > 0.5 ? FARBEN.highlight : FARBEN.neben} strokeWidth={6} opacity={p} />
+        <ellipse cx={sx + spiegel * 2} cy={sy + 4} rx="8" ry="5" fill={ab1 > 0.5 ? FARBEN.highlight : FARBEN.neben} opacity={p} />
+        <circle cx={cx - 5} cy="90" r="2.5" fill={FARBEN.text} opacity={p} />
+        <circle cx={cx + 5} cy="90" r="2.5" fill={FARBEN.text} opacity={p} />
+      </g>
+    );
+  };
+  const links = 58 + 14 * nah;
+  const rechts = 142 - 14 * nah;
+  return (
+    <SVG groesse={groesse}>
+      <path d="M14 168 Q100 156 186 168 V186 H14 Z" stroke={FARBEN.neben} strokeWidth={6} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} />
+      {[30, 70, 130, 170].map((x, i) => (
+        <circle key={i} cx={x} cy={176 + 2 * Math.sin(t * 2 + i)} r="2.5" fill={FARBEN.neben} opacity={0.6 * p} />
+      ))}
+      {kind(links, 0, 1)}
+      {kind(rechts, 1.2, -1)}
+      <path d={`M${links + 14} 76 Q100 ${40 - 6 * Math.sin(t * 3)} ${rechts - 14} 76`} stroke={FARBEN.highlight} strokeWidth={4} strokeDasharray="6 8" strokeDashoffset={-t * 24} opacity={ab1 * (1 - nah)} />
+      {herz > 0 ? (
+        <g transform={`translate(100 ${58 - 4 * Math.sin(t * 3)}) scale(${0.22 * Math.min(1, herz)}) translate(-100 -100)`}>
+          <path d={HERZ} fill={FARBEN.highlight} />
+        </g>
+      ) : null}
+    </SVG>
+  );
+};
+
+// Namensschild: „HALLO, ich heiße …“ mit Name, das Schild wackelt leicht.
+// Ereignis 1 (z. B. „weg“/„vergessen“): Buchstaben fliegen davon und verblassen.
+// Ereignis 2 (z. B. „Bedeutung“/„Bild“): Name kehrt gelb leuchtend zurück, Glühbirnen-Strahlen.
+const Namensschild: React.FC<GrafikProps> = ({ groesse, szene, versatz = 0 }) => {
+  const { t } = useZeit();
+  const p = useZeichnen(1);
+  const tW = ereignis(szene, versatz, 0, 'weg', 'vergessen');
+  const tB = ereignis(szene, versatz, 1, 'Bedeutung', 'Bild');
+  const zurueck = ab(t, tB, 0.6);
+  const weg = ab(t, tW, 1.2) * (1 - zurueck);
+  const strahl = ausschlag(t, tB, 1.2);
+  const kipp = 3 * Math.sin(t * 1.8);
+  const name = (szene?.momente?.[2] ?? 'LENA').toUpperCase().slice(0, 6);
+  const buchst = name.split('');
+  return (
+    <SVG groesse={groesse}>
+      <g transform={`rotate(${kipp} 100 100)`}>
+        <rect x="26" y="48" width="148" height="104" rx="16" stroke={FARBEN.akzent} strokeWidth={7} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} />
+        <path d="M26 82 H174" stroke={FARBEN.akzent} strokeWidth={5} opacity={p} />
+        <text x="100" y="74" textAnchor="middle" fontFamily={SCHRIFT} fontWeight={900} fontSize="15" fill={FARBEN.neben} opacity={p}>HALLO, ICH BIN</text>
+        {buchst.map((b, i) => {
+          const x0 = 100 + (i - (buchst.length - 1) / 2) * 26;
+          const flug = weg * (40 + i * 14);
+          return (
+            <text key={i} x={x0 + flug * 0.6} y={130 - flug + 4 * Math.sin(t * 3 + i) * weg} textAnchor="middle" fontFamily={SCHRIFT} fontWeight={900} fontSize="34" fill={zurueck > 0.5 ? FARBEN.highlight : FARBEN.text} opacity={p * (1 - weg * 0.95)}>
+              {b}
+            </text>
+          );
+        })}
+        {weg > 0.6 ? <text x="100" y="132" textAnchor="middle" fontFamily={SCHRIFT} fontWeight={900} fontSize="36" fill={FARBEN.neben} opacity={(weg - 0.6) * 2.5}>???</text> : null}
+      </g>
+      {strahl > 0
+        ? [0, 1, 2, 3, 4, 5, 6, 7].map((i) => {
+            const a = (Math.PI / 4) * i;
+            return <line key={i} x1={100 + 92 * Math.cos(a)} y1={100 + 82 * Math.sin(a)} x2={100 + (92 + 18 * strahl) * Math.cos(a)} y2={100 + (82 + 18 * strahl) * Math.sin(a)} stroke={FARBEN.highlight} strokeWidth={5} opacity={strahl} />;
+          })
+        : null}
+      <circle cx="100" cy="176" r={4 + Math.sin(t * 3)} fill={FARBEN.highlight} opacity={p} />
+    </SVG>
+  );
+};
+
+// Geschenk: Päckchen mit Schleife, Deckel wippt neugierig.
+// Ereignis 1 (z. B. „Geschenke“): Deckel springt auf, Sterne fliegen heraus.
+const Geschenk: React.FC<GrafikProps> = ({ groesse, szene, versatz = 0 }) => {
+  const { t } = useZeit();
+  const p = useZeichnen(1.1);
+  const tG = ereignis(szene, versatz, 0, 'Geschenke', 'Geschenk');
+  const auf = ausschlag(t, tG, 1.6);
+  const offen = ab(t, tG, 0.3);
+  const wipp = 3 * Math.abs(Math.sin(t * 2.4));
+  const deckel = -(wipp + 34 * auf);
+  return (
+    <SVG groesse={groesse}>
+      <rect x="44" y="96" width="112" height="84" rx="8" stroke={FARBEN.akzent} strokeWidth={7} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} />
+      <line x1="100" y1="96" x2="100" y2="180" stroke={FARBEN.highlight} strokeWidth={7} opacity={p} />
+      <g transform={`translate(0 ${deckel}) rotate(${-8 * auf} 40 92)`}>
+        <rect x="36" y="76" width="128" height="22" rx="6" fill={FARBEN.hintergrund} stroke={FARBEN.akzent} strokeWidth={7} opacity={p} />
+        <line x1="100" y1="76" x2="100" y2="98" stroke={FARBEN.highlight} strokeWidth={7} opacity={p} />
+        <path d="M100 76 C84 52 64 60 76 72 C82 78 94 78 100 76 C106 78 118 78 124 72 C136 60 116 52 100 76" stroke={FARBEN.highlight} strokeWidth={6} opacity={p} />
+      </g>
+      {offen > 0 ? <ellipse cx="100" cy="94" rx={46 * offen} ry={10 * offen} fill={FARBEN.highlight} opacity={0.18 + 0.1 * Math.sin(t * 4)} /> : null}
+      {auf > 0
+        ? [[60, 40], [100, 24], [142, 40], [170, 70], [30, 70]].map(([sx, sy], i) => (
+            <polygon key={i} points={ZACKEN(100 + (sx - 100) * (0.4 + 0.6 * (1 - auf)), 90 + (sy - 90) * (1.2 - 0.2 * auf), 9 * auf)} fill={FARBEN.highlight} opacity={auf} />
+          ))
+        : null}
+      <circle cx={100 + 60 * Math.cos(t * 1.5)} cy={60 + 10 * Math.sin(t * 3)} r="4" fill={FARBEN.highlight} opacity={0.6 * p} />
+    </SVG>
+  );
+};
+
+// Sanduhr: Sand rieselt dauerhaft von oben nach unten.
+// Ereignis 1 (z. B. „Sanduhr“/„Geduld“): Sanduhr dreht sich um und leuchtet gelb auf.
+const Sanduhr: React.FC<GrafikProps> = ({ groesse, szene, versatz = 0 }) => {
+  const { t } = useZeit();
+  const p = useZeichnen(1);
+  const tS = ereignis(szene, versatz, 0, 'Sanduhr', 'Geduld');
+  const dreh = ab(t, tS, 0.7);
+  const glanz = ausschlag(t, tS, 1.2);
+  const seit = tS !== null && t > tS ? t - tS : t;
+  const f = Math.min(1, (seit % 8) / 7);
+  const oben = 1 - f;
+  const fall = (t * 2.2) % 1;
+  return (
+    <SVG groesse={groesse}>
+      <g transform={`rotate(${180 * dreh} 100 100)`}>
+        <path d="M60 30 H140 M60 170 H140" stroke={FARBEN.neben} strokeWidth={8} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} />
+        <path d="M68 30 C68 70 94 86 94 100 C94 114 68 130 68 170 M132 30 C132 70 106 86 106 100 C106 114 132 130 132 170" stroke={glanz > 0.2 ? FARBEN.highlight : FARBEN.akzent} strokeWidth={7} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} />
+        <path d={`M${100 - 26 * oben} ${92 - 40 * oben} Q100 ${88 - 40 * oben} ${100 + 26 * oben} ${92 - 40 * oben} L100 96 Z`} fill={FARBEN.highlight} opacity={0.85 * p} />
+        <path d={`M${100 - 30 * f} 166 Q100 ${166 - 46 * f} ${100 + 30 * f} 166 Z`} fill={FARBEN.highlight} opacity={0.85 * p} />
+        {oben > 0.02 ? <line x1="100" y1="98" x2="100" y2={166 - 40 * f} stroke={FARBEN.highlight} strokeWidth={2.5} opacity={p} /> : null}
+        {oben > 0.02 ? <circle cx="100" cy={100 + fall * (64 - 40 * f)} r="3" fill={FARBEN.highlight} opacity={p} /> : null}
+      </g>
+      {glanz > 0 ? <circle cx="100" cy="100" r={80 + 20 * glanz} stroke={FARBEN.highlight} strokeWidth={4} opacity={0.8 * glanz} /> : null}
+    </SVG>
+  );
+};
+
 export const Grafik: React.FC<{ name?: GrafikName; groesse?: number; szene?: Szene; versatz?: number }> = ({
   name = 'keine',
   groesse = 520,
@@ -1942,6 +2088,14 @@ export const Grafik: React.FC<{ name?: GrafikName; groesse?: number; szene?: Sze
         return <Klippe groesse={groesse} szene={szene} versatz={versatz} />;
       case 'steckdose':
         return <Steckdose groesse={groesse} szene={szene} versatz={versatz} />;
+      case 'sandkiste':
+        return <Sandkiste groesse={groesse} szene={szene} versatz={versatz} />;
+      case 'namensschild':
+        return <Namensschild groesse={groesse} szene={szene} versatz={versatz} />;
+      case 'geschenk':
+        return <Geschenk groesse={groesse} szene={szene} versatz={versatz} />;
+      case 'sanduhr':
+        return <Sanduhr groesse={groesse} szene={szene} versatz={versatz} />;
       default:
         return null;
     }

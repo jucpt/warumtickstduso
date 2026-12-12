@@ -1,0 +1,1122 @@
+{
+  "nummer": 21,
+  "thema": "Parallelspiel: Warum dein Kind nur neben anderen spielt",
+  "variante": "boom",
+  "musik": "musik/marimba.mp3",
+  "boom": true,
+  "szenen": [
+    {
+      "typ": "hook",
+      "titel": "Spielt DEIN Kind nur NEBEN anderen?",
+      "highlight": "DEIN Kind",
+      "grafik": "sandkiste",
+      "effekte": [
+        {
+          "art": "glitch",
+          "bei": 0
+        },
+        {
+          "art": "wackeln",
+          "wort": "neben"
+        },
+        {
+          "art": "slam",
+          "wort": "Kindern",
+          "text": "NUR DANEBEN?!"
+        }
+      ],
+      "sprechtext": "Dein Kind spielt nur neben anderen Kindern?",
+      "dauer": 3.24,
+      "audio": "audio/folge-21/szene-1.mp3",
+      "woerter": [
+        {
+          "wort": "Dein",
+          "start": 0.298,
+          "ende": 0.446
+        },
+        {
+          "wort": "Kind",
+          "start": 0.594,
+          "ende": 0.817
+        },
+        {
+          "wort": "spielt",
+          "start": 0.891,
+          "ende": 1.187
+        },
+        {
+          "wort": "nur",
+          "start": 1.224,
+          "ende": 1.409
+        },
+        {
+          "wort": "neben",
+          "start": 1.483,
+          "ende": 1.706
+        },
+        {
+          "wort": "anderen",
+          "start": 1.78,
+          "ende": 2.15
+        },
+        {
+          "wort": "Kindern?",
+          "start": 2.261,
+          "ende": 2.891
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Jeder buddelt für sich",
+      "highlight": "für sich",
+      "grafik": "koepfe",
+      "betonung": "Desinteresse",
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "Sandkiste",
+          "text": "Sandkiste"
+        },
+        {
+          "art": "wackeln",
+          "wort": "Desinteresse"
+        },
+        {
+          "art": "stempel",
+          "wort": "nicht",
+          "text": "FALSCH!"
+        }
+      ],
+      "sprechtext": "Zwei Kinder in der Sandkiste. Jedes buddelt sein eigenes Loch, keiner sagt ein Wort. Sieht aus wie Desinteresse. Ist es aber nicht.",
+      "dauer": 8.12,
+      "audio": "audio/folge-21/boom/szene-2a.mp3",
+      "woerter": [
+        {
+          "wort": "Zwei",
+          "start": 0.15,
+          "ende": 0.372
+        },
+        {
+          "wort": "Kinder",
+          "start": 0.446,
+          "ende": 0.743
+        },
+        {
+          "wort": "in",
+          "start": 0.78,
+          "ende": 0.817
+        },
+        {
+          "wort": "der",
+          "start": 0.891,
+          "ende": 0.965
+        },
+        {
+          "wort": "Sandkiste.",
+          "start": 1.113,
+          "ende": 1.854
+        },
+        {
+          "wort": "Jedes",
+          "start": 2.076,
+          "ende": 2.372
+        },
+        {
+          "wort": "buddelt",
+          "start": 2.409,
+          "ende": 2.669
+        },
+        {
+          "wort": "sein",
+          "start": 2.743,
+          "ende": 2.817
+        },
+        {
+          "wort": "eigenes",
+          "start": 2.891,
+          "ende": 3.261
+        },
+        {
+          "wort": "Loch,",
+          "start": 3.335,
+          "ende": 3.78
+        },
+        {
+          "wort": "keiner",
+          "start": 3.854,
+          "ende": 4.076
+        },
+        {
+          "wort": "sagt",
+          "start": 4.113,
+          "ende": 4.298
+        },
+        {
+          "wort": "ein",
+          "start": 4.372,
+          "ende": 4.446
+        },
+        {
+          "wort": "Wort.",
+          "start": 4.52,
+          "ende": 4.817
+        },
+        {
+          "wort": "Sieht",
+          "start": 5.187,
+          "ende": 5.335
+        },
+        {
+          "wort": "aus",
+          "start": 5.409,
+          "ende": 5.557
+        },
+        {
+          "wort": "wie",
+          "start": 5.594,
+          "ende": 5.631
+        },
+        {
+          "wort": "Desinteresse.",
+          "start": 5.706,
+          "ende": 6.631
+        },
+        {
+          "wort": "Ist",
+          "start": 6.817,
+          "ende": 6.965
+        },
+        {
+          "wort": "es",
+          "start": 7.039,
+          "ende": 7.113
+        },
+        {
+          "wort": "aber",
+          "start": 7.187,
+          "ende": 7.261
+        },
+        {
+          "wort": "nicht.",
+          "start": 7.335,
+          "ende": 7.631
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Das ist Parallelspiel",
+      "highlight": "Parallelspiel",
+      "grafik": "sandkiste",
+      "momente": [
+        "Parallelspiel"
+      ],
+      "fortsetzung": true,
+      "effekte": [
+        {
+          "art": "slam",
+          "wort": "Parallelspiel",
+          "text": "PARALLELSPIEL"
+        },
+        {
+          "art": "stempel",
+          "wort": "normale",
+          "text": "NORMAL!"
+        }
+      ],
+      "sprechtext": "Das nennt sich Parallelspiel, und es ist eine ganz normale Stufe.",
+      "dauer": 4.05,
+      "audio": "audio/folge-21/boom/szene-2b.mp3",
+      "woerter": [
+        {
+          "wort": "Das",
+          "start": 0.298,
+          "ende": 0.446
+        },
+        {
+          "wort": "nennt",
+          "start": 0.52,
+          "ende": 0.669
+        },
+        {
+          "wort": "sich",
+          "start": 0.718,
+          "ende": 0.817
+        },
+        {
+          "wort": "Parallelspiel,",
+          "start": 0.891,
+          "ende": 1.928
+        },
+        {
+          "wort": "und",
+          "start": 1.965,
+          "ende": 2.002
+        },
+        {
+          "wort": "es",
+          "start": 2.076,
+          "ende": 2.15
+        },
+        {
+          "wort": "ist",
+          "start": 2.224,
+          "ende": 2.298
+        },
+        {
+          "wort": "eine",
+          "start": 2.372,
+          "ende": 2.52
+        },
+        {
+          "wort": "ganz",
+          "start": 2.594,
+          "ende": 2.743
+        },
+        {
+          "wort": "normale",
+          "start": 2.854,
+          "ende": 3.113
+        },
+        {
+          "wort": "Stufe.",
+          "start": 3.187,
+          "ende": 3.78
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Forscherin schaut genau hin",
+      "highlight": "genau",
+      "grafik": "lupe",
+      "momente": [
+        "beobachtet"
+      ],
+      "betonung": "beobachtet",
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "Parten",
+          "text": "Mildred Parten"
+        },
+        {
+          "art": "slam",
+          "wort": "1932",
+          "text": "1932"
+        }
+      ],
+      "sprechtext": "Die Forscherin Mildred Parten hat schon 1932 Kinder im Kindergarten beobachtet.",
+      "dauer": 5.85,
+      "audio": "audio/folge-21/boom/szene-3a.mp3",
+      "woerter": [
+        {
+          "wort": "Die",
+          "start": 0.15,
+          "ende": 0.298
+        },
+        {
+          "wort": "Forscherin",
+          "start": 0.335,
+          "ende": 0.743
+        },
+        {
+          "wort": "Mildred",
+          "start": 0.817,
+          "ende": 1.187
+        },
+        {
+          "wort": "Parten",
+          "start": 1.261,
+          "ende": 1.706
+        },
+        {
+          "wort": "hat",
+          "start": 1.78,
+          "ende": 1.928
+        },
+        {
+          "wort": "schon",
+          "start": 1.965,
+          "ende": 2.076
+        },
+        {
+          "wort": "1932",
+          "start": 2.15,
+          "ende": 3.409
+        },
+        {
+          "wort": "Kinder",
+          "start": 3.557,
+          "ende": 3.854
+        },
+        {
+          "wort": "im",
+          "start": 3.891,
+          "ende": 3.928
+        },
+        {
+          "wort": "Kindergarten",
+          "start": 4.002,
+          "ende": 4.446
+        },
+        {
+          "wort": "beobachtet.",
+          "start": 4.52,
+          "ende": 5.372
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Mit 2 bis 3: nebeneinander",
+      "highlight": "nebeneinander",
+      "grafik": "uhr",
+      "momente": [
+        "später"
+      ],
+      "fortsetzung": true,
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "Dreijährigen",
+          "text": "2–3 Jahre"
+        },
+        {
+          "art": "einschlag",
+          "wort": "später"
+        }
+      ],
+      "sprechtext": "Bei den Zwei- bis Dreijährigen war Spielen nebeneinander besonders häufig. Echtes Zusammenspielen mit Absprachen kam meist erst später.",
+      "dauer": 7.89,
+      "audio": "audio/folge-21/boom/szene-3b.mp3",
+      "woerter": [
+        {
+          "wort": "Bei",
+          "start": 0.28,
+          "ende": 0.354
+        },
+        {
+          "wort": "den",
+          "start": 0.428,
+          "ende": 0.502
+        },
+        {
+          "wort": "Zwei-",
+          "start": 0.576,
+          "ende": 0.798
+        },
+        {
+          "wort": "bis",
+          "start": 0.872,
+          "ende": 0.946
+        },
+        {
+          "wort": "Dreijährigen",
+          "start": 1.02,
+          "ende": 1.613
+        },
+        {
+          "wort": "war",
+          "start": 1.687,
+          "ende": 1.835
+        },
+        {
+          "wort": "Spielen",
+          "start": 1.946,
+          "ende": 2.28
+        },
+        {
+          "wort": "nebeneinander",
+          "start": 2.317,
+          "ende": 2.872
+        },
+        {
+          "wort": "besonders",
+          "start": 2.983,
+          "ende": 3.391
+        },
+        {
+          "wort": "häufig.",
+          "start": 3.428,
+          "ende": 4.057
+        },
+        {
+          "wort": "Echtes",
+          "start": 4.28,
+          "ende": 4.576
+        },
+        {
+          "wort": "Zusammenspielen",
+          "start": 4.613,
+          "ende": 5.317
+        },
+        {
+          "wort": "mit",
+          "start": 5.391,
+          "ende": 5.465
+        },
+        {
+          "wort": "Absprachen",
+          "start": 5.539,
+          "ende": 6.131
+        },
+        {
+          "wort": "kam",
+          "start": 6.206,
+          "ende": 6.428
+        },
+        {
+          "wort": "meist",
+          "start": 6.465,
+          "ende": 6.65
+        },
+        {
+          "wort": "erst",
+          "start": 6.724,
+          "ende": 6.872
+        },
+        {
+          "wort": "später.",
+          "start": 6.946,
+          "ende": 7.613
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Erst neben, dann mit",
+      "highlight": "dann mit",
+      "grafik": "sandkiste",
+      "momente": [
+        "ständig",
+        "miteinander"
+      ],
+      "betonung": "miteinander",
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "ständig",
+          "text": "abschauen"
+        },
+        {
+          "art": "slam",
+          "wort": "Brücke",
+          "text": "BRÜCKE"
+        },
+        {
+          "art": "einschlag",
+          "wort": "miteinander"
+        }
+      ],
+      "sprechtext": "Und es ist mehr als nur nebeneinander. Die Kinder schauen sich ständig ab, was das andere macht. Spätere Studien zeigen: Oft ist Parallelspiel die Brücke. Erst nebeneinander, dann miteinander.",
+      "dauer": 11.31,
+      "audio": "audio/folge-21/szene-4.mp3",
+      "woerter": [
+        {
+          "wort": "Und",
+          "start": 0.15,
+          "ende": 0.298
+        },
+        {
+          "wort": "es",
+          "start": 0.335,
+          "ende": 0.372
+        },
+        {
+          "wort": "ist",
+          "start": 0.446,
+          "ende": 0.594
+        },
+        {
+          "wort": "mehr",
+          "start": 0.669,
+          "ende": 0.891
+        },
+        {
+          "wort": "als",
+          "start": 0.965,
+          "ende": 1.113
+        },
+        {
+          "wort": "nur",
+          "start": 1.15,
+          "ende": 1.261
+        },
+        {
+          "wort": "nebeneinander.",
+          "start": 1.335,
+          "ende": 2.187
+        },
+        {
+          "wort": "Die",
+          "start": 2.372,
+          "ende": 2.446
+        },
+        {
+          "wort": "Kinder",
+          "start": 2.52,
+          "ende": 2.743
+        },
+        {
+          "wort": "schauen",
+          "start": 2.817,
+          "ende": 2.965
+        },
+        {
+          "wort": "sich",
+          "start": 3.039,
+          "ende": 3.187
+        },
+        {
+          "wort": "ständig",
+          "start": 3.335,
+          "ende": 3.631
+        },
+        {
+          "wort": "ab,",
+          "start": 3.706,
+          "ende": 3.903
+        },
+        {
+          "wort": "was",
+          "start": 3.953,
+          "ende": 4.002
+        },
+        {
+          "wort": "das",
+          "start": 4.076,
+          "ende": 4.15
+        },
+        {
+          "wort": "andere",
+          "start": 4.224,
+          "ende": 4.52
+        },
+        {
+          "wort": "macht.",
+          "start": 4.557,
+          "ende": 4.891
+        },
+        {
+          "wort": "Spätere",
+          "start": 5.261,
+          "ende": 5.631
+        },
+        {
+          "wort": "Studien",
+          "start": 5.706,
+          "ende": 6.002
+        },
+        {
+          "wort": "zeigen:",
+          "start": 6.076,
+          "ende": 6.446
+        },
+        {
+          "wort": "Oft",
+          "start": 6.817,
+          "ende": 7.039
+        },
+        {
+          "wort": "ist",
+          "start": 7.113,
+          "ende": 7.187
+        },
+        {
+          "wort": "Parallelspiel",
+          "start": 7.261,
+          "ende": 7.928
+        },
+        {
+          "wort": "die",
+          "start": 8.002,
+          "ende": 8.076
+        },
+        {
+          "wort": "Brücke.",
+          "start": 8.113,
+          "ende": 8.446
+        },
+        {
+          "wort": "Erst",
+          "start": 8.817,
+          "ende": 9.039
+        },
+        {
+          "wort": "nebeneinander,",
+          "start": 9.113,
+          "ende": 10.002
+        },
+        {
+          "wort": "dann",
+          "start": 10.051,
+          "ende": 10.15
+        },
+        {
+          "wort": "miteinander.",
+          "start": 10.224,
+          "ende": 11.039
+        }
+      ]
+    },
+    {
+      "typ": "beispiel",
+      "titel": "Schau genauer hin",
+      "highlight": "genauer",
+      "grafik": "gucken",
+      "momente": [
+        "Schaufel"
+      ],
+      "effekte": [
+        {
+          "art": "wackeln",
+          "wort": "anderen"
+        },
+        {
+          "art": "chip",
+          "wort": "Burg",
+          "text": "gleiche Burg"
+        },
+        {
+          "art": "slam",
+          "wort": "Schaufel",
+          "text": "GLEICHE SCHAUFEL!"
+        }
+      ],
+      "sprechtext": "Du bist auf dem Spielplatz und denkst: Mein Kind spielt ja gar nicht mit den anderen. Schau mal genauer hin. Es baut eine Burg, das andere Kind auch. Und plötzlich holt dein Kind die gleiche Schaufel.",
+      "dauer": 11.23,
+      "audio": "audio/folge-21/szene-5.mp3",
+      "woerter": [
+        {
+          "wort": "Du",
+          "start": 0.15,
+          "ende": 0.298
+        },
+        {
+          "wort": "bist",
+          "start": 0.347,
+          "ende": 0.446
+        },
+        {
+          "wort": "auf",
+          "start": 0.52,
+          "ende": 0.594
+        },
+        {
+          "wort": "dem",
+          "start": 0.669,
+          "ende": 0.743
+        },
+        {
+          "wort": "Spielplatz",
+          "start": 0.817,
+          "ende": 1.335
+        },
+        {
+          "wort": "und",
+          "start": 1.409,
+          "ende": 1.483
+        },
+        {
+          "wort": "denkst:",
+          "start": 1.557,
+          "ende": 1.928
+        },
+        {
+          "wort": "Mein",
+          "start": 2.298,
+          "ende": 2.446
+        },
+        {
+          "wort": "Kind",
+          "start": 2.52,
+          "ende": 2.669
+        },
+        {
+          "wort": "spielt",
+          "start": 2.743,
+          "ende": 2.965
+        },
+        {
+          "wort": "ja",
+          "start": 3.039,
+          "ende": 3.113
+        },
+        {
+          "wort": "gar",
+          "start": 3.187,
+          "ende": 3.261
+        },
+        {
+          "wort": "nicht",
+          "start": 3.335,
+          "ende": 3.409
+        },
+        {
+          "wort": "mit",
+          "start": 3.483,
+          "ende": 3.557
+        },
+        {
+          "wort": "den",
+          "start": 3.631,
+          "ende": 3.706
+        },
+        {
+          "wort": "anderen.",
+          "start": 3.817,
+          "ende": 4.15
+        },
+        {
+          "wort": "Schau",
+          "start": 4.669,
+          "ende": 4.817
+        },
+        {
+          "wort": "mal",
+          "start": 4.891,
+          "ende": 4.965
+        },
+        {
+          "wort": "genauer",
+          "start": 5.039,
+          "ende": 5.335
+        },
+        {
+          "wort": "hin.",
+          "start": 5.446,
+          "ende": 5.631
+        },
+        {
+          "wort": "Es",
+          "start": 5.928,
+          "ende": 6.002
+        },
+        {
+          "wort": "baut",
+          "start": 6.076,
+          "ende": 6.224
+        },
+        {
+          "wort": "eine",
+          "start": 6.261,
+          "ende": 6.372
+        },
+        {
+          "wort": "Burg,",
+          "start": 6.446,
+          "ende": 7.039
+        },
+        {
+          "wort": "das",
+          "start": 7.113,
+          "ende": 7.187
+        },
+        {
+          "wort": "andere",
+          "start": 7.261,
+          "ende": 7.409
+        },
+        {
+          "wort": "Kind",
+          "start": 7.483,
+          "ende": 7.631
+        },
+        {
+          "wort": "auch.",
+          "start": 7.706,
+          "ende": 8.002
+        },
+        {
+          "wort": "Und",
+          "start": 8.372,
+          "ende": 8.52
+        },
+        {
+          "wort": "plötzlich",
+          "start": 8.557,
+          "ende": 9.039
+        },
+        {
+          "wort": "holt",
+          "start": 9.076,
+          "ende": 9.261
+        },
+        {
+          "wort": "dein",
+          "start": 9.335,
+          "ende": 9.483
+        },
+        {
+          "wort": "Kind",
+          "start": 9.557,
+          "ende": 9.78
+        },
+        {
+          "wort": "die",
+          "start": 9.854,
+          "ende": 9.928
+        },
+        {
+          "wort": "gleiche",
+          "start": 10.002,
+          "ende": 10.224
+        },
+        {
+          "wort": "Schaufel.",
+          "start": 10.298,
+          "ende": 10.965
+        }
+      ]
+    },
+    {
+      "typ": "merke",
+      "titel": "Es übt Zusammensein.",
+      "highlight": "Zusammensein",
+      "grafik": "herz",
+      "effekte": [
+        {
+          "art": "einschlag",
+          "wort": "Rückzug"
+        },
+        {
+          "art": "blitz",
+          "wort": "Zeit"
+        }
+      ],
+      "sprechtext": "Merk dir: Nebeneinander spielen ist kein Rückzug. Dein Kind übt gerade, wie Zusammensein geht. Zwing es nicht, gib ihm Zeit.",
+      "dauer": 7.97,
+      "audio": "audio/folge-21/szene-6.mp3",
+      "woerter": [
+        {
+          "wort": "Merk",
+          "start": 0.283,
+          "ende": 0.446
+        },
+        {
+          "wort": "dir:",
+          "start": 0.557,
+          "ende": 0.891
+        },
+        {
+          "wort": "Nebeneinander",
+          "start": 1.113,
+          "ende": 1.706
+        },
+        {
+          "wort": "spielen",
+          "start": 1.78,
+          "ende": 2.076
+        },
+        {
+          "wort": "ist",
+          "start": 2.187,
+          "ende": 2.298
+        },
+        {
+          "wort": "kein",
+          "start": 2.372,
+          "ende": 2.594
+        },
+        {
+          "wort": "Rückzug.",
+          "start": 2.631,
+          "ende": 3.483
+        },
+        {
+          "wort": "Dein",
+          "start": 3.52,
+          "ende": 3.631
+        },
+        {
+          "wort": "Kind",
+          "start": 3.706,
+          "ende": 3.854
+        },
+        {
+          "wort": "übt",
+          "start": 3.928,
+          "ende": 4.15
+        },
+        {
+          "wort": "gerade,",
+          "start": 4.261,
+          "ende": 4.52
+        },
+        {
+          "wort": "wie",
+          "start": 4.594,
+          "ende": 4.669
+        },
+        {
+          "wort": "Zusammensein",
+          "start": 4.706,
+          "ende": 5.261
+        },
+        {
+          "wort": "geht.",
+          "start": 5.335,
+          "ende": 5.928
+        },
+        {
+          "wort": "Zwing",
+          "start": 5.965,
+          "ende": 6.15
+        },
+        {
+          "wort": "es",
+          "start": 6.224,
+          "ende": 6.298
+        },
+        {
+          "wort": "nicht,",
+          "start": 6.372,
+          "ende": 6.817
+        },
+        {
+          "wort": "gib",
+          "start": 6.854,
+          "ende": 6.965
+        },
+        {
+          "wort": "ihm",
+          "start": 7.002,
+          "ende": 7.113
+        },
+        {
+          "wort": "Zeit.",
+          "start": 7.187,
+          "ende": 7.706
+        }
+      ]
+    },
+    {
+      "typ": "outro",
+      "titel": "Wie spielt EUER Kind?",
+      "highlight": "EUER Kind",
+      "effekte": [
+        {
+          "art": "einschlag",
+          "wort": "Kommentare"
+        }
+      ],
+      "sprechtext": "Spielt dein Kind lieber allein, neben anderen oder schon mit anderen zusammen? Schreib es in die Kommentare und folg mir für mehr.",
+      "dauer": 7.08,
+      "audio": "audio/folge-21/szene-7.mp3",
+      "woerter": [
+        {
+          "wort": "Spielt",
+          "start": 0.15,
+          "ende": 0.446
+        },
+        {
+          "wort": "dein",
+          "start": 0.483,
+          "ende": 0.594
+        },
+        {
+          "wort": "Kind",
+          "start": 0.669,
+          "ende": 0.817
+        },
+        {
+          "wort": "lieber",
+          "start": 0.891,
+          "ende": 1.039
+        },
+        {
+          "wort": "allein,",
+          "start": 1.113,
+          "ende": 1.706
+        },
+        {
+          "wort": "neben",
+          "start": 1.78,
+          "ende": 2.002
+        },
+        {
+          "wort": "anderen",
+          "start": 2.15,
+          "ende": 2.52
+        },
+        {
+          "wort": "oder",
+          "start": 2.594,
+          "ende": 2.817
+        },
+        {
+          "wort": "schon",
+          "start": 2.891,
+          "ende": 3.039
+        },
+        {
+          "wort": "mit",
+          "start": 3.113,
+          "ende": 3.187
+        },
+        {
+          "wort": "anderen",
+          "start": 3.261,
+          "ende": 3.557
+        },
+        {
+          "wort": "zusammen?",
+          "start": 3.594,
+          "ende": 4.224
+        },
+        {
+          "wort": "Schreib",
+          "start": 4.446,
+          "ende": 4.669
+        },
+        {
+          "wort": "es",
+          "start": 4.706,
+          "ende": 4.743
+        },
+        {
+          "wort": "in",
+          "start": 4.78,
+          "ende": 4.817
+        },
+        {
+          "wort": "die",
+          "start": 4.891,
+          "ende": 4.965
+        },
+        {
+          "wort": "Kommentare",
+          "start": 5.039,
+          "ende": 5.557
+        },
+        {
+          "wort": "und",
+          "start": 5.706,
+          "ende": 5.854
+        },
+        {
+          "wort": "folg",
+          "start": 5.928,
+          "ende": 6.076
+        },
+        {
+          "wort": "mir",
+          "start": 6.15,
+          "ende": 6.224
+        },
+        {
+          "wort": "für",
+          "start": 6.298,
+          "ende": 6.372
+        },
+        {
+          "wort": "mehr.",
+          "start": 6.446,
+          "ende": 6.817
+        }
+      ]
+    }
+  ]
+}

@@ -39,6 +39,10 @@ export type GrafikName =
   | 'auto'
   | 'klippe'
   | 'steckdose'
+  | 'sandkiste'
+  | 'namensschild'
+  | 'geschenk'
+  | 'sanduhr'
   | 'keine';
 
 export type SzenenTyp = 'hook' | 'schritt' | 'beispiel' | 'merke' | 'outro';
