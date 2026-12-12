@@ -27,11 +27,11 @@ Juli ist angehender Erzieher und hat Erfahrung in der Kinder- und Jugendpsychiat
 | #18 | DEINE Rückfahrt fühlt sich kürzer an? (Rückfahrt-Effekt) | fertig als Boom-Fassung `folge-18-boom.json` (Julis ElevenLabs-Klon „Julian“ v3, +8 % Tempo, 73,1 s, echte Wortzeiten, KI-Label setzen) |
 | #19 | DEIN Baby weint plötzlich bei Oma? (Fremdeln) | fertig als Boom-Fassung `folge-19-boom.json` (Julis ElevenLabs-Klon „Julian“ v3, +8 % Tempo, 76,8 s, echte Wortzeiten, KI-Label setzen) |
 | #20 | Siehst DU Gesichter in Steckdosen? (Pareidolie) | fertig als Boom-Fassung `folge-20-boom.json` (Julis ElevenLabs-Klon „Julian“ v3, +8 % Tempo, 71,6 s, echte Wortzeiten, KI-Label setzen) |
-| #21 | Spielt DEIN Kind nur NEBEN anderen? (Parallelspiel) | Storyboard fertig, `folge-21-boom.json` (Julis ElevenLabs-Klon „Julian“ v4, +8 % Tempo, 66,7 s, echte Wortzeiten, KI-Label setzen), Rendern nach Julis Go |
-| #22 | Vergisst DU Namen sofort? (Bäcker-Paradox) | Storyboard fertig, `folge-22-boom.json` (Julis ElevenLabs-Klon „Julian“ v4, +8 % Tempo, 67,8 s, echte Wortzeiten, KI-Label setzen), Rendern nach Julis Go |
-| #23 | Glaubt DEIN Kind an den Weihnachtsmann? | Storyboard fertig, `folge-23-boom.json` (Julis ElevenLabs-Klon „Julian“ v4, +8 % Tempo, 62,8 s, echte Wortzeiten, KI-Label setzen), Rendern nach Julis Go |
-| #24 | Warum ist DEINE Vorfreude am schönsten? | Storyboard fertig, `folge-24-boom.json` (Julis ElevenLabs-Klon „Julian“ v4, +8 % Tempo, 66,8 s, echte Wortzeiten, KI-Label setzen), Rendern nach Julis Go |
-| #25 | DEIN Kind will nicht teilen? | Storyboard fertig, `folge-25-boom.json` (Julis ElevenLabs-Klon „Julian“ v4, +8 % Tempo, 64,0 s, echte Wortzeiten, KI-Label setzen), Rendern nach Julis Go |
+| #21 | Spielt DEIN Kind nur NEBEN anderen? (Parallelspiel) | fertig als Boom-Fassung `folge-21-boom.json` (Julis ElevenLabs-Klon „Julian“ v4, +8 % Tempo, 66,7 s, echte Wortzeiten, KI-Label setzen) |
+| #22 | Vergisst DU Namen sofort? (Bäcker-Paradox) | fertig als Boom-Fassung `folge-22-boom.json` (Julis ElevenLabs-Klon „Julian“ v4, +8 % Tempo, 67,8 s, echte Wortzeiten, KI-Label setzen) |
+| #23 | Glaubt DEIN Kind an den Weihnachtsmann? | fertig als Boom-Fassung `folge-23-boom.json` (Julis ElevenLabs-Klon „Julian“ v4, +8 % Tempo, 62,8 s, echte Wortzeiten, KI-Label setzen) |
+| #24 | Warum ist DEINE Vorfreude am schönsten? | fertig als Boom-Fassung `folge-24-boom.json` (Julis ElevenLabs-Klon „Julian“ v4, +8 % Tempo, 66,8 s, echte Wortzeiten, KI-Label setzen) |
+| #25 | DEIN Kind will nicht teilen? | fertig als Boom-Fassung `folge-25-boom.json` (Julis ElevenLabs-Klon „Julian“ v4, +8 % Tempo, 64,0 s, echte Wortzeiten, KI-Label setzen) |
 
 Diese Tabelle nach jeder fertigen Folge aktualisieren. Themen im Wechsel: Kinder-Themen und Themen für alle (z. B. Spotlight-Effekt, Sunk Cost, Prokrastination, Teenager-Schlaf).
 
@@ -109,7 +109,7 @@ Ziel: Niemand wischt weg. Deshalb gilt in jedem Video:
 - Liegen in `public/sfx/`, eingetragen in `SOUNDS` in `src/brand.ts`, Lautstärken in `LAUTSTAERKE`. Automatisch gesetzt: `wusch` bei jedem Szenenwechsel, `boom` im ersten Frame, `pop` beim Highlight-Marker und beim Folgen-Button, `ding` bei der Merke-Karte, `klick` beim Schritt-Etikett. Im Boom-Modus zusätzlich `riser` und `einschlag` (selbst mit ffmpeg erzeugt, lizenzfrei).
 - Eigener Sound: Datei nach `public/sfx/` legen und den Pfad in `SOUNDS` eintragen. `null` schaltet einen Sound ab.
 - Nur lizenzfreie Soundeffekte (z. B. Pixabay, Mixkit; YouTube Audio Library nur für YouTube).
-- **Erkennungsmelodie (ab Folge 16):** eigene Marimba-Melodie (ElevenLabs Music, Starter-Plan: kommerzielle Online-Nutzung erlaubt) liegt als `public/musik/marimba.mp3` (125 s) und kommt leise unter die Stimme: in der Folgen-JSON `"musik": "musik/marimba.mp3"` (Lautstärke 0,08 ≈ 18 dB unter der Stimme, Ausblenden in den letzten 1,5 s, Code in `src/Folge.tsx`). Dann beim Hochladen keine zusätzliche App-Musik.
+- **Erkennungsmelodie (ab Folge 16):** eigene Marimba-Melodie (ElevenLabs Music, Starter-Plan: kommerzielle Online-Nutzung erlaubt) liegt als `public/musik/marimba.mp3` (125 s) und kommt leise unter die Stimme: in der Folgen-JSON `"musik": "musik/marimba.mp3"` (Lautstärke 0,10 ≈ 16 dB unter der Stimme, ab Folge 21 auf Julis Wunsch etwas lauter, vorher 0,08; Ausblenden in den letzten 1,5 s, Code in `src/Folge.tsx`). Dann beim Hochladen keine zusätzliche App-Musik.
 - **Niemals fremde Songs oder Trend-Sounds in die Videodatei einbauen.** Solche Musik nur beim Hochladen direkt in der jeweiligen App.
 
 ## Beim Hochladen (Erinnerung für Juli)
