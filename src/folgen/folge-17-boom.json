@@ -1,0 +1,1336 @@
+{
+  "nummer": 17,
+  "thema": "Fantasiefreund: Warum Kinder unsichtbare Freunde haben",
+  "variante": "boom",
+  "boom": true,
+  "szenen": [
+    {
+      "typ": "hook",
+      "titel": "DEIN Kind hat einen unsichtbaren Freund?",
+      "highlight": "DEIN Kind",
+      "grafik": "fantasiefreund",
+      "momente": [
+        "Freund?"
+      ],
+      "effekte": [
+        {
+          "art": "glitch",
+          "bei": 0
+        },
+        {
+          "art": "wackeln",
+          "wort": "unsichtbaren"
+        },
+        {
+          "art": "slam",
+          "wort": "Freund?",
+          "text": "UNSICHTBAR!"
+        }
+      ],
+      "sprechtext": "Dein Kind hat einen unsichtbaren Freund?",
+      "dauer": 3.13,
+      "audio": "audio/folge-17/szene-1.mp3",
+      "woerter": [
+        {
+          "wort": "Dein",
+          "start": 0.292,
+          "ende": 0.39
+        },
+        {
+          "wort": "Kind",
+          "start": 0.486,
+          "ende": 0.87
+        },
+        {
+          "wort": "hat",
+          "start": 0.93,
+          "ende": 1.11
+        },
+        {
+          "wort": "einen",
+          "start": 1.163,
+          "ende": 1.43
+        },
+        {
+          "wort": "unsichtbaren",
+          "start": 1.49,
+          "ende": 2.15
+        },
+        {
+          "wort": "Freund?",
+          "start": 2.241,
+          "ende": 2.79
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Ganz normal",
+      "highlight": "normal",
+      "grafik": "herz",
+      "betonung": "normal.",
+      "effekte": [
+        {
+          "art": "stempel",
+          "wort": "normal.",
+          "text": "NORMAL!"
+        },
+        {
+          "art": "chip",
+          "wort": "Taylor",
+          "text": "Marjorie Taylor"
+        }
+      ],
+      "sprechtext": "Keine Sorge, das ist ganz normal. Die Psychologin Marjorie Taylor hat dazu geforscht.",
+      "dauer": 5.36,
+      "audio": "audio/folge-17/boom/szene-2a.mp3",
+      "woerter": [
+        {
+          "wort": "Keine",
+          "start": 0.15,
+          "ende": 0.39
+        },
+        {
+          "wort": "Sorge,",
+          "start": 0.47,
+          "ende": 0.95
+        },
+        {
+          "wort": "das",
+          "start": 0.99,
+          "ende": 1.11
+        },
+        {
+          "wort": "ist",
+          "start": 1.15,
+          "ende": 1.27
+        },
+        {
+          "wort": "ganz",
+          "start": 1.318,
+          "ende": 1.51
+        },
+        {
+          "wort": "normal.",
+          "start": 1.567,
+          "ende": 1.911
+        },
+        {
+          "wort": "Die",
+          "start": 2.05,
+          "ende": 2.47
+        },
+        {
+          "wort": "Psychologin",
+          "start": 2.523,
+          "ende": 3.11
+        },
+        {
+          "wort": "Marjorie",
+          "start": 3.15,
+          "ende": 3.51
+        },
+        {
+          "wort": "Taylor",
+          "start": 3.567,
+          "ende": 3.91
+        },
+        {
+          "wort": "hat",
+          "start": 3.93,
+          "ende": 3.99
+        },
+        {
+          "wort": "dazu",
+          "start": 4.038,
+          "ende": 4.23
+        },
+        {
+          "wort": "geforscht.",
+          "start": 4.29,
+          "ende": 4.87
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Zwei von drei Kindern",
+      "highlight": "Zwei von drei",
+      "grafik": "fantasiefreund",
+      "fortsetzung": true,
+      "momente": [
+        "Fantasiefreund."
+      ],
+      "betonung": "zwei",
+      "effekte": [
+        {
+          "art": "slam",
+          "wort": "drei",
+          "text": "2 VON 3"
+        },
+        {
+          "art": "chip",
+          "wort": "Mensch,",
+          "text": "Mensch"
+        },
+        {
+          "art": "chip",
+          "wort": "Tier,",
+          "text": "Tier"
+        },
+        {
+          "art": "chip",
+          "wort": "Kuscheltier,",
+          "text": "Kuscheltier"
+        }
+      ],
+      "sprechtext": "In einer ihrer Studien hatten bis zum Alter von sieben Jahren rund zwei von drei Kindern einen Fantasiefreund. Mal ist es ein Mensch, mal ein Tier, mal ein Kuscheltier, das sprechen kann.",
+      "dauer": 11.89,
+      "audio": "audio/folge-17/boom/szene-2b.mp3",
+      "woerter": [
+        {
+          "wort": "In",
+          "start": 0.283,
+          "ende": 0.816
+        },
+        {
+          "wort": "einer",
+          "start": 0.856,
+          "ende": 1.056
+        },
+        {
+          "wort": "ihrer",
+          "start": 1.096,
+          "ende": 1.296
+        },
+        {
+          "wort": "Studien",
+          "start": 1.344,
+          "ende": 1.776
+        },
+        {
+          "wort": "hatten",
+          "start": 1.81,
+          "ende": 2.016
+        },
+        {
+          "wort": "bis",
+          "start": 2.076,
+          "ende": 2.256
+        },
+        {
+          "wort": "zum",
+          "start": 2.296,
+          "ende": 2.416
+        },
+        {
+          "wort": "Alter",
+          "start": 2.469,
+          "ende": 2.736
+        },
+        {
+          "wort": "von",
+          "start": 2.776,
+          "ende": 2.896
+        },
+        {
+          "wort": "sieben",
+          "start": 2.936,
+          "ende": 3.136
+        },
+        {
+          "wort": "Jahren",
+          "start": 3.205,
+          "ende": 3.616
+        },
+        {
+          "wort": "rund",
+          "start": 3.744,
+          "ende": 4.257
+        },
+        {
+          "wort": "zwei",
+          "start": 4.304,
+          "ende": 4.496
+        },
+        {
+          "wort": "von",
+          "start": 4.576,
+          "ende": 4.816
+        },
+        {
+          "wort": "drei",
+          "start": 4.848,
+          "ende": 4.976
+        },
+        {
+          "wort": "Kindern",
+          "start": 5.04,
+          "ende": 5.537
+        },
+        {
+          "wort": "einen",
+          "start": 5.576,
+          "ende": 5.777
+        },
+        {
+          "wort": "Fantasiefreund.",
+          "start": 5.825,
+          "ende": 6.816
+        },
+        {
+          "wort": "Mal",
+          "start": 7.056,
+          "ende": 7.777
+        },
+        {
+          "wort": "ist",
+          "start": 7.796,
+          "ende": 7.857
+        },
+        {
+          "wort": "es",
+          "start": 7.909,
+          "ende": 8.017
+        },
+        {
+          "wort": "ein",
+          "start": 8.056,
+          "ende": 8.177
+        },
+        {
+          "wort": "Mensch,",
+          "start": 8.241,
+          "ende": 8.816
+        },
+        {
+          "wort": "mal",
+          "start": 8.857,
+          "ende": 8.976
+        },
+        {
+          "wort": "ein",
+          "start": 8.996,
+          "ende": 9.056
+        },
+        {
+          "wort": "Tier,",
+          "start": 9.152,
+          "ende": 9.777
+        },
+        {
+          "wort": "mal",
+          "start": 9.816,
+          "ende": 9.937
+        },
+        {
+          "wort": "ein",
+          "start": 9.957,
+          "ende": 10.017
+        },
+        {
+          "wort": "Kuscheltier,",
+          "start": 10.097,
+          "ende": 10.656
+        },
+        {
+          "wort": "das",
+          "start": 10.677,
+          "ende": 10.736
+        },
+        {
+          "wort": "sprechen",
+          "start": 10.784,
+          "ende": 11.056
+        },
+        {
+          "wort": "kann.",
+          "start": 11.12,
+          "ende": 11.536
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "DEIN Kind übt",
+      "highlight": "übt",
+      "grafik": "koepfe",
+      "momente": [
+        "Gespräche,",
+        "Freund",
+        "verstehen."
+      ],
+      "betonung": "übt.",
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "Gespräche,",
+          "text": "Gespräche"
+        },
+        {
+          "art": "chip",
+          "wort": "Gefühle",
+          "text": "Gefühle"
+        },
+        {
+          "art": "chip",
+          "wort": "Blickwinkel.",
+          "text": "Blickwinkel"
+        },
+        {
+          "art": "einschlag",
+          "wort": "verstehen."
+        }
+      ],
+      "sprechtext": "Was steckt dahinter? Dein Kind übt. Es übt Gespräche, Gefühle und andere Blickwinkel. Es denkt sich aus, was der Freund will, was er mag und wovor er Angst hat. Genau das braucht man später, um andere Menschen zu verstehen.",
+      "dauer": 14.65,
+      "audio": "audio/folge-17/szene-3.mp3",
+      "woerter": [
+        {
+          "wort": "Was",
+          "start": 0.15,
+          "ende": 0.31
+        },
+        {
+          "wort": "steckt",
+          "start": 0.35,
+          "ende": 0.55
+        },
+        {
+          "wort": "dahinter?",
+          "start": 0.59,
+          "ende": 1.11
+        },
+        {
+          "wort": "Dein",
+          "start": 1.35,
+          "ende": 1.91
+        },
+        {
+          "wort": "Kind",
+          "start": 1.974,
+          "ende": 2.23
+        },
+        {
+          "wort": "übt.",
+          "start": 2.27,
+          "ende": 2.71
+        },
+        {
+          "wort": "Es",
+          "start": 2.897,
+          "ende": 3.27
+        },
+        {
+          "wort": "übt",
+          "start": 3.31,
+          "ende": 3.43
+        },
+        {
+          "wort": "Gespräche,",
+          "start": 3.49,
+          "ende": 4.23
+        },
+        {
+          "wort": "Gefühle",
+          "start": 4.31,
+          "ende": 4.79
+        },
+        {
+          "wort": "und",
+          "start": 4.85,
+          "ende": 5.03
+        },
+        {
+          "wort": "andere",
+          "start": 5.076,
+          "ende": 5.35
+        },
+        {
+          "wort": "Blickwinkel.",
+          "start": 5.39,
+          "ende": 6.07
+        },
+        {
+          "wort": "Es",
+          "start": 6.31,
+          "ende": 6.79
+        },
+        {
+          "wort": "denkt",
+          "start": 6.83,
+          "ende": 7.03
+        },
+        {
+          "wort": "sich",
+          "start": 7.078,
+          "ende": 7.27
+        },
+        {
+          "wort": "aus,",
+          "start": 7.33,
+          "ende": 7.59
+        },
+        {
+          "wort": "was",
+          "start": 7.61,
+          "ende": 7.67
+        },
+        {
+          "wort": "der",
+          "start": 7.71,
+          "ende": 7.83
+        },
+        {
+          "wort": "Freund",
+          "start": 7.876,
+          "ende": 8.15
+        },
+        {
+          "wort": "will,",
+          "start": 8.214,
+          "ende": 8.87
+        },
+        {
+          "wort": "was",
+          "start": 8.89,
+          "ende": 8.95
+        },
+        {
+          "wort": "er",
+          "start": 9.03,
+          "ende": 9.19
+        },
+        {
+          "wort": "mag",
+          "start": 9.27,
+          "ende": 9.51
+        },
+        {
+          "wort": "und",
+          "start": 9.55,
+          "ende": 9.67
+        },
+        {
+          "wort": "wovor",
+          "start": 9.71,
+          "ende": 9.99
+        },
+        {
+          "wort": "er",
+          "start": 10.017,
+          "ende": 10.07
+        },
+        {
+          "wort": "Angst",
+          "start": 10.11,
+          "ende": 10.39
+        },
+        {
+          "wort": "hat.",
+          "start": 10.45,
+          "ende": 10.79
+        },
+        {
+          "wort": "Genau",
+          "start": 11.01,
+          "ende": 11.75
+        },
+        {
+          "wort": "das",
+          "start": 11.79,
+          "ende": 11.91
+        },
+        {
+          "wort": "braucht",
+          "start": 11.95,
+          "ende": 12.23
+        },
+        {
+          "wort": "man",
+          "start": 12.25,
+          "ende": 12.31
+        },
+        {
+          "wort": "später,",
+          "start": 12.367,
+          "ende": 12.79
+        },
+        {
+          "wort": "um",
+          "start": 12.817,
+          "ende": 12.87
+        },
+        {
+          "wort": "andere",
+          "start": 12.916,
+          "ende": 13.19
+        },
+        {
+          "wort": "Menschen",
+          "start": 13.226,
+          "ende": 13.51
+        },
+        {
+          "wort": "zu",
+          "start": 13.537,
+          "ende": 13.59
+        },
+        {
+          "wort": "verstehen.",
+          "start": 13.643,
+          "ende": 14.31
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Es weiß: alles ausgedacht",
+      "highlight": "ausgedacht",
+      "grafik": "scheinwerfer",
+      "momente": [
+        "Film"
+      ],
+      "betonung": "ausgedacht",
+      "effekte": [
+        {
+          "art": "stempel",
+          "wort": "ausgedacht",
+          "text": "AUSGEDACHT!"
+        },
+        {
+          "art": "blitz",
+          "wort": "Film"
+        }
+      ],
+      "sprechtext": "Und: Die meisten Kinder wissen genau, dass ihr Freund ausgedacht ist. Viele sagen das sogar von selbst. Sie spielen trotzdem gern mit ihm, so wie wir einen Film genießen, obwohl wir wissen, dass er nicht echt ist.",
+      "dauer": 12.02,
+      "audio": "audio/folge-17/szene-4.mp3",
+      "woerter": [
+        {
+          "wort": "Und:",
+          "start": 0.15,
+          "ende": 0.47
+        },
+        {
+          "wort": "Die",
+          "start": 0.63,
+          "ende": 1.11
+        },
+        {
+          "wort": "meisten",
+          "start": 1.15,
+          "ende": 1.43
+        },
+        {
+          "wort": "Kinder",
+          "start": 1.476,
+          "ende": 1.75
+        },
+        {
+          "wort": "wissen",
+          "start": 1.784,
+          "ende": 1.99
+        },
+        {
+          "wort": "genau,",
+          "start": 2.057,
+          "ende": 2.63
+        },
+        {
+          "wort": "dass",
+          "start": 2.646,
+          "ende": 2.71
+        },
+        {
+          "wort": "ihr",
+          "start": 2.75,
+          "ende": 2.87
+        },
+        {
+          "wort": "Freund",
+          "start": 2.904,
+          "ende": 3.11
+        },
+        {
+          "wort": "ausgedacht",
+          "start": 3.17,
+          "ende": 3.67
+        },
+        {
+          "wort": "ist.",
+          "start": 3.73,
+          "ende": 3.99
+        },
+        {
+          "wort": "Viele",
+          "start": 4.27,
+          "ende": 4.71
+        },
+        {
+          "wort": "sagen",
+          "start": 4.75,
+          "ende": 4.95
+        },
+        {
+          "wort": "das",
+          "start": 4.99,
+          "ende": 5.11
+        },
+        {
+          "wort": "sogar",
+          "start": 5.15,
+          "ende": 5.35
+        },
+        {
+          "wort": "von",
+          "start": 5.39,
+          "ende": 5.51
+        },
+        {
+          "wort": "selbst.",
+          "start": 5.579,
+          "ende": 6.07
+        },
+        {
+          "wort": "Sie",
+          "start": 6.21,
+          "ende": 6.63
+        },
+        {
+          "wort": "spielen",
+          "start": 6.66,
+          "ende": 6.87
+        },
+        {
+          "wort": "trotzdem",
+          "start": 6.923,
+          "ende": 7.35
+        },
+        {
+          "wort": "gern",
+          "start": 7.39,
+          "ende": 7.59
+        },
+        {
+          "wort": "mit",
+          "start": 7.63,
+          "ende": 7.75
+        },
+        {
+          "wort": "ihm,",
+          "start": 7.79,
+          "ende": 8.39
+        },
+        {
+          "wort": "so",
+          "start": 8.443,
+          "ende": 8.55
+        },
+        {
+          "wort": "wie",
+          "start": 8.57,
+          "ende": 8.63
+        },
+        {
+          "wort": "wir",
+          "start": 8.67,
+          "ende": 8.79
+        },
+        {
+          "wort": "einen",
+          "start": 8.817,
+          "ende": 8.95
+        },
+        {
+          "wort": "Film",
+          "start": 9.014,
+          "ende": 9.27
+        },
+        {
+          "wort": "genießen,",
+          "start": 9.31,
+          "ende": 9.75
+        },
+        {
+          "wort": "obwohl",
+          "start": 9.803,
+          "ende": 10.07
+        },
+        {
+          "wort": "wir",
+          "start": 10.09,
+          "ende": 10.15
+        },
+        {
+          "wort": "wissen,",
+          "start": 10.196,
+          "ende": 10.55
+        },
+        {
+          "wort": "dass",
+          "start": 10.582,
+          "ende": 10.71
+        },
+        {
+          "wort": "er",
+          "start": 10.737,
+          "ende": 10.79
+        },
+        {
+          "wort": "nicht",
+          "start": 10.83,
+          "ende": 11.03
+        },
+        {
+          "wort": "echt",
+          "start": 11.078,
+          "ende": 11.27
+        },
+        {
+          "wort": "ist.",
+          "start": 11.33,
+          "ende": 11.67
+        }
+      ]
+    },
+    {
+      "typ": "beispiel",
+      "titel": "Ein Teller für Flitzi",
+      "highlight": "Flitzi",
+      "grafik": "teller",
+      "momente": [
+        "Teller"
+      ],
+      "betonung": "Flitzi!",
+      "effekte": [
+        {
+          "art": "slam",
+          "wort": "Flitzi!",
+          "text": "FÜR FLITZI!"
+        },
+        {
+          "art": "chip",
+          "wort": "darfst.",
+          "text": "mitspielen erlaubt"
+        }
+      ],
+      "sprechtext": "Beim Abendessen sagt dein Kind: Bitte noch einen Teller für Flitzi! Du musst nicht mitspielen, aber du darfst.",
+      "dauer": 8.44,
+      "audio": "audio/folge-17/boom/szene-5a.mp3",
+      "woerter": [
+        {
+          "wort": "Beim",
+          "start": 0.71,
+          "ende": 1.27
+        },
+        {
+          "wort": "Abendessen",
+          "start": 1.35,
+          "ende": 1.91
+        },
+        {
+          "wort": "sagt",
+          "start": 1.958,
+          "ende": 2.15
+        },
+        {
+          "wort": "dein",
+          "start": 2.166,
+          "ende": 2.23
+        },
+        {
+          "wort": "Kind:",
+          "start": 2.31,
+          "ende": 2.631
+        },
+        {
+          "wort": "Bitte",
+          "start": 2.791,
+          "ende": 3.591
+        },
+        {
+          "wort": "noch",
+          "start": 3.623,
+          "ende": 3.751
+        },
+        {
+          "wort": "einen",
+          "start": 3.778,
+          "ende": 3.911
+        },
+        {
+          "wort": "Teller",
+          "start": 3.951,
+          "ende": 4.151
+        },
+        {
+          "wort": "für",
+          "start": 4.191,
+          "ende": 4.311
+        },
+        {
+          "wort": "Flitzi!",
+          "start": 4.364,
+          "ende": 4.871
+        },
+        {
+          "wort": "Du",
+          "start": 5.244,
+          "ende": 5.991
+        },
+        {
+          "wort": "musst",
+          "start": 6.011,
+          "ende": 6.151
+        },
+        {
+          "wort": "nicht",
+          "start": 6.191,
+          "ende": 6.391
+        },
+        {
+          "wort": "mitspielen,",
+          "start": 6.431,
+          "ende": 7.111
+        },
+        {
+          "wort": "aber",
+          "start": 7.159,
+          "ende": 7.351
+        },
+        {
+          "wort": "du",
+          "start": 7.378,
+          "ende": 7.431
+        },
+        {
+          "wort": "darfst.",
+          "start": 7.491,
+          "ende": 7.991
+        }
+      ]
+    },
+    {
+      "typ": "beispiel",
+      "titel": "Frag ruhig nach",
+      "highlight": "nach",
+      "grafik": "sprechblase",
+      "fortsetzung": true,
+      "betonung": "nach.",
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "Praxis:",
+          "text": "Tipp"
+        },
+        {
+          "art": "wackeln",
+          "wort": "nicht?"
+        },
+        {
+          "art": "einschlag",
+          "wort": "beschäftigt."
+        }
+      ],
+      "sprechtext": "Ein Tipp aus der Praxis: Frag ruhig nach. Was mag Flitzi heute nicht? Oft erzählt dir dein Kind über Flitzi, was es selbst gerade beschäftigt.",
+      "dauer": 9.67,
+      "audio": "audio/folge-17/boom/szene-5b.mp3",
+      "woerter": [
+        {
+          "wort": "Ein",
+          "start": 0.25,
+          "ende": 0.85
+        },
+        {
+          "wort": "Tipp",
+          "start": 0.89,
+          "ende": 1.09
+        },
+        {
+          "wort": "aus",
+          "start": 1.13,
+          "ende": 1.25
+        },
+        {
+          "wort": "der",
+          "start": 1.27,
+          "ende": 1.33
+        },
+        {
+          "wort": "Praxis:",
+          "start": 1.383,
+          "ende": 1.97
+        },
+        {
+          "wort": "Frag",
+          "start": 2.066,
+          "ende": 2.45
+        },
+        {
+          "wort": "ruhig",
+          "start": 2.49,
+          "ende": 2.69
+        },
+        {
+          "wort": "nach.",
+          "start": 2.754,
+          "ende": 3.17
+        },
+        {
+          "wort": "Was",
+          "start": 3.33,
+          "ende": 3.81
+        },
+        {
+          "wort": "mag",
+          "start": 3.87,
+          "ende": 4.05
+        },
+        {
+          "wort": "Flitzi",
+          "start": 4.103,
+          "ende": 4.45
+        },
+        {
+          "wort": "heute",
+          "start": 4.49,
+          "ende": 4.69
+        },
+        {
+          "wort": "nicht?",
+          "start": 4.73,
+          "ende": 5.01
+        },
+        {
+          "wort": "Oft",
+          "start": 5.49,
+          "ende": 6.05
+        },
+        {
+          "wort": "erzählt",
+          "start": 6.103,
+          "ende": 6.45
+        },
+        {
+          "wort": "dir",
+          "start": 6.47,
+          "ende": 6.53
+        },
+        {
+          "wort": "dein",
+          "start": 6.546,
+          "ende": 6.61
+        },
+        {
+          "wort": "Kind",
+          "start": 6.674,
+          "ende": 6.93
+        },
+        {
+          "wort": "über",
+          "start": 6.978,
+          "ende": 7.17
+        },
+        {
+          "wort": "Flitzi,",
+          "start": 7.223,
+          "ende": 7.73
+        },
+        {
+          "wort": "was",
+          "start": 7.77,
+          "ende": 7.89
+        },
+        {
+          "wort": "es",
+          "start": 7.943,
+          "ende": 8.05
+        },
+        {
+          "wort": "selbst",
+          "start": 8.084,
+          "ende": 8.29
+        },
+        {
+          "wort": "gerade",
+          "start": 8.336,
+          "ende": 8.61
+        },
+        {
+          "wort": "beschäftigt.",
+          "start": 8.65,
+          "ende": 9.33
+        }
+      ]
+    },
+    {
+      "typ": "merke",
+      "titel": "Ein Zeichen von Fantasie.",
+      "highlight": "Fantasie",
+      "grafik": "herz",
+      "betonung": "Fantasie.",
+      "effekte": [
+        {
+          "art": "einschlag",
+          "wort": "Fantasie."
+        },
+        {
+          "art": "blitz",
+          "wort": "selbst"
+        }
+      ],
+      "sprechtext": "Merk dir: Ein Fantasiefreund ist kein Zeichen von Einsamkeit. Er ist ein Zeichen von Fantasie. Die meisten Kinder lassen ihn irgendwann von selbst gehen.",
+      "dauer": 11.05,
+      "audio": "audio/folge-17/szene-6.mp3",
+      "woerter": [
+        {
+          "wort": "Merk",
+          "start": 0.352,
+          "ende": 0.39
+        },
+        {
+          "wort": "dir:",
+          "start": 0.47,
+          "ende": 1.07
+        },
+        {
+          "wort": "Ein",
+          "start": 1.16,
+          "ende": 1.43
+        },
+        {
+          "wort": "Fantasiefreund",
+          "start": 1.478,
+          "ende": 2.39
+        },
+        {
+          "wort": "ist",
+          "start": 2.47,
+          "ende": 2.71
+        },
+        {
+          "wort": "kein",
+          "start": 2.758,
+          "ende": 2.95
+        },
+        {
+          "wort": "Zeichen",
+          "start": 3.03,
+          "ende": 3.43
+        },
+        {
+          "wort": "von",
+          "start": 3.45,
+          "ende": 3.51
+        },
+        {
+          "wort": "Einsamkeit.",
+          "start": 3.558,
+          "ende": 4.31
+        },
+        {
+          "wort": "Er",
+          "start": 4.603,
+          "ende": 5.19
+        },
+        {
+          "wort": "ist",
+          "start": 5.21,
+          "ende": 5.27
+        },
+        {
+          "wort": "ein",
+          "start": 5.31,
+          "ende": 5.43
+        },
+        {
+          "wort": "Zeichen",
+          "start": 5.51,
+          "ende": 5.99
+        },
+        {
+          "wort": "von",
+          "start": 6.09,
+          "ende": 6.39
+        },
+        {
+          "wort": "Fantasie.",
+          "start": 6.438,
+          "ende": 7.19
+        },
+        {
+          "wort": "Die",
+          "start": 7.45,
+          "ende": 8.23
+        },
+        {
+          "wort": "meisten",
+          "start": 8.28,
+          "ende": 8.63
+        },
+        {
+          "wort": "Kinder",
+          "start": 8.676,
+          "ende": 8.95
+        },
+        {
+          "wort": "lassen",
+          "start": 8.984,
+          "ende": 9.19
+        },
+        {
+          "wort": "ihn",
+          "start": 9.21,
+          "ende": 9.27
+        },
+        {
+          "wort": "irgendwann",
+          "start": 9.316,
+          "ende": 9.75
+        },
+        {
+          "wort": "von",
+          "start": 9.79,
+          "ende": 9.91
+        },
+        {
+          "wort": "selbst",
+          "start": 9.967,
+          "ende": 10.31
+        },
+        {
+          "wort": "gehen.",
+          "start": 10.363,
+          "ende": 10.71
+        }
+      ]
+    },
+    {
+      "typ": "outro",
+      "titel": "Wie hieß EUER Fantasiefreund?",
+      "highlight": "EUER",
+      "effekte": [
+        {
+          "art": "einschlag",
+          "wort": "Kommentare"
+        }
+      ],
+      "sprechtext": "Hatte dein Kind, oder du selbst, einen unsichtbaren Freund? Wie hieß er? Schreib es in die Kommentare und folg mir für mehr.",
+      "dauer": 7.6,
+      "audio": "audio/folge-17/szene-7.mp3",
+      "woerter": [
+        {
+          "wort": "Hatte",
+          "start": 0.15,
+          "ende": 0.39
+        },
+        {
+          "wort": "dein",
+          "start": 0.422,
+          "ende": 0.55
+        },
+        {
+          "wort": "Kind,",
+          "start": 0.614,
+          "ende": 0.95
+        },
+        {
+          "wort": "oder",
+          "start": 0.982,
+          "ende": 1.11
+        },
+        {
+          "wort": "du",
+          "start": 1.163,
+          "ende": 1.27
+        },
+        {
+          "wort": "selbst,",
+          "start": 1.327,
+          "ende": 1.75
+        },
+        {
+          "wort": "einen",
+          "start": 1.79,
+          "ende": 1.99
+        },
+        {
+          "wort": "unsichtbaren",
+          "start": 2.03,
+          "ende": 2.55
+        },
+        {
+          "wort": "Freund?",
+          "start": 2.619,
+          "ende": 3.19
+        },
+        {
+          "wort": "Wie",
+          "start": 3.35,
+          "ende": 3.83
+        },
+        {
+          "wort": "hieß",
+          "start": 3.87,
+          "ende": 4.07
+        },
+        {
+          "wort": "er?",
+          "start": 4.15,
+          "ende": 4.39
+        },
+        {
+          "wort": "Schreib",
+          "start": 4.57,
+          "ende": 5.27
+        },
+        {
+          "wort": "es",
+          "start": 5.297,
+          "ende": 5.35
+        },
+        {
+          "wort": "in",
+          "start": 5.377,
+          "ende": 5.43
+        },
+        {
+          "wort": "die",
+          "start": 5.47,
+          "ende": 5.59
+        },
+        {
+          "wort": "Kommentare",
+          "start": 5.63,
+          "ende": 6.15
+        },
+        {
+          "wort": "und",
+          "start": 6.19,
+          "ende": 6.31
+        },
+        {
+          "wort": "folg",
+          "start": 6.35,
+          "ende": 6.55
+        },
+        {
+          "wort": "mir",
+          "start": 6.59,
+          "ende": 6.71
+        },
+        {
+          "wort": "für",
+          "start": 6.75,
+          "ende": 6.87
+        },
+        {
+          "wort": "mehr.",
+          "start": 6.918,
+          "ende": 7.27
+        }
+      ]
+    }
+  ]
+}

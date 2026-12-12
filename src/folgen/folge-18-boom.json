@@ -1,0 +1,1291 @@
+{
+  "nummer": 18,
+  "thema": "Rückfahrt-Effekt: Warum sich der Heimweg kürzer anfühlt",
+  "variante": "boom",
+  "boom": true,
+  "szenen": [
+    {
+      "typ": "hook",
+      "titel": "DEINE Rückfahrt fühlt sich kürzer an?",
+      "highlight": "DEINE",
+      "grafik": "auto",
+      "momente": [
+        "Rückfahrt"
+      ],
+      "effekte": [
+        {
+          "art": "glitch",
+          "bei": 0
+        },
+        {
+          "art": "wackeln",
+          "wort": "immer"
+        },
+        {
+          "art": "slam",
+          "wort": "kürzer",
+          "text": "KÜRZER?!"
+        }
+      ],
+      "sprechtext": "Deine Rückfahrt fühlt sich immer kürzer an?",
+      "dauer": 2.48,
+      "audio": "audio/folge-18/szene-1.mp3",
+      "woerter": [
+        {
+          "wort": "Deine",
+          "start": 0.217,
+          "ende": 0.39
+        },
+        {
+          "wort": "Rückfahrt",
+          "start": 0.438,
+          "ende": 0.87
+        },
+        {
+          "wort": "fühlt",
+          "start": 0.91,
+          "ende": 1.11
+        },
+        {
+          "wort": "sich",
+          "start": 1.142,
+          "ende": 1.27
+        },
+        {
+          "wort": "immer",
+          "start": 1.297,
+          "ende": 1.43
+        },
+        {
+          "wort": "kürzer",
+          "start": 1.49,
+          "ende": 1.83
+        },
+        {
+          "wort": "an?",
+          "start": 1.91,
+          "ende": 2.15
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Der Rückfahrt-Effekt",
+      "highlight": "Rückfahrt-Effekt",
+      "grafik": "uhr",
+      "betonung": "Rückfahrt-Effekt.",
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "Strecke,",
+          "text": "gleiche Strecke"
+        },
+        {
+          "art": "slam",
+          "wort": "Rückfahrt-Effekt.",
+          "text": "RÜCKFAHRT- EFFEKT"
+        }
+      ],
+      "sprechtext": "Gleiche Strecke, gleiche Zeit, und trotzdem fühlt sich der Heimweg kürzer an. Das hat einen Namen: der Rückfahrt-Effekt.",
+      "dauer": 7.97,
+      "audio": "audio/folge-18/boom/szene-2a.mp3",
+      "woerter": [
+        {
+          "wort": "Gleiche",
+          "start": 0.15,
+          "ende": 0.39
+        },
+        {
+          "wort": "Strecke,",
+          "start": 0.47,
+          "ende": 0.95
+        },
+        {
+          "wort": "gleiche",
+          "start": 1.03,
+          "ende": 1.43
+        },
+        {
+          "wort": "Zeit,",
+          "start": 1.526,
+          "ende": 2.55
+        },
+        {
+          "wort": "und",
+          "start": 2.59,
+          "ende": 2.71
+        },
+        {
+          "wort": "trotzdem",
+          "start": 2.75,
+          "ende": 3.11
+        },
+        {
+          "wort": "fühlt",
+          "start": 3.13,
+          "ende": 3.27
+        },
+        {
+          "wort": "sich",
+          "start": 3.302,
+          "ende": 3.43
+        },
+        {
+          "wort": "der",
+          "start": 3.47,
+          "ende": 3.59
+        },
+        {
+          "wort": "Heimweg",
+          "start": 3.617,
+          "ende": 3.99
+        },
+        {
+          "wort": "kürzer",
+          "start": 4.03,
+          "ende": 4.31
+        },
+        {
+          "wort": "an.",
+          "start": 4.39,
+          "ende": 5.19
+        },
+        {
+          "wort": "Das",
+          "start": 5.23,
+          "ende": 5.35
+        },
+        {
+          "wort": "hat",
+          "start": 5.39,
+          "ende": 5.51
+        },
+        {
+          "wort": "einen",
+          "start": 5.537,
+          "ende": 5.67
+        },
+        {
+          "wort": "Namen:",
+          "start": 5.723,
+          "ende": 6.07
+        },
+        {
+          "wort": "der",
+          "start": 6.19,
+          "ende": 6.55
+        },
+        {
+          "wort": "Rückfahrt-Effekt.",
+          "start": 6.598,
+          "ende": 7.51
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Gleich lang, gefühlt kürzer",
+      "highlight": "kürzer",
+      "grafik": "stoppuhr",
+      "fortsetzung": true,
+      "momente": [
+        "schätzten",
+        "dauerten."
+      ],
+      "betonung": "kürzer",
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "Niederlanden",
+          "text": "Studie aus Tilburg"
+        },
+        {
+          "art": "einschlag",
+          "wort": "kürzer"
+        },
+        {
+          "art": "wackeln",
+          "wort": "gleich"
+        }
+      ],
+      "sprechtext": "Forschende aus den Niederlanden haben ihn untersucht. Menschen schätzten die Rückfahrt kürzer ein als die Hinfahrt, obwohl beide gleich lang dauerten.",
+      "dauer": 9.09,
+      "audio": "audio/folge-18/boom/szene-2b.mp3",
+      "woerter": [
+        {
+          "wort": "Forschende",
+          "start": 0.278,
+          "ende": 1.462
+        },
+        {
+          "wort": "aus",
+          "start": 1.502,
+          "ende": 1.622
+        },
+        {
+          "wort": "den",
+          "start": 1.642,
+          "ende": 1.702
+        },
+        {
+          "wort": "Niederlanden",
+          "start": 1.742,
+          "ende": 2.262
+        },
+        {
+          "wort": "haben",
+          "start": 2.289,
+          "ende": 2.422
+        },
+        {
+          "wort": "ihn",
+          "start": 2.462,
+          "ende": 2.582
+        },
+        {
+          "wort": "untersucht.",
+          "start": 2.628,
+          "ende": 3.302
+        },
+        {
+          "wort": "Menschen",
+          "start": 3.409,
+          "ende": 4.262
+        },
+        {
+          "wort": "schätzten",
+          "start": 4.302,
+          "ende": 4.662
+        },
+        {
+          "wort": "die",
+          "start": 4.682,
+          "ende": 4.742
+        },
+        {
+          "wort": "Rückfahrt",
+          "start": 4.79,
+          "ende": 5.222
+        },
+        {
+          "wort": "kürzer",
+          "start": 5.262,
+          "ende": 5.622
+        },
+        {
+          "wort": "ein",
+          "start": 5.662,
+          "ende": 5.782
+        },
+        {
+          "wort": "als",
+          "start": 5.822,
+          "ende": 5.942
+        },
+        {
+          "wort": "die",
+          "start": 5.962,
+          "ende": 6.022
+        },
+        {
+          "wort": "Hinfahrt,",
+          "start": 6.062,
+          "ende": 7.062
+        },
+        {
+          "wort": "obwohl",
+          "start": 7.115,
+          "ende": 7.382
+        },
+        {
+          "wort": "beide",
+          "start": 7.435,
+          "ende": 7.702
+        },
+        {
+          "wort": "gleich",
+          "start": 7.736,
+          "ende": 7.942
+        },
+        {
+          "wort": "lang",
+          "start": 7.99,
+          "ende": 8.182
+        },
+        {
+          "wort": "dauerten.",
+          "start": 8.222,
+          "ende": 8.742
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Nur weil der Weg bekannt ist?",
+      "highlight": "bekannt",
+      "grafik": "wegweiser",
+      "momente": [
+        "andere,",
+        "Bekanntheit"
+      ],
+      "betonung": "bekannt.",
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "andere,",
+          "text": "andere Strecke"
+        },
+        {
+          "art": "stempel",
+          "wort": "nicht.",
+          "text": "REICHT NICHT!"
+        }
+      ],
+      "sprechtext": "Lange dachte man: Der Rückweg ist eben bekannt. Aber der Effekt trat auch auf, wenn Menschen zurück eine andere, gleich lange Strecke nahmen. Die Bekanntheit allein erklärt es also nicht.",
+      "dauer": 10.89,
+      "audio": "audio/folge-18/szene-3.mp3",
+      "woerter": [
+        {
+          "wort": "Lange",
+          "start": 0.15,
+          "ende": 0.39
+        },
+        {
+          "wort": "dachte",
+          "start": 0.45,
+          "ende": 0.63
+        },
+        {
+          "wort": "man:",
+          "start": 0.71,
+          "ende": 1.15
+        },
+        {
+          "wort": "Der",
+          "start": 1.2,
+          "ende": 1.35
+        },
+        {
+          "wort": "Rückweg",
+          "start": 1.398,
+          "ende": 1.67
+        },
+        {
+          "wort": "ist",
+          "start": 1.71,
+          "ende": 1.83
+        },
+        {
+          "wort": "eben",
+          "start": 1.878,
+          "ende": 2.07
+        },
+        {
+          "wort": "bekannt.",
+          "start": 2.13,
+          "ende": 2.63
+        },
+        {
+          "wort": "Aber",
+          "start": 2.79,
+          "ende": 3.43
+        },
+        {
+          "wort": "der",
+          "start": 3.45,
+          "ende": 3.51
+        },
+        {
+          "wort": "Effekt",
+          "start": 3.57,
+          "ende": 3.91
+        },
+        {
+          "wort": "trat",
+          "start": 3.974,
+          "ende": 4.23
+        },
+        {
+          "wort": "auch",
+          "start": 4.278,
+          "ende": 4.47
+        },
+        {
+          "wort": "auf,",
+          "start": 4.55,
+          "ende": 4.87
+        },
+        {
+          "wort": "wenn",
+          "start": 4.902,
+          "ende": 5.03
+        },
+        {
+          "wort": "Menschen",
+          "start": 5.066,
+          "ende": 5.35
+        },
+        {
+          "wort": "zurück",
+          "start": 5.396,
+          "ende": 5.67
+        },
+        {
+          "wort": "eine",
+          "start": 5.718,
+          "ende": 5.91
+        },
+        {
+          "wort": "andere,",
+          "start": 5.967,
+          "ende": 6.47
+        },
+        {
+          "wort": "gleich",
+          "start": 6.516,
+          "ende": 6.79
+        },
+        {
+          "wort": "lange",
+          "start": 6.817,
+          "ende": 6.95
+        },
+        {
+          "wort": "Strecke",
+          "start": 7.003,
+          "ende": 7.35
+        },
+        {
+          "wort": "nahmen.",
+          "start": 7.41,
+          "ende": 7.83
+        },
+        {
+          "wort": "Die",
+          "start": 7.99,
+          "ende": 8.47
+        },
+        {
+          "wort": "Bekanntheit",
+          "start": 8.51,
+          "ende": 9.03
+        },
+        {
+          "wort": "allein",
+          "start": 9.078,
+          "ende": 9.43
+        },
+        {
+          "wort": "erklärt",
+          "start": 9.47,
+          "ende": 9.75
+        },
+        {
+          "wort": "es",
+          "start": 9.803,
+          "ende": 9.91
+        },
+        {
+          "wort": "also",
+          "start": 9.958,
+          "ende": 10.15
+        },
+        {
+          "wort": "nicht.",
+          "start": 10.203,
+          "ende": 10.55
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Es liegt an der Erwartung",
+      "highlight": "Erwartung",
+      "grafik": "gehirn",
+      "betonung": "Erwartung.",
+      "effekte": [
+        {
+          "art": "slam",
+          "wort": "Erwartung.",
+          "text": "ERWARTUNG!"
+        },
+        {
+          "art": "wackeln",
+          "wort": "weit!"
+        }
+      ],
+      "sprechtext": "Die Erklärung der Forscher: Erwartung. Auf der Hinfahrt unterschätzt du meistens, wie lange es dauert. Es zieht sich, und du denkst: Boah, ist das weit!",
+      "dauer": 10.66,
+      "audio": "audio/folge-18/boom/szene-4a.mp3",
+      "woerter": [
+        {
+          "wort": "Die",
+          "start": 0.15,
+          "ende": 0.23
+        },
+        {
+          "wort": "Erklärung",
+          "start": 0.283,
+          "ende": 0.71
+        },
+        {
+          "wort": "der",
+          "start": 0.75,
+          "ende": 0.87
+        },
+        {
+          "wort": "Forscher:",
+          "start": 0.918,
+          "ende": 1.43
+        },
+        {
+          "wort": "Erwartung.",
+          "start": 1.67,
+          "ende": 2.79
+        },
+        {
+          "wort": "Auf",
+          "start": 3.07,
+          "ende": 3.91
+        },
+        {
+          "wort": "der",
+          "start": 3.93,
+          "ende": 3.99
+        },
+        {
+          "wort": "Hinfahrt",
+          "start": 4.03,
+          "ende": 4.55
+        },
+        {
+          "wort": "unterschätzt",
+          "start": 4.596,
+          "ende": 5.03
+        },
+        {
+          "wort": "du",
+          "start": 5.083,
+          "ende": 5.19
+        },
+        {
+          "wort": "meistens,",
+          "start": 5.217,
+          "ende": 5.67
+        },
+        {
+          "wort": "wie",
+          "start": 5.69,
+          "ende": 5.75
+        },
+        {
+          "wort": "lange",
+          "start": 5.777,
+          "ende": 5.91
+        },
+        {
+          "wort": "es",
+          "start": 5.963,
+          "ende": 6.07
+        },
+        {
+          "wort": "dauert.",
+          "start": 6.13,
+          "ende": 6.63
+        },
+        {
+          "wort": "Es",
+          "start": 6.843,
+          "ende": 7.27
+        },
+        {
+          "wort": "zieht",
+          "start": 7.33,
+          "ende": 7.59
+        },
+        {
+          "wort": "sich,",
+          "start": 7.638,
+          "ende": 7.87
+        },
+        {
+          "wort": "und",
+          "start": 7.88,
+          "ende": 7.91
+        },
+        {
+          "wort": "du",
+          "start": 7.937,
+          "ende": 7.99
+        },
+        {
+          "wort": "denkst:",
+          "start": 8.05,
+          "ende": 8.87
+        },
+        {
+          "wort": "Boah,",
+          "start": 9.003,
+          "ende": 9.47
+        },
+        {
+          "wort": "ist",
+          "start": 9.5,
+          "ende": 9.59
+        },
+        {
+          "wort": "das",
+          "start": 9.63,
+          "ende": 9.75
+        },
+        {
+          "wort": "weit!",
+          "start": 9.83,
+          "ende": 10.23
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Plötzlich schneller da",
+      "highlight": "schneller",
+      "grafik": "stoppuhr",
+      "fortsetzung": true,
+      "momente": [
+        "Rückfahrt",
+        "schneller"
+      ],
+      "betonung": "schneller",
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "langen",
+          "text": "lange Zeit erwartet"
+        },
+        {
+          "art": "einschlag",
+          "wort": "schneller"
+        }
+      ],
+      "sprechtext": "Für die Rückfahrt rechnest du dann mit dieser langen Zeit. Und plötzlich bist du schneller da als gedacht.",
+      "dauer": 6.64,
+      "audio": "audio/folge-18/boom/szene-4b.mp3",
+      "woerter": [
+        {
+          "wort": "Für",
+          "start": 0.25,
+          "ende": 0.85
+        },
+        {
+          "wort": "die",
+          "start": 0.87,
+          "ende": 0.93
+        },
+        {
+          "wort": "Rückfahrt",
+          "start": 0.994,
+          "ende": 1.57
+        },
+        {
+          "wort": "rechnest",
+          "start": 1.623,
+          "ende": 1.97
+        },
+        {
+          "wort": "du",
+          "start": 1.997,
+          "ende": 2.05
+        },
+        {
+          "wort": "dann",
+          "start": 2.082,
+          "ende": 2.21
+        },
+        {
+          "wort": "mit",
+          "start": 2.25,
+          "ende": 2.37
+        },
+        {
+          "wort": "dieser",
+          "start": 2.404,
+          "ende": 2.61
+        },
+        {
+          "wort": "langen",
+          "start": 2.658,
+          "ende": 2.93
+        },
+        {
+          "wort": "Zeit.",
+          "start": 3.026,
+          "ende": 3.49
+        },
+        {
+          "wort": "Und",
+          "start": 3.65,
+          "ende": 4.13
+        },
+        {
+          "wort": "plötzlich",
+          "start": 4.183,
+          "ende": 4.61
+        },
+        {
+          "wort": "bist",
+          "start": 4.658,
+          "ende": 4.85
+        },
+        {
+          "wort": "du",
+          "start": 4.877,
+          "ende": 4.93
+        },
+        {
+          "wort": "schneller",
+          "start": 4.978,
+          "ende": 5.33
+        },
+        {
+          "wort": "da",
+          "start": 5.383,
+          "ende": 5.49
+        },
+        {
+          "wort": "als",
+          "start": 5.55,
+          "ende": 5.73
+        },
+        {
+          "wort": "gedacht.",
+          "start": 5.77,
+          "ende": 6.29
+        }
+      ]
+    },
+    {
+      "typ": "beispiel",
+      "titel": "Hin ewig, zurück im Nu",
+      "highlight": "zurück",
+      "grafik": "auto",
+      "momente": [
+        "Heimweg"
+      ],
+      "betonung": "Heimweg",
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "ewig",
+          "text": "gefühlt ewig"
+        },
+        {
+          "art": "blitz",
+          "wort": "Hälfte"
+        },
+        {
+          "art": "einschlag",
+          "wort": "mehr"
+        }
+      ],
+      "sprechtext": "Du fährst zum ersten Mal zu einem Freund in die nächste Stadt. Die Hinfahrt fühlt sich ewig an. Auf dem Heimweg bist du gefühlt nach der Hälfte schon da. Gleiche Kilometer, aber dein Kopf hatte sich auf mehr eingestellt.",
+      "dauer": 12.96,
+      "audio": "audio/folge-18/szene-5.mp3",
+      "woerter": [
+        {
+          "wort": "Du",
+          "start": 0.15,
+          "ende": 0.23
+        },
+        {
+          "wort": "fährst",
+          "start": 0.27,
+          "ende": 0.55
+        },
+        {
+          "wort": "zum",
+          "start": 0.59,
+          "ende": 0.71
+        },
+        {
+          "wort": "ersten",
+          "start": 0.744,
+          "ende": 0.95
+        },
+        {
+          "wort": "Mal",
+          "start": 1.01,
+          "ende": 1.19
+        },
+        {
+          "wort": "zu",
+          "start": 1.243,
+          "ende": 1.35
+        },
+        {
+          "wort": "einem",
+          "start": 1.39,
+          "ende": 1.59
+        },
+        {
+          "wort": "Freund",
+          "start": 1.636,
+          "ende": 1.91
+        },
+        {
+          "wort": "in",
+          "start": 1.937,
+          "ende": 1.99
+        },
+        {
+          "wort": "die",
+          "start": 2.03,
+          "ende": 2.15
+        },
+        {
+          "wort": "nächste",
+          "start": 2.182,
+          "ende": 2.39
+        },
+        {
+          "wort": "Stadt.",
+          "start": 2.457,
+          "ende": 2.87
+        },
+        {
+          "wort": "Die",
+          "start": 3.07,
+          "ende": 3.67
+        },
+        {
+          "wort": "Hinfahrt",
+          "start": 3.71,
+          "ende": 4.15
+        },
+        {
+          "wort": "fühlt",
+          "start": 4.19,
+          "ende": 4.39
+        },
+        {
+          "wort": "sich",
+          "start": 4.422,
+          "ende": 4.55
+        },
+        {
+          "wort": "ewig",
+          "start": 4.63,
+          "ende": 4.95
+        },
+        {
+          "wort": "an.",
+          "start": 5.03,
+          "ende": 5.59
+        },
+        {
+          "wort": "Auf",
+          "start": 5.69,
+          "ende": 5.99
+        },
+        {
+          "wort": "dem",
+          "start": 6.03,
+          "ende": 6.15
+        },
+        {
+          "wort": "Heimweg",
+          "start": 6.203,
+          "ende": 6.63
+        },
+        {
+          "wort": "bist",
+          "start": 6.662,
+          "ende": 6.79
+        },
+        {
+          "wort": "du",
+          "start": 6.817,
+          "ende": 6.87
+        },
+        {
+          "wort": "gefühlt",
+          "start": 6.93,
+          "ende": 7.27
+        },
+        {
+          "wort": "nach",
+          "start": 7.302,
+          "ende": 7.43
+        },
+        {
+          "wort": "der",
+          "start": 7.45,
+          "ende": 7.51
+        },
+        {
+          "wort": "Hälfte",
+          "start": 7.563,
+          "ende": 7.83
+        },
+        {
+          "wort": "schon",
+          "start": 7.87,
+          "ende": 8.07
+        },
+        {
+          "wort": "da.",
+          "start": 8.15,
+          "ende": 8.39
+        },
+        {
+          "wort": "Gleiche",
+          "start": 8.63,
+          "ende": 9.51
+        },
+        {
+          "wort": "Kilometer,",
+          "start": 9.57,
+          "ende": 10.47
+        },
+        {
+          "wort": "aber",
+          "start": 10.518,
+          "ende": 10.71
+        },
+        {
+          "wort": "dein",
+          "start": 10.742,
+          "ende": 10.87
+        },
+        {
+          "wort": "Kopf",
+          "start": 10.93,
+          "ende": 11.19
+        },
+        {
+          "wort": "hatte",
+          "start": 11.217,
+          "ende": 11.35
+        },
+        {
+          "wort": "sich",
+          "start": 11.382,
+          "ende": 11.51
+        },
+        {
+          "wort": "auf",
+          "start": 11.55,
+          "ende": 11.67
+        },
+        {
+          "wort": "mehr",
+          "start": 11.718,
+          "ende": 11.91
+        },
+        {
+          "wort": "eingestellt.",
+          "start": 11.958,
+          "ende": 12.63
+        }
+      ]
+    },
+    {
+      "typ": "merke",
+      "titel": "Gefühlte Zeit ist Erwartung.",
+      "highlight": "Erwartung",
+      "grafik": "uhr",
+      "betonung": "erwartest.",
+      "effekte": [
+        {
+          "art": "einschlag",
+          "wort": "erwartest."
+        },
+        {
+          "art": "chip",
+          "wort": "Zeit",
+          "text": "mehr Zeit einplanen"
+        }
+      ],
+      "sprechtext": "Merk dir: Wie lang sich etwas anfühlt, hängt davon ab, was du erwartest. Plan auf der Hinfahrt einfach etwas mehr Zeit ein, dann zieht auch sie sich weniger.",
+      "dauer": 10.0,
+      "audio": "audio/folge-18/szene-6.mp3",
+      "woerter": [
+        {
+          "wort": "Merk",
+          "start": 0.358,
+          "ende": 0.39
+        },
+        {
+          "wort": "dir:",
+          "start": 0.47,
+          "ende": 1.03
+        },
+        {
+          "wort": "Wie",
+          "start": 1.11,
+          "ende": 1.35
+        },
+        {
+          "wort": "lang",
+          "start": 1.398,
+          "ende": 1.59
+        },
+        {
+          "wort": "sich",
+          "start": 1.638,
+          "ende": 1.83
+        },
+        {
+          "wort": "etwas",
+          "start": 1.87,
+          "ende": 2.07
+        },
+        {
+          "wort": "anfühlt,",
+          "start": 2.15,
+          "ende": 2.71
+        },
+        {
+          "wort": "hängt",
+          "start": 2.75,
+          "ende": 2.95
+        },
+        {
+          "wort": "davon",
+          "start": 3.003,
+          "ende": 3.27
+        },
+        {
+          "wort": "ab,",
+          "start": 3.35,
+          "ende": 3.59
+        },
+        {
+          "wort": "was",
+          "start": 3.63,
+          "ende": 3.75
+        },
+        {
+          "wort": "du",
+          "start": 3.803,
+          "ende": 3.91
+        },
+        {
+          "wort": "erwartest.",
+          "start": 3.963,
+          "ende": 5.11
+        },
+        {
+          "wort": "Plan",
+          "start": 5.222,
+          "ende": 5.67
+        },
+        {
+          "wort": "auf",
+          "start": 5.69,
+          "ende": 5.75
+        },
+        {
+          "wort": "der",
+          "start": 5.79,
+          "ende": 5.91
+        },
+        {
+          "wort": "Hinfahrt",
+          "start": 5.97,
+          "ende": 6.23
+        },
+        {
+          "wort": "einfach",
+          "start": 6.27,
+          "ende": 6.55
+        },
+        {
+          "wort": "etwas",
+          "start": 6.603,
+          "ende": 6.87
+        },
+        {
+          "wort": "mehr",
+          "start": 6.918,
+          "ende": 7.11
+        },
+        {
+          "wort": "Zeit",
+          "start": 7.174,
+          "ende": 7.43
+        },
+        {
+          "wort": "ein,",
+          "start": 7.49,
+          "ende": 8.15
+        },
+        {
+          "wort": "dann",
+          "start": 8.182,
+          "ende": 8.31
+        },
+        {
+          "wort": "zieht",
+          "start": 8.33,
+          "ende": 8.47
+        },
+        {
+          "wort": "auch",
+          "start": 8.502,
+          "ende": 8.63
+        },
+        {
+          "wort": "sie",
+          "start": 8.69,
+          "ende": 8.87
+        },
+        {
+          "wort": "sich",
+          "start": 8.902,
+          "ende": 9.03
+        },
+        {
+          "wort": "weniger.",
+          "start": 9.09,
+          "ende": 9.67
+        }
+      ]
+    },
+    {
+      "typ": "outro",
+      "titel": "Welche Strecke zieht sich bei DIR?",
+      "highlight": "DIR",
+      "effekte": [
+        {
+          "art": "einschlag",
+          "wort": "Kommentare"
+        }
+      ],
+      "sprechtext": "Welche Strecke fühlt sich für dich hin ewig an und zurück wie fünf Minuten? Schreib es in die Kommentare und folg mir für mehr.",
+      "dauer": 7.84,
+      "audio": "audio/folge-18/szene-7.mp3",
+      "woerter": [
+        {
+          "wort": "Welche",
+          "start": 0.15,
+          "ende": 0.39
+        },
+        {
+          "wort": "Strecke",
+          "start": 0.443,
+          "ende": 0.83
+        },
+        {
+          "wort": "fühlt",
+          "start": 0.86,
+          "ende": 1.03
+        },
+        {
+          "wort": "sich",
+          "start": 1.062,
+          "ende": 1.19
+        },
+        {
+          "wort": "für",
+          "start": 1.21,
+          "ende": 1.27
+        },
+        {
+          "wort": "dich",
+          "start": 1.318,
+          "ende": 1.51
+        },
+        {
+          "wort": "hin",
+          "start": 1.61,
+          "ende": 1.91
+        },
+        {
+          "wort": "ewig",
+          "start": 2.017,
+          "ende": 2.39
+        },
+        {
+          "wort": "an",
+          "start": 2.55,
+          "ende": 2.87
+        },
+        {
+          "wort": "und",
+          "start": 2.93,
+          "ende": 3.11
+        },
+        {
+          "wort": "zurück",
+          "start": 3.179,
+          "ende": 3.59
+        },
+        {
+          "wort": "wie",
+          "start": 3.65,
+          "ende": 3.83
+        },
+        {
+          "wort": "fünf",
+          "start": 3.87,
+          "ende": 4.07
+        },
+        {
+          "wort": "Minuten?",
+          "start": 4.14,
+          "ende": 4.99
+        },
+        {
+          "wort": "Schreib",
+          "start": 5.08,
+          "ende": 5.51
+        },
+        {
+          "wort": "es",
+          "start": 5.537,
+          "ende": 5.59
+        },
+        {
+          "wort": "in",
+          "start": 5.617,
+          "ende": 5.67
+        },
+        {
+          "wort": "die",
+          "start": 5.69,
+          "ende": 5.75
+        },
+        {
+          "wort": "Kommentare",
+          "start": 5.79,
+          "ende": 6.39
+        },
+        {
+          "wort": "und",
+          "start": 6.43,
+          "ende": 6.55
+        },
+        {
+          "wort": "folg",
+          "start": 6.61,
+          "ende": 6.87
+        },
+        {
+          "wort": "mir",
+          "start": 6.89,
+          "ende": 6.95
+        },
+        {
+          "wort": "für",
+          "start": 6.99,
+          "ende": 7.11
+        },
+        {
+          "wort": "mehr.",
+          "start": 7.158,
+          "ende": 7.51
+        }
+      ]
+    }
+  ]
+}

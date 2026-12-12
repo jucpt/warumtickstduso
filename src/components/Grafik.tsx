@@ -1653,6 +1653,203 @@ const Kuscheltier: React.FC<GrafikProps> = ({ groesse, szene, versatz = 0 }) => 
   );
 };
 
+
+const ZACKEN = (cx: number, cy: number, r: number) =>
+  Array.from({ length: 10 }, (_, i) => {
+    const a = (Math.PI / 5) * i - Math.PI / 2;
+    const rr = i % 2 === 0 ? r : r * 0.45;
+    return `${(cx + rr * Math.cos(a)).toFixed(1)},${(cy + rr * Math.sin(a)).toFixed(1)}`;
+  }).join(' ');
+
+// Tür: Türrahmen, die Tür schwingt leicht hin und her, dahinter gelbes Licht.
+// Ereignis 1 (z. B. „Tür“/„Küche“): Tür fliegt auf, über dem Rahmen platzt eine Gedankenblase mit Fragezeichen.
+const Tuer: React.FC<GrafikProps> = ({ groesse, szene, versatz = 0 }) => {
+  const { t } = useZeit();
+  const p = useZeichnen(1.1);
+  const tT = ereignis(szene, versatz, 0, 'Tür', 'Küche');
+  const auf = ab(t, tT, 0.35);
+  const blase = ab(t, tT === null ? null : tT + 0.25, 0.3);
+  const wippen = 0.12 + 0.08 * Math.sin(t * 1.8);
+  const offen = Math.min(0.85, wippen + auf * 0.7);
+  const breite = 76 * Math.cos((offen * Math.PI) / 2);
+  return (
+    <SVG groesse={groesse}>
+      <rect x="62" y="56" width="76" height="124" fill={FARBEN.neben} opacity={(0.12 + 0.4 * offen) * p} />
+      <line x1="66" y1="178" x2={66 + 68 * offen} y2="178" stroke={FARBEN.highlight} strokeWidth={5} opacity={p * offen} />
+      <path d="M56 182 V50 H144 V182" stroke={FARBEN.neben} strokeWidth={7} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} />
+      <line x1="36" y1="182" x2="164" y2="182" stroke={FARBEN.neben} strokeWidth={5} opacity={0.6 * p} />
+      <g opacity={p}>
+        <path d={`M62 56 L${62 + breite} ${56 + 10 * offen} L${62 + breite} ${180 - 10 * offen} L62 180 Z`} fill={FARBEN.hintergrund} stroke={FARBEN.akzent} strokeWidth={6} />
+        <circle cx={62 + breite * 0.85} cy="120" r="5" fill={FARBEN.akzent} />
+      </g>
+      <g opacity={blase} transform={`translate(150 30) scale(${0.6 + 0.4 * blase})`}>
+        <circle cx="0" cy="0" r="22" fill={FARBEN.hintergrund} stroke={FARBEN.neben} strokeWidth={4} />
+        <circle cx="-20" cy="28" r="5" fill={FARBEN.neben} />
+        <path d="M-6 -8 C-6 -16 6 -16 6 -8 C6 -2 0 0 0 6" stroke={FARBEN.highlight} strokeWidth={5} />
+        <circle cx="0" cy="13" r="3" fill={FARBEN.highlight} />
+      </g>
+      <circle cx="100" cy="194" r={4 + Math.sin(t * 3)} fill={FARBEN.highlight} opacity={p} />
+    </SVG>
+  );
+};
+
+// Fantasiefreund: Kind links, daneben ein gestrichelter, schimmernder Freund, der leicht schwebt.
+// Ereignis 1 (z. B. „Freund“/„Fantasiefreund“): Der Freund leuchtet gelb auf, Funken sprühen.
+const Fantasiefreund: React.FC<GrafikProps> = ({ groesse, szene, versatz = 0 }) => {
+  const { t } = useZeit();
+  const p = useZeichnen(1.1);
+  const tF = ereignis(szene, versatz, 0, 'Freund', 'Fantasiefreund');
+  const leuchten = ab(t, tF, 0.4);
+  const funken = ausschlag(t, tF, 1);
+  const schweben = 5 * Math.sin(t * 2);
+  const schimmer = 0.45 + 0.25 * Math.sin(t * 3);
+  const farbe = leuchten > 0.5 ? FARBEN.highlight : FARBEN.neben;
+  return (
+    <SVG groesse={groesse}>
+      <g>
+        <circle cx="62" cy="88" r="20" stroke={FARBEN.akzent} strokeWidth={7} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} />
+        <path d="M62 110 V150 M62 150 L48 180 M62 150 L76 180 M62 122 L42 140" stroke={FARBEN.akzent} strokeWidth={7} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} />
+        <path d={`M62 122 L${86 + 4 * Math.sin(t * 2)} ${128 + schweben / 2}`} stroke={FARBEN.akzent} strokeWidth={7} opacity={p} />
+        <g opacity={p}>
+          <circle cx="56" cy="86" r="3" fill={FARBEN.text} />
+          <circle cx="68" cy="86" r="3" fill={FARBEN.text} />
+          <path d="M55 95 Q62 101 69 95" stroke={FARBEN.neben} strokeWidth={3} />
+        </g>
+      </g>
+      <g transform={`translate(0 ${schweben})`} opacity={p * Math.max(schimmer, leuchten)}>
+        <circle cx="136" cy="78" r="22" stroke={farbe} strokeWidth={5} strokeDasharray="8 8" strokeDashoffset={-t * 20} />
+        <path d="M136 102 C112 108 108 150 116 172 Q126 164 136 172 Q146 164 156 172 C164 150 160 108 136 102" stroke={farbe} strokeWidth={5} strokeDasharray="8 8" strokeDashoffset={-t * 20} />
+        <circle cx="129" cy="76" r="3.5" fill={farbe} />
+        <circle cx="143" cy="76" r="3.5" fill={farbe} />
+        <path d="M128 86 Q136 92 144 86" stroke={farbe} strokeWidth={3} />
+        <circle cx="136" cy="128" r={14 + 3 * Math.sin(t * 4)} fill={FARBEN.highlight} opacity={0.12 + 0.25 * leuchten} />
+      </g>
+      {funken > 0
+        ? [[104, 40], [176, 46], [176, 130], [100, 150]].map(([fx, fy], i) => (
+            <polygon key={i} points={ZACKEN(fx, fy, 9 * funken)} fill={FARBEN.highlight} opacity={funken} />
+          ))
+        : null}
+    </SVG>
+  );
+};
+
+// Auto: von vorne auf einer Straße, Mittelstreifen fließen auf uns zu, Auto wippt.
+// Ereignis 1 (z. B. „Rückfahrt“/„Heimweg“): Scheinwerfer blitzen gelb, Tempo-Striche.
+// Ereignis 2 (z. B. „grimmig“): Über den Scheinwerfern erscheinen böse Augenbrauen.
+const Auto: React.FC<GrafikProps> = ({ groesse, szene, versatz = 0 }) => {
+  const { t } = useZeit();
+  const p = useZeichnen(1.1);
+  const tA = ereignis(szene, versatz, 0, 'Rückfahrt', 'Heimweg');
+  const tG = ereignis(szene, versatz, 1);
+  const blitz = ausschlag(t, tA, 0.9);
+  const boese = ab(t, tG, 0.3);
+  const wipp = 2 * Math.sin(t * 9);
+  const streifen = [0, 1, 2].map((i) => ((t * 0.9 + i / 3) % 1));
+  return (
+    <SVG groesse={groesse}>
+      <path d="M86 112 L30 196 M114 112 L170 196" stroke={FARBEN.neben} strokeWidth={5} opacity={0.5 * p} />
+      {streifen.map((s, i) => (
+        <line key={i} x1="100" y1={116 + s * s * 70} x2="100" y2={122 + s * s * 80} stroke={FARBEN.neben} strokeWidth={2 + 6 * s} opacity={p * s} />
+      ))}
+      <g transform={`translate(0 ${wipp})`}>
+        <path d="M48 120 L58 84 C62 72 70 66 82 66 H118 C130 66 138 72 142 84 L152 120 Z" fill={FARBEN.hintergrund} stroke={FARBEN.akzent} strokeWidth={7} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} />
+        <path d="M66 86 L72 74 H128 L134 86 Z" stroke={FARBEN.neben} strokeWidth={4} opacity={p} />
+        <rect x="40" y="118" width="120" height="34" rx="12" fill={FARBEN.hintergrund} stroke={FARBEN.akzent} strokeWidth={7} opacity={p} />
+        <circle cx="64" cy="134" r="9" fill={blitz > 0.1 ? FARBEN.highlight : FARBEN.neben} opacity={p} />
+        <circle cx="136" cy="134" r="9" fill={blitz > 0.1 ? FARBEN.highlight : FARBEN.neben} opacity={p} />
+        <path d={`M84 140 Q100 ${148 - 14 * boese} 116 140`} stroke={FARBEN.neben} strokeWidth={4} opacity={p} />
+        <g opacity={boese}>
+          <line x1="52" y1="116" x2="76" y2="124" stroke={FARBEN.text} strokeWidth={6} />
+          <line x1="148" y1="116" x2="124" y2="124" stroke={FARBEN.text} strokeWidth={6} />
+        </g>
+        <rect x="50" y="152" width="20" height="14" rx="4" fill={FARBEN.akzent} opacity={p} />
+        <rect x="130" y="152" width="20" height="14" rx="4" fill={FARBEN.akzent} opacity={p} />
+      </g>
+      {blitz > 0 ? (
+        <g opacity={blitz}>
+          <circle cx="64" cy="134" r={24 * blitz} fill={FARBEN.highlight} opacity={0.3} />
+          <circle cx="136" cy="134" r={24 * blitz} fill={FARBEN.highlight} opacity={0.3} />
+          {[-1, 1].map((s) => (
+            <g key={s}>
+              <line x1={100 + s * 70} y1="70" x2={100 + s * 92} y2="58" stroke={FARBEN.highlight} strokeWidth={5} />
+              <line x1={100 + s * 74} y1="96" x2={100 + s * 98} y2="92" stroke={FARBEN.highlight} strokeWidth={5} />
+            </g>
+          ))}
+        </g>
+      ) : null}
+    </SVG>
+  );
+};
+
+// Klippe: Tischkante, daneben eine Glasplatte über der Tiefe. Ein Baby krabbelt hin und her.
+// Ereignis 1 (z. B. „Lächelte“): Gesicht auf der anderen Seite lächelt, Baby krabbelt auf das Glas.
+// Ereignis 2 (z. B. „ängstlich“): Gesicht schaut ängstlich, Baby stoppt an der Kante, Stopp-Zeichen.
+const Klippe: React.FC<GrafikProps> = ({ groesse, szene, versatz = 0 }) => {
+  const { t } = useZeit();
+  const p = useZeichnen(1.1);
+  const tL = ereignis(szene, versatz, 0, 'Lächelte', 'Glasplatte');
+  const tA = ereignis(szene, versatz, 1, 'ängstlich');
+  const angst = ab(t, tA, 0.3);
+  const lachen = ab(t, tL, 0.3) * (1 - angst);
+  const ruhig = 46 + 14 * Math.sin(t * 1.6);
+  const rueber = lachen * Math.min(1, (t - (tL ?? 0)) / 2.5);
+  const x = angst > 0 ? 82 - 8 * angst : ruhig + rueber * 60;
+  const krabbel = Math.sin(t * 10) * 3;
+  return (
+    <SVG groesse={groesse}>
+      <path d="M14 120 H90 V190" stroke={FARBEN.neben} strokeWidth={6} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} />
+      <line x1="90" y1="120" x2="186" y2="120" stroke={FARBEN.neben} strokeWidth={4} strokeDasharray="10 8" opacity={0.7 * p} />
+      {[0, 1, 2].map((i) => (
+        <path key={i} d={`M${104 + i * 26} 140 L${116 + i * 26} 186`} stroke={FARBEN.linie} strokeWidth={4} opacity={p} />
+      ))}
+      <g transform={`translate(${x} ${krabbel * 0.3})`} opacity={p}>
+        <ellipse cx="0" cy="104" rx="18" ry="11" fill={FARBEN.hintergrund} stroke={FARBEN.akzent} strokeWidth={6} />
+        <circle cx="20" cy="92" r="11" fill={FARBEN.hintergrund} stroke={FARBEN.akzent} strokeWidth={6} />
+        <line x1={-10 + krabbel} y1="112" x2={-12 + krabbel} y2="118" stroke={FARBEN.akzent} strokeWidth={5} />
+        <line x1={10 - krabbel} y1="112" x2={12 - krabbel} y2="118" stroke={FARBEN.akzent} strokeWidth={5} />
+      </g>
+      <g opacity={p}>
+        <circle cx="166" cy="62" r="20" stroke={FARBEN.neben} strokeWidth={6} />
+        <circle cx="159" cy="58" r="3" fill={FARBEN.text} />
+        <circle cx="173" cy="58" r="3" fill={FARBEN.text} />
+        <path d={`M157 ${70 + 2 * angst} Q166 ${70 + 8 * lachen - 6 * angst} 175 ${70 + 2 * angst}`} stroke={lachen > 0.5 ? FARBEN.highlight : FARBEN.neben} strokeWidth={4} />
+        {angst > 0 ? <path d="M155 49 L162 52 M177 49 L170 52" stroke={FARBEN.text} strokeWidth={3} opacity={angst} /> : null}
+      </g>
+      {lachen > 0.3 ? <circle cx="166" cy="62" r={28 + 3 * Math.sin(t * 4)} fill={FARBEN.highlight} opacity={0.15 * lachen} /> : null}
+      <g opacity={angst} transform={`translate(104 70) scale(${0.6 + 0.4 * angst})`}>
+        <circle cx="0" cy="0" r="16" stroke={FARBEN.highlight} strokeWidth={5} />
+        <line x1="-10" y1="0" x2="10" y2="0" stroke={FARBEN.highlight} strokeWidth={5} />
+      </g>
+    </SVG>
+  );
+};
+
+// Steckdose: guckt erschrocken (zwei Löcher = Augen, Schlitz = Mund), blinzelt ab und zu.
+// Ereignis 1 (z. B. „Gesichter“/„Steckdose“): Augen werden groß, gelber Ring blitzt auf.
+const Steckdose: React.FC<GrafikProps> = ({ groesse, szene, versatz = 0 }) => {
+  const { t } = useZeit();
+  const p = useZeichnen(1);
+  const tS = ereignis(szene, versatz, 0, 'Gesichter', 'Steckdose');
+  const gross = ausschlag(t, tS, 1);
+  const erkannt = ab(t, tS, 0.4);
+  const blinzel = (t % 3.2) > 3.05 ? 0.15 : 1;
+  const r = 9 + 6 * gross;
+  return (
+    <SVG groesse={groesse}>
+      <rect x="40" y="40" width="120" height="120" rx="28" stroke={FARBEN.neben} strokeWidth={7} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} />
+      <circle cx="100" cy="100" r="44" stroke={erkannt > 0.5 ? FARBEN.highlight : FARBEN.akzent} strokeWidth={6} opacity={p} />
+      <g opacity={p}>
+        <ellipse cx="84" cy="94" rx={r} ry={r * blinzel} fill={FARBEN.text} />
+        <ellipse cx="116" cy="94" rx={r} ry={r * blinzel} fill={FARBEN.text} />
+        <rect x="94" y="118" width="12" height={10 + 6 * gross} rx="5" fill={FARBEN.akzent} />
+      </g>
+      <circle cx="100" cy="100" r={60 + 22 * gross} stroke={FARBEN.highlight} strokeWidth={4} opacity={0.8 * gross} />
+      <line x1="100" y1="160" x2="100" y2="186" stroke={FARBEN.neben} strokeWidth={5} opacity={0.5 * p} />
+      <circle cx="100" cy="190" r={4 + Math.sin(t * 3)} fill={FARBEN.highlight} opacity={p} />
+    </SVG>
+  );
+};
+
 export const Grafik: React.FC<{ name?: GrafikName; groesse?: number; szene?: Szene; versatz?: number }> = ({
   name = 'keine',
   groesse = 520,
@@ -1735,6 +1932,16 @@ export const Grafik: React.FC<{ name?: GrafikName; groesse?: number; szene?: Sze
         return <Noten groesse={groesse} szene={szene} versatz={versatz} />;
       case 'kuscheltier':
         return <Kuscheltier groesse={groesse} szene={szene} versatz={versatz} />;
+      case 'tuer':
+        return <Tuer groesse={groesse} szene={szene} versatz={versatz} />;
+      case 'fantasiefreund':
+        return <Fantasiefreund groesse={groesse} szene={szene} versatz={versatz} />;
+      case 'auto':
+        return <Auto groesse={groesse} szene={szene} versatz={versatz} />;
+      case 'klippe':
+        return <Klippe groesse={groesse} szene={szene} versatz={versatz} />;
+      case 'steckdose':
+        return <Steckdose groesse={groesse} szene={szene} versatz={versatz} />;
       default:
         return null;
     }

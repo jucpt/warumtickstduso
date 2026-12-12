@@ -34,6 +34,11 @@ export type GrafikName =
   | 'kuckuck'
   | 'noten'
   | 'kuscheltier'
+  | 'tuer'
+  | 'fantasiefreund'
+  | 'auto'
+  | 'klippe'
+  | 'steckdose'
   | 'keine';
 
 export type SzenenTyp = 'hook' | 'schritt' | 'beispiel' | 'merke' | 'outro';

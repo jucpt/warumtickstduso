@@ -1,0 +1,1205 @@
+{
+  "nummer": 20,
+  "thema": "Pareidolie: Warum du Gesichter in Dingen siehst",
+  "variante": "boom",
+  "boom": true,
+  "szenen": [
+    {
+      "typ": "hook",
+      "titel": "Siehst DU Gesichter in Steckdosen?",
+      "highlight": "DU",
+      "grafik": "steckdose",
+      "momente": [
+        "Gesichter"
+      ],
+      "effekte": [
+        {
+          "art": "glitch",
+          "bei": 0
+        },
+        {
+          "art": "slam",
+          "wort": "Steckdosen?",
+          "text": "GESICHTER?!"
+        }
+      ],
+      "sprechtext": "Du siehst Gesichter in Steckdosen?",
+      "dauer": 2.4,
+      "audio": "audio/folge-20/szene-1.mp3",
+      "woerter": [
+        {
+          "wort": "Du",
+          "start": 0.283,
+          "ende": 0.31
+        },
+        {
+          "wort": "siehst",
+          "start": 0.35,
+          "ende": 0.63
+        },
+        {
+          "wort": "Gesichter",
+          "start": 0.69,
+          "ende": 1.11
+        },
+        {
+          "wort": "in",
+          "start": 1.163,
+          "ende": 1.27
+        },
+        {
+          "wort": "Steckdosen?",
+          "start": 1.31,
+          "ende": 2.07
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Das ist Pareidolie",
+      "highlight": "Pareidolie",
+      "grafik": "steckdose",
+      "momente": [
+        "erschrocken"
+      ],
+      "betonung": "Pareidolie.",
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "Auto,",
+          "text": "Auto"
+        },
+        {
+          "art": "chip",
+          "wort": "Toast",
+          "text": "Toast"
+        },
+        {
+          "art": "slam",
+          "wort": "Pareidolie.",
+          "text": "PAREIDOLIE"
+        }
+      ],
+      "sprechtext": "Eine Steckdose, die erschrocken guckt. Ein Auto, das grinst. Ein Toast mit Gesicht. Das hat einen Namen: Pareidolie. Dein Gehirn sieht Gesichter, wo gar keine sind.",
+      "dauer": 12.72,
+      "audio": "audio/folge-20/szene-2.mp3",
+      "woerter": [
+        {
+          "wort": "Eine",
+          "start": 0.15,
+          "ende": 0.31
+        },
+        {
+          "wort": "Steckdose,",
+          "start": 0.37,
+          "ende": 1.19
+        },
+        {
+          "wort": "die",
+          "start": 1.21,
+          "ende": 1.27
+        },
+        {
+          "wort": "erschrocken",
+          "start": 1.33,
+          "ende": 1.83
+        },
+        {
+          "wort": "guckt.",
+          "start": 1.857,
+          "ende": 2.23
+        },
+        {
+          "wort": "Ein",
+          "start": 2.41,
+          "ende": 2.95
+        },
+        {
+          "wort": "Auto,",
+          "start": 3.03,
+          "ende": 3.51
+        },
+        {
+          "wort": "das",
+          "start": 3.55,
+          "ende": 3.67
+        },
+        {
+          "wort": "grinst.",
+          "start": 3.723,
+          "ende": 4.63
+        },
+        {
+          "wort": "Ein",
+          "start": 4.73,
+          "ende": 5.03
+        },
+        {
+          "wort": "Toast",
+          "start": 5.11,
+          "ende": 5.51
+        },
+        {
+          "wort": "mit",
+          "start": 5.57,
+          "ende": 5.75
+        },
+        {
+          "wort": "Gesicht.",
+          "start": 5.79,
+          "ende": 6.31
+        },
+        {
+          "wort": "Das",
+          "start": 6.53,
+          "ende": 7.19
+        },
+        {
+          "wort": "hat",
+          "start": 7.23,
+          "ende": 7.35
+        },
+        {
+          "wort": "einen",
+          "start": 7.377,
+          "ende": 7.51
+        },
+        {
+          "wort": "Namen:",
+          "start": 7.577,
+          "ende": 8.27
+        },
+        {
+          "wort": "Pareidolie.",
+          "start": 8.342,
+          "ende": 9.27
+        },
+        {
+          "wort": "Dein",
+          "start": 9.537,
+          "ende": 10.15
+        },
+        {
+          "wort": "Gehirn",
+          "start": 10.19,
+          "ende": 10.55
+        },
+        {
+          "wort": "sieht",
+          "start": 10.577,
+          "ende": 10.71
+        },
+        {
+          "wort": "Gesichter,",
+          "start": 10.75,
+          "ende": 11.35
+        },
+        {
+          "wort": "wo",
+          "start": 11.403,
+          "ende": 11.51
+        },
+        {
+          "wort": "gar",
+          "start": 11.55,
+          "ende": 11.67
+        },
+        {
+          "wort": "keine",
+          "start": 11.723,
+          "ende": 11.99
+        },
+        {
+          "wort": "sind.",
+          "start": 12.054,
+          "ende": 12.39
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Schnellerkennung für Gesichter",
+      "highlight": "Schnellerkennung",
+      "grafik": "gehirn-vorne",
+      "betonung": "Schnellerkennung.",
+      "effekte": [
+        {
+          "art": "einschlag",
+          "wort": "Schnellerkennung."
+        },
+        {
+          "art": "chip",
+          "wort": "Punkte",
+          "text": "2 Punkte + 1 Strich"
+        }
+      ],
+      "sprechtext": "Dein Gehirn hat für Gesichter eine Art Schnellerkennung. Zwei Punkte und ein Strich darunter reichen schon.",
+      "dauer": 6.16,
+      "audio": "audio/folge-20/boom/szene-3a.mp3",
+      "woerter": [
+        {
+          "wort": "Dein",
+          "start": 0.15,
+          "ende": 0.31
+        },
+        {
+          "wort": "Gehirn",
+          "start": 0.37,
+          "ende": 0.71
+        },
+        {
+          "wort": "hat",
+          "start": 0.75,
+          "ende": 0.87
+        },
+        {
+          "wort": "für",
+          "start": 0.89,
+          "ende": 0.95
+        },
+        {
+          "wort": "Gesichter",
+          "start": 1.01,
+          "ende": 1.43
+        },
+        {
+          "wort": "eine",
+          "start": 1.462,
+          "ende": 1.59
+        },
+        {
+          "wort": "Art",
+          "start": 1.65,
+          "ende": 1.83
+        },
+        {
+          "wort": "Schnellerkennung.",
+          "start": 1.878,
+          "ende": 2.71
+        },
+        {
+          "wort": "Zwei",
+          "start": 3.07,
+          "ende": 3.59
+        },
+        {
+          "wort": "Punkte",
+          "start": 3.638,
+          "ende": 3.99
+        },
+        {
+          "wort": "und",
+          "start": 4.03,
+          "ende": 4.15
+        },
+        {
+          "wort": "ein",
+          "start": 4.19,
+          "ende": 4.31
+        },
+        {
+          "wort": "Strich",
+          "start": 4.35,
+          "ende": 4.55
+        },
+        {
+          "wort": "darunter",
+          "start": 4.61,
+          "ende": 4.95
+        },
+        {
+          "wort": "reichen",
+          "start": 5.003,
+          "ende": 5.35
+        },
+        {
+          "wort": "schon.",
+          "start": 5.403,
+          "ende": 5.75
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Fast so schnell wie echt",
+      "highlight": "schnell",
+      "grafik": "stoppuhr",
+      "fortsetzung": true,
+      "momente": [
+        "blitzschnell",
+        "Sekundenbruchteilen."
+      ],
+      "betonung": "blitzschnell",
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "Australien",
+          "text": "Studie aus Australien"
+        },
+        {
+          "art": "blitz",
+          "wort": "blitzschnell"
+        },
+        {
+          "art": "wackeln",
+          "wort": "Moment,"
+        }
+      ],
+      "sprechtext": "Forschende in Australien haben gemessen: Eine Steckdose mit Gesicht wird im Gehirn fast so blitzschnell wie ein echtes Gesicht verarbeitet, in Sekundenbruchteilen. Erst danach merkt dein Gehirn: Moment, ist ja nur eine Steckdose.",
+      "dauer": 14.97,
+      "audio": "audio/folge-20/boom/szene-3b.mp3",
+      "woerter": [
+        {
+          "wort": "Forschende",
+          "start": 0.238,
+          "ende": 1.102
+        },
+        {
+          "wort": "in",
+          "start": 1.129,
+          "ende": 1.182
+        },
+        {
+          "wort": "Australien",
+          "start": 1.232,
+          "ende": 1.742
+        },
+        {
+          "wort": "haben",
+          "start": 1.782,
+          "ende": 1.982
+        },
+        {
+          "wort": "gemessen:",
+          "start": 2.022,
+          "ende": 2.822
+        },
+        {
+          "wort": "Eine",
+          "start": 2.894,
+          "ende": 3.182
+        },
+        {
+          "wort": "Steckdose",
+          "start": 3.242,
+          "ende": 3.822
+        },
+        {
+          "wort": "mit",
+          "start": 3.862,
+          "ende": 3.982
+        },
+        {
+          "wort": "Gesicht",
+          "start": 4.042,
+          "ende": 4.462
+        },
+        {
+          "wort": "wird",
+          "start": 4.51,
+          "ende": 4.702
+        },
+        {
+          "wort": "im",
+          "start": 4.729,
+          "ende": 4.782
+        },
+        {
+          "wort": "Gehirn",
+          "start": 4.842,
+          "ende": 5.182
+        },
+        {
+          "wort": "fast",
+          "start": 5.262,
+          "ende": 5.582
+        },
+        {
+          "wort": "so",
+          "start": 5.609,
+          "ende": 5.662
+        },
+        {
+          "wort": "blitzschnell",
+          "start": 5.715,
+          "ende": 6.222
+        },
+        {
+          "wort": "wie",
+          "start": 6.262,
+          "ende": 6.382
+        },
+        {
+          "wort": "ein",
+          "start": 6.402,
+          "ende": 6.462
+        },
+        {
+          "wort": "echtes",
+          "start": 6.522,
+          "ende": 6.862
+        },
+        {
+          "wort": "Gesicht",
+          "start": 6.902,
+          "ende": 7.182
+        },
+        {
+          "wort": "verarbeitet,",
+          "start": 7.242,
+          "ende": 8.382
+        },
+        {
+          "wort": "in",
+          "start": 8.435,
+          "ende": 8.542
+        },
+        {
+          "wort": "Sekundenbruchteilen.",
+          "start": 8.622,
+          "ende": 9.982
+        },
+        {
+          "wort": "Erst",
+          "start": 10.249,
+          "ende": 10.902
+        },
+        {
+          "wort": "danach",
+          "start": 10.932,
+          "ende": 11.262
+        },
+        {
+          "wort": "merkt",
+          "start": 11.302,
+          "ende": 11.502
+        },
+        {
+          "wort": "dein",
+          "start": 11.534,
+          "ende": 11.662
+        },
+        {
+          "wort": "Gehirn:",
+          "start": 11.722,
+          "ende": 12.142
+        },
+        {
+          "wort": "Moment,",
+          "start": 12.256,
+          "ende": 13.142
+        },
+        {
+          "wort": "ist",
+          "start": 13.192,
+          "ende": 13.342
+        },
+        {
+          "wort": "ja",
+          "start": 13.395,
+          "ende": 13.502
+        },
+        {
+          "wort": "nur",
+          "start": 13.542,
+          "ende": 13.662
+        },
+        {
+          "wort": "eine",
+          "start": 13.694,
+          "ende": 13.822
+        },
+        {
+          "wort": "Steckdose.",
+          "start": 13.862,
+          "ende": 14.622
+        }
+      ]
+    },
+    {
+      "typ": "schritt",
+      "titel": "Lieber einmal falscher Alarm",
+      "highlight": "falscher Alarm",
+      "grafik": "gebuesch",
+      "momente": [
+        "übersehen,",
+        "Alarm."
+      ],
+      "betonung": "falschen",
+      "effekte": [
+        {
+          "art": "chip",
+          "wort": "Erklärung:",
+          "text": "Vermutung"
+        },
+        {
+          "art": "stempel",
+          "wort": "Alarm.",
+          "text": "ALARM!"
+        }
+      ],
+      "sprechtext": "Warum macht es das? Eine gängige Erklärung: Für unsere Vorfahren war es gefährlicher, ein Gesicht zu übersehen, als eins zu viel zu sehen. Also schlägt dein Gehirn lieber einmal falschen Alarm.",
+      "dauer": 11.44,
+      "audio": "audio/folge-20/szene-4.mp3",
+      "woerter": [
+        {
+          "wort": "Warum",
+          "start": 0.15,
+          "ende": 0.39
+        },
+        {
+          "wort": "macht",
+          "start": 0.43,
+          "ende": 0.63
+        },
+        {
+          "wort": "es",
+          "start": 0.683,
+          "ende": 0.79
+        },
+        {
+          "wort": "das?",
+          "start": 0.85,
+          "ende": 1.11
+        },
+        {
+          "wort": "Eine",
+          "start": 1.27,
+          "ende": 1.91
+        },
+        {
+          "wort": "gängige",
+          "start": 1.95,
+          "ende": 2.31
+        },
+        {
+          "wort": "Erklärung:",
+          "start": 2.363,
+          "ende": 2.95
+        },
+        {
+          "wort": "Für",
+          "start": 3.09,
+          "ende": 3.51
+        },
+        {
+          "wort": "unsere",
+          "start": 3.544,
+          "ende": 3.75
+        },
+        {
+          "wort": "Vorfahren",
+          "start": 3.83,
+          "ende": 4.31
+        },
+        {
+          "wort": "war",
+          "start": 4.35,
+          "ende": 4.47
+        },
+        {
+          "wort": "es",
+          "start": 4.497,
+          "ende": 4.55
+        },
+        {
+          "wort": "gefährlicher,",
+          "start": 4.61,
+          "ende": 5.19
+        },
+        {
+          "wort": "ein",
+          "start": 5.21,
+          "ende": 5.27
+        },
+        {
+          "wort": "Gesicht",
+          "start": 5.31,
+          "ende": 5.59
+        },
+        {
+          "wort": "zu",
+          "start": 5.617,
+          "ende": 5.67
+        },
+        {
+          "wort": "übersehen,",
+          "start": 5.718,
+          "ende": 6.55
+        },
+        {
+          "wort": "als",
+          "start": 6.59,
+          "ende": 6.71
+        },
+        {
+          "wort": "eins",
+          "start": 6.774,
+          "ende": 7.03
+        },
+        {
+          "wort": "zu",
+          "start": 7.057,
+          "ende": 7.11
+        },
+        {
+          "wort": "viel",
+          "start": 7.158,
+          "ende": 7.35
+        },
+        {
+          "wort": "zu",
+          "start": 7.403,
+          "ende": 7.51
+        },
+        {
+          "wort": "sehen.",
+          "start": 7.577,
+          "ende": 8.35
+        },
+        {
+          "wort": "Also",
+          "start": 8.438,
+          "ende": 8.79
+        },
+        {
+          "wort": "schlägt",
+          "start": 8.83,
+          "ende": 9.11
+        },
+        {
+          "wort": "dein",
+          "start": 9.142,
+          "ende": 9.27
+        },
+        {
+          "wort": "Gehirn",
+          "start": 9.31,
+          "ende": 9.59
+        },
+        {
+          "wort": "lieber",
+          "start": 9.61,
+          "ende": 9.83
+        },
+        {
+          "wort": "einmal",
+          "start": 9.876,
+          "ende": 10.15
+        },
+        {
+          "wort": "falschen",
+          "start": 10.214,
+          "ende": 10.63
+        },
+        {
+          "wort": "Alarm.",
+          "start": 10.697,
+          "ende": 11.11
+        }
+      ]
+    },
+    {
+      "typ": "beispiel",
+      "titel": "Das Auto guckt grimmig",
+      "highlight": "grimmig",
+      "grafik": "auto",
+      "momente": [
+        "parkst",
+        "grimmig."
+      ],
+      "betonung": "grimmig.",
+      "effekte": [
+        {
+          "art": "wackeln",
+          "wort": "grimmig."
+        },
+        {
+          "art": "chip",
+          "wort": "Kühlergrill",
+          "text": "nur Scheinwerfer + Grill"
+        }
+      ],
+      "sprechtext": "Du parkst und denkst plötzlich: Das Auto vor mir guckt total grimmig. Du weißt, dass es nur Scheinwerfer und Kühlergrill sind.",
+      "dauer": 8.8,
+      "audio": "audio/folge-20/boom/szene-5a.mp3",
+      "woerter": [
+        {
+          "wort": "Du",
+          "start": 0.63,
+          "ende": 0.95
+        },
+        {
+          "wort": "parkst",
+          "start": 1.014,
+          "ende": 1.35
+        },
+        {
+          "wort": "und",
+          "start": 1.39,
+          "ende": 1.51
+        },
+        {
+          "wort": "denkst",
+          "start": 1.53,
+          "ende": 1.75
+        },
+        {
+          "wort": "plötzlich:",
+          "start": 1.777,
+          "ende": 2.75
+        },
+        {
+          "wort": "Das",
+          "start": 2.84,
+          "ende": 3.11
+        },
+        {
+          "wort": "Auto",
+          "start": 3.158,
+          "ende": 3.35
+        },
+        {
+          "wort": "vor",
+          "start": 3.41,
+          "ende": 3.59
+        },
+        {
+          "wort": "mir",
+          "start": 3.63,
+          "ende": 3.75
+        },
+        {
+          "wort": "guckt",
+          "start": 3.803,
+          "ende": 3.99
+        },
+        {
+          "wort": "total",
+          "start": 4.043,
+          "ende": 4.31
+        },
+        {
+          "wort": "grimmig.",
+          "start": 4.39,
+          "ende": 5.03
+        },
+        {
+          "wort": "Du",
+          "start": 5.297,
+          "ende": 5.83
+        },
+        {
+          "wort": "weißt,",
+          "start": 5.894,
+          "ende": 6.31
+        },
+        {
+          "wort": "dass",
+          "start": 6.326,
+          "ende": 6.39
+        },
+        {
+          "wort": "es",
+          "start": 6.417,
+          "ende": 6.47
+        },
+        {
+          "wort": "nur",
+          "start": 6.51,
+          "ende": 6.63
+        },
+        {
+          "wort": "Scheinwerfer",
+          "start": 6.662,
+          "ende": 7.27
+        },
+        {
+          "wort": "und",
+          "start": 7.29,
+          "ende": 7.35
+        },
+        {
+          "wort": "Kühlergrill",
+          "start": 7.39,
+          "ende": 7.91
+        },
+        {
+          "wort": "sind.",
+          "start": 7.974,
+          "ende": 8.39
+        }
+      ]
+    },
+    {
+      "typ": "beispiel",
+      "titel": "Du siehst es trotzdem",
+      "highlight": "trotzdem",
+      "grafik": "steckdose",
+      "fortsetzung": true,
+      "momente": [
+        "sehen."
+      ],
+      "betonung": "Trotzdem",
+      "effekte": [
+        {
+          "art": "stempel",
+          "wort": "sehen.",
+          "text": "BLEIBT!"
+        },
+        {
+          "art": "einschlag",
+          "wort": "Laune"
+        }
+      ],
+      "sprechtext": "Trotzdem kannst du es nicht mehr nicht sehen. Und vielleicht hast du dem Auto sogar schon eine Laune gegeben.",
+      "dauer": 6.82,
+      "audio": "audio/folge-20/boom/szene-5b.mp3",
+      "woerter": [
+        {
+          "wort": "Trotzdem",
+          "start": 0.222,
+          "ende": 1.118
+        },
+        {
+          "wort": "kannst",
+          "start": 1.152,
+          "ende": 1.358
+        },
+        {
+          "wort": "du",
+          "start": 1.385,
+          "ende": 1.438
+        },
+        {
+          "wort": "es",
+          "start": 1.491,
+          "ende": 1.598
+        },
+        {
+          "wort": "nicht",
+          "start": 1.638,
+          "ende": 1.838
+        },
+        {
+          "wort": "mehr",
+          "start": 1.87,
+          "ende": 1.998
+        },
+        {
+          "wort": "nicht",
+          "start": 2.065,
+          "ende": 2.398
+        },
+        {
+          "wort": "sehen.",
+          "start": 2.451,
+          "ende": 2.798
+        },
+        {
+          "wort": "Und",
+          "start": 2.998,
+          "ende": 3.598
+        },
+        {
+          "wort": "vielleicht",
+          "start": 3.649,
+          "ende": 4.158
+        },
+        {
+          "wort": "hast",
+          "start": 4.206,
+          "ende": 4.398
+        },
+        {
+          "wort": "du",
+          "start": 4.425,
+          "ende": 4.478
+        },
+        {
+          "wort": "dem",
+          "start": 4.518,
+          "ende": 4.638
+        },
+        {
+          "wort": "Auto",
+          "start": 4.686,
+          "ende": 4.878
+        },
+        {
+          "wort": "sogar",
+          "start": 4.918,
+          "ende": 5.118
+        },
+        {
+          "wort": "schon",
+          "start": 5.158,
+          "ende": 5.358
+        },
+        {
+          "wort": "eine",
+          "start": 5.39,
+          "ende": 5.518
+        },
+        {
+          "wort": "Laune",
+          "start": 5.571,
+          "ende": 5.838
+        },
+        {
+          "wort": "gegeben.",
+          "start": 5.891,
+          "ende": 6.478
+        }
+      ]
+    },
+    {
+      "typ": "merke",
+      "titel": "Dein Gehirn sucht Menschen.",
+      "highlight": "Menschen",
+      "grafik": "gehirn-vorne",
+      "betonung": "Menschen",
+      "effekte": [
+        {
+          "art": "einschlag",
+          "wort": "schnell"
+        },
+        {
+          "art": "blitz",
+          "wort": "Menschen"
+        }
+      ],
+      "sprechtext": "Merk dir: Gesichter in Dingen zu sehen ist kein Spleen. Es zeigt, wie schnell dein Gehirn auf andere Menschen eingestellt ist.",
+      "dauer": 7.05,
+      "audio": "audio/folge-20/szene-6.mp3",
+      "woerter": [
+        {
+          "wort": "Merk",
+          "start": 0.352,
+          "ende": 0.39
+        },
+        {
+          "wort": "dir:",
+          "start": 0.45,
+          "ende": 0.71
+        },
+        {
+          "wort": "Gesichter",
+          "start": 0.85,
+          "ende": 1.51
+        },
+        {
+          "wort": "in",
+          "start": 1.563,
+          "ende": 1.67
+        },
+        {
+          "wort": "Dingen",
+          "start": 1.71,
+          "ende": 1.91
+        },
+        {
+          "wort": "zu",
+          "start": 1.963,
+          "ende": 2.07
+        },
+        {
+          "wort": "sehen",
+          "start": 2.11,
+          "ende": 2.31
+        },
+        {
+          "wort": "ist",
+          "start": 2.35,
+          "ende": 2.47
+        },
+        {
+          "wort": "kein",
+          "start": 2.502,
+          "ende": 2.63
+        },
+        {
+          "wort": "Spleen.",
+          "start": 2.71,
+          "ende": 3.19
+        },
+        {
+          "wort": "Es",
+          "start": 3.377,
+          "ende": 3.75
+        },
+        {
+          "wort": "zeigt,",
+          "start": 3.803,
+          "ende": 4.15
+        },
+        {
+          "wort": "wie",
+          "start": 4.17,
+          "ende": 4.23
+        },
+        {
+          "wort": "schnell",
+          "start": 4.26,
+          "ende": 4.47
+        },
+        {
+          "wort": "dein",
+          "start": 4.486,
+          "ende": 4.55
+        },
+        {
+          "wort": "Gehirn",
+          "start": 4.61,
+          "ende": 4.95
+        },
+        {
+          "wort": "auf",
+          "start": 4.99,
+          "ende": 5.11
+        },
+        {
+          "wort": "andere",
+          "start": 5.144,
+          "ende": 5.35
+        },
+        {
+          "wort": "Menschen",
+          "start": 5.386,
+          "ende": 5.67
+        },
+        {
+          "wort": "eingestellt",
+          "start": 5.718,
+          "ende": 6.23
+        },
+        {
+          "wort": "ist.",
+          "start": 6.31,
+          "ende": 6.71
+        }
+      ]
+    },
+    {
+      "typ": "outro",
+      "titel": "Wo hast DU zuletzt eins gesehen?",
+      "highlight": "DU",
+      "effekte": [
+        {
+          "art": "einschlag",
+          "wort": "Kommentare"
+        }
+      ],
+      "sprechtext": "Wo hast du zuletzt ein Gesicht gesehen, das gar keins war? Schreib es in die Kommentare und folg mir für mehr.",
+      "dauer": 6.56,
+      "audio": "audio/folge-20/szene-7.mp3",
+      "woerter": [
+        {
+          "wort": "Wo",
+          "start": 0.15,
+          "ende": 0.23
+        },
+        {
+          "wort": "hast",
+          "start": 0.278,
+          "ende": 0.47
+        },
+        {
+          "wort": "du",
+          "start": 0.497,
+          "ende": 0.55
+        },
+        {
+          "wort": "zuletzt",
+          "start": 0.63,
+          "ende": 1.03
+        },
+        {
+          "wort": "ein",
+          "start": 1.05,
+          "ende": 1.11
+        },
+        {
+          "wort": "Gesicht",
+          "start": 1.15,
+          "ende": 1.51
+        },
+        {
+          "wort": "gesehen,",
+          "start": 1.55,
+          "ende": 2.07
+        },
+        {
+          "wort": "das",
+          "start": 2.11,
+          "ende": 2.23
+        },
+        {
+          "wort": "gar",
+          "start": 2.27,
+          "ende": 2.39
+        },
+        {
+          "wort": "keins",
+          "start": 2.443,
+          "ende": 2.71
+        },
+        {
+          "wort": "war?",
+          "start": 2.77,
+          "ende": 3.11
+        },
+        {
+          "wort": "Schreib",
+          "start": 3.29,
+          "ende": 3.99
+        },
+        {
+          "wort": "es",
+          "start": 4.043,
+          "ende": 4.15
+        },
+        {
+          "wort": "in",
+          "start": 4.177,
+          "ende": 4.23
+        },
+        {
+          "wort": "die",
+          "start": 4.25,
+          "ende": 4.31
+        },
+        {
+          "wort": "Kommentare",
+          "start": 4.35,
+          "ende": 4.95
+        },
+        {
+          "wort": "und",
+          "start": 5.03,
+          "ende": 5.27
+        },
+        {
+          "wort": "folg",
+          "start": 5.33,
+          "ende": 5.59
+        },
+        {
+          "wort": "mir",
+          "start": 5.61,
+          "ende": 5.67
+        },
+        {
+          "wort": "für",
+          "start": 5.71,
+          "ende": 5.83
+        },
+        {
+          "wort": "mehr.",
+          "start": 5.878,
+          "ende": 6.23
+        }
+      ]
+    }
+  ]
+}
