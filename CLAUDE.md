@@ -22,6 +22,11 @@ Juli ist angehender Erzieher und hat Erfahrung in der Kinder- und Jugendpsychiat
 | #13 | Kuckuck! Warum lacht DEIN Baby? (Objektpermanenz) | fertig als Boom-Fassung `folge-13-boom.json` (Julis ElevenLabs-Klon v3, 77,0 s, KI-Label setzen) |
 | #14 | Ein Lied klebt in DEINEM Kopf? (Ohrwurm) | fertig als Boom-Fassung `folge-14-boom.json` (Julis ElevenLabs-Klon v3, 69,3 s, KI-Label setzen) |
 | #15 | DEIN Kind braucht IMMER sein Kuscheltier? (Übergangsobjekt) | fertig als Boom-Fassung `folge-15-boom.json` (Julis ElevenLabs-Klon v3, 78,0 s, KI-Label setzen) |
+| #16 | Vergisst DU es an der Tür? (Türschwellen-Effekt) | fertig als Boom-Fassung `folge-16-boom.json` (Julis ElevenLabs-Klon „Julian“ v3, 86,2 s, echte Wortzeiten, KI-Label setzen) |
+| #17 | DEIN Kind hat einen unsichtbaren Freund? (Fantasiefreund) | fertig als Boom-Fassung `folge-17-boom.json` (Julis ElevenLabs-Klon „Julian“ v3, 83,8 s, echte Wortzeiten, KI-Label setzen) |
+| #18 | DEINE Rückfahrt fühlt sich kürzer an? (Rückfahrt-Effekt) | fertig als Boom-Fassung `folge-18-boom.json` (Julis ElevenLabs-Klon „Julian“ v3, 78,5 s, echte Wortzeiten, KI-Label setzen) |
+| #19 | DEIN Baby weint plötzlich bei Oma? (Fremdeln) | fertig als Boom-Fassung `folge-19-boom.json` (Julis ElevenLabs-Klon „Julian“ v3, 82,5 s, echte Wortzeiten, KI-Label setzen) |
+| #20 | Siehst DU Gesichter in Steckdosen? (Pareidolie) | fertig als Boom-Fassung `folge-20-boom.json` (Julis ElevenLabs-Klon „Julian“ v3, 76,9 s, echte Wortzeiten, KI-Label setzen) |
 
 Diese Tabelle nach jeder fertigen Folge aktualisieren. Themen im Wechsel: Kinder-Themen und Themen für alle (z. B. Spotlight-Effekt, Sunk Cost, Prokrastination, Teenager-Schlaf).
 
