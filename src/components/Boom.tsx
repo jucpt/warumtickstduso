@@ -156,7 +156,11 @@ const Slam: React.FC<{ text: string; f0: number }> = ({ text, f0 }) => {
   const umbrechen = lang && text.trim().includes(" ");
   const start = lang ? 1.2 : 2.6;
   const scale = (start - (start - 1) * s) * (1 + raus * (lang ? 0.25 : 0.6));
-  const groesse = umbrechen ? Math.min(150, Math.floor((INHALT_BREITE * 0.92) / (laengstesWort * 0.8))) : lang ? 150 : 280;
+  const groesse = umbrechen
+    ? Math.min(150, Math.floor((INHALT_BREITE * 0.92) / (laengstesWort * 0.8)))
+    : lang
+      ? Math.min(150, Math.floor((INHALT_BREITE * 0.95) / (text.length * 0.66))) // langes Einzelwort darf nicht über den Rand
+      : 280;
   return (
     <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'center', opacity: 1 - raus }}>
       <div style={{ position: 'absolute', inset: 0, background: `radial-gradient(circle at 50% 50%, ${FARBEN.hintergrund}EE 0%, ${FARBEN.hintergrund}99 45%, transparent 75%)` }} />
