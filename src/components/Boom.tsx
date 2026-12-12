@@ -4,6 +4,7 @@ import { FARBEN, INHALT_BREITE, RAND, SCHRIFT } from '../brand';
 import { Effekt, Szene } from '../types';
 import { wortStart, wortZeiten } from './momente';
 import { Sound } from './Sound';
+import { passendeGroesse, textBreite } from './passend';
 
 // „Boom“-Modus (nur wenn die Folge `boom: true` hat): Effekte, die auf gesprochene Wörter knallen,
 // Jump-Cut-Zooms etwa alle 2 Sekunden und harte Übergänge. Farben und Schrift bleiben aus brand.ts.
@@ -151,16 +152,14 @@ const Slam: React.FC<{ text: string; f0: number }> = ({ text, f0 }) => {
   const s = spring({ frame: f, fps, config: { damping: 9, mass: 0.5 } });
   const raus = f > 26 ? (f - 26) / 8 : 0;
   const lang = text.length > 6;
-  // Lange Texte umbrechen und so klein setzen, dass das längste Wort in den Inhaltsbereich passt.
-  const laengstesWort = Math.max(...text.split(/\s+/).map((w) => w.length));
-  const umbrechen = lang && text.trim().includes(" ");
+  const umbrechen = lang && text.trim().includes(' ');
   const start = lang ? 1.2 : 2.6;
   const scale = (start - (start - 1) * s) * (1 + raus * (lang ? 0.25 : 0.6));
-  const groesse = umbrechen
-    ? Math.min(150, Math.floor((INHALT_BREITE * 0.92) / (laengstesWort * 0.8)))
-    : lang
-      ? Math.min(150, Math.floor((INHALT_BREITE * 0.95) / (text.length * 0.66))) // langes Einzelwort darf nicht über den Rand
-      : 280;
+  // Größe wird gemessen: das längste Wort (bzw. der ganze Text ohne Umbruch) muss im Ruhezustand
+  // in 92 % des Inhaltsbereichs passen, inklusive Schatten-Puffer.
+  const maxBreite = INHALT_BREITE * 0.92;
+  const teile = umbrechen ? text.split(/\s+/) : [text];
+  const groesse = passendeGroesse(lang ? 150 : 280, maxBreite, (px) => Math.max(...teile.map((w) => textBreite(w, px, -2))));
   return (
     <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'center', opacity: 1 - raus }}>
       <div style={{ position: 'absolute', inset: 0, background: `radial-gradient(circle at 50% 50%, ${FARBEN.hintergrund}EE 0%, ${FARBEN.hintergrund}99 45%, transparent 75%)` }} />
@@ -172,7 +171,7 @@ const Slam: React.FC<{ text: string; f0: number }> = ({ text, f0 }) => {
           letterSpacing: -2,
           lineHeight: 1.02,
           textAlign: 'center',
-          maxWidth: umbrechen ? INHALT_BREITE * 0.75 : undefined,
+          maxWidth: umbrechen ? maxBreite : undefined,
           color: FARBEN.highlight,
           textShadow: `0 10px 0 ${FARBEN.flaeche}, 0 0 60px rgba(250, 204, 21, 0.45)`,
           transform: `scale(${scale}) rotate(${(1 - s) * -6}deg)`,
@@ -193,6 +192,12 @@ const Stempel: React.FC<{ text: string; f0: number }> = ({ text, f0 }) => {
   const f = frame - f0;
   if (f < 0) return null;
   const s = spring({ frame: f, fps, config: { damping: 12, mass: 0.4 } });
+  // Gemessen: Rahmen (Text + Polster 80 + Rand 20), um 12° gedreht, muss in den Inhaltsbereich passen.
+  const groesse = passendeGroesse(124, INHALT_BREITE * 0.95, (px) => {
+    const w = textBreite(text, px, 4) + 100;
+    const h = px * 1.36 + 36;
+    return w * Math.cos(Math.PI / 15) + h * Math.sin(Math.PI / 15);
+  });
   return (
     <div
       style={{
@@ -208,8 +213,9 @@ const Stempel: React.FC<{ text: string; f0: number }> = ({ text, f0 }) => {
         style={{
           fontFamily: SCHRIFT,
           fontWeight: 800,
-          fontSize: 124,
+          fontSize: groesse,
           letterSpacing: 4,
+          whiteSpace: 'nowrap',
           color: FARBEN.highlight,
           padding: '8px 40px',
           border: `10px solid ${FARBEN.highlight}`,

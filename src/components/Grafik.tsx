@@ -1977,8 +1977,14 @@ const Sanduhr: React.FC<GrafikProps> = ({ groesse, szene, versatz = 0 }) => {
   const tS = ereignis(szene, versatz, 0, 'Sanduhr', 'Geduld');
   const dreh = ab(t, tS, 0.7);
   const glanz = ausschlag(t, tS, 1.2);
-  const seit = tS !== null && t > tS ? t - tS : t;
-  const f = Math.min(1, (seit % 8) / 7);
+  // Sand läuft immer nach unten (Bildschirm): vor dem Drehen normal, während des Drehens dreht der
+  // Sand mit dem Glas mit, danach liegt er oben und rieselt wieder nach unten.
+  const vorher = (z: number) => Math.min(1, (z % 8) / 7);
+  const fDreh = tS !== null ? vorher(tS) : 0;
+  const nachDreh = tS !== null && dreh >= 1;
+  const f = nachDreh ? Math.min(1, 1 - fDreh + (t - (tS as number) - 0.7) / 7) : tS !== null && t > tS ? fDreh : vorher(t);
+  const sandDreh = nachDreh ? 0 : 180 * dreh;
+  const rieselt = !(tS !== null && t > tS && !nachDreh);
   const oben = 1 - f;
   const fall = (t * 2.2) % 1;
   return (
@@ -1986,10 +1992,12 @@ const Sanduhr: React.FC<GrafikProps> = ({ groesse, szene, versatz = 0 }) => {
       <g transform={`rotate(${180 * dreh} 100 100)`}>
         <path d="M60 30 H140 M60 170 H140" stroke={FARBEN.neben} strokeWidth={8} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} />
         <path d="M68 30 C68 70 94 86 94 100 C94 114 68 130 68 170 M132 30 C132 70 106 86 106 100 C106 114 132 130 132 170" stroke={glanz > 0.2 ? FARBEN.highlight : FARBEN.akzent} strokeWidth={7} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} />
+      </g>
+      <g transform={`rotate(${sandDreh} 100 100)`}>
         <path d={`M${100 - 26 * oben} ${92 - 40 * oben} Q100 ${88 - 40 * oben} ${100 + 26 * oben} ${92 - 40 * oben} L100 96 Z`} fill={FARBEN.highlight} opacity={0.85 * p} />
         <path d={`M${100 - 30 * f} 166 Q100 ${166 - 46 * f} ${100 + 30 * f} 166 Z`} fill={FARBEN.highlight} opacity={0.85 * p} />
-        {oben > 0.02 ? <line x1="100" y1="98" x2="100" y2={166 - 40 * f} stroke={FARBEN.highlight} strokeWidth={2.5} opacity={p} /> : null}
-        {oben > 0.02 ? <circle cx="100" cy={100 + fall * (64 - 40 * f)} r="3" fill={FARBEN.highlight} opacity={p} /> : null}
+        {rieselt && oben > 0.02 ? <line x1="100" y1="98" x2="100" y2={166 - 40 * f} stroke={FARBEN.highlight} strokeWidth={2.5} opacity={p} /> : null}
+        {rieselt && oben > 0.02 ? <circle cx="100" cy={100 + fall * (64 - 40 * f)} r="3" fill={FARBEN.highlight} opacity={p} /> : null}
       </g>
       {glanz > 0 ? <circle cx="100" cy="100" r={80 + 20 * glanz} stroke={FARBEN.highlight} strokeWidth={4} opacity={0.8 * glanz} /> : null}
     </SVG>
