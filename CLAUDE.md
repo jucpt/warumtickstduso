@@ -22,11 +22,11 @@ Juli ist angehender Erzieher und hat Erfahrung in der Kinder- und Jugendpsychiat
 | #13 | Kuckuck! Warum lacht DEIN Baby? (Objektpermanenz) | fertig als Boom-Fassung `folge-13-boom.json` (Julis ElevenLabs-Klon v3, 77,0 s, KI-Label setzen) |
 | #14 | Ein Lied klebt in DEINEM Kopf? (Ohrwurm) | fertig als Boom-Fassung `folge-14-boom.json` (Julis ElevenLabs-Klon v3, 69,3 s, KI-Label setzen) |
 | #15 | DEIN Kind braucht IMMER sein Kuscheltier? (Übergangsobjekt) | fertig als Boom-Fassung `folge-15-boom.json` (Julis ElevenLabs-Klon v3, 78,0 s, KI-Label setzen) |
-| #16 | Vergisst DU es an der Tür? (Türschwellen-Effekt) | fertig als Boom-Fassung `folge-16-boom.json` (Julis ElevenLabs-Klon „Julian“ v3, 86,2 s, echte Wortzeiten, KI-Label setzen) |
-| #17 | DEIN Kind hat einen unsichtbaren Freund? (Fantasiefreund) | fertig als Boom-Fassung `folge-17-boom.json` (Julis ElevenLabs-Klon „Julian“ v3, 83,8 s, echte Wortzeiten, KI-Label setzen) |
-| #18 | DEINE Rückfahrt fühlt sich kürzer an? (Rückfahrt-Effekt) | fertig als Boom-Fassung `folge-18-boom.json` (Julis ElevenLabs-Klon „Julian“ v3, 78,5 s, echte Wortzeiten, KI-Label setzen) |
-| #19 | DEIN Baby weint plötzlich bei Oma? (Fremdeln) | fertig als Boom-Fassung `folge-19-boom.json` (Julis ElevenLabs-Klon „Julian“ v3, 82,5 s, echte Wortzeiten, KI-Label setzen) |
-| #20 | Siehst DU Gesichter in Steckdosen? (Pareidolie) | fertig als Boom-Fassung `folge-20-boom.json` (Julis ElevenLabs-Klon „Julian“ v3, 76,9 s, echte Wortzeiten, KI-Label setzen) |
+| #16 | Vergisst DU es an der Tür? (Türschwellen-Effekt) | fertig als Boom-Fassung `folge-16-boom.json` (Julis ElevenLabs-Klon „Julian“ v3, +8 % Tempo, 80,2 s, echte Wortzeiten, KI-Label setzen) |
+| #17 | DEIN Kind hat einen unsichtbaren Freund? (Fantasiefreund) | fertig als Boom-Fassung `folge-17-boom.json` (Julis ElevenLabs-Klon „Julian“ v3, +8 % Tempo, 77,9 s, echte Wortzeiten, KI-Label setzen) |
+| #18 | DEINE Rückfahrt fühlt sich kürzer an? (Rückfahrt-Effekt) | fertig als Boom-Fassung `folge-18-boom.json` (Julis ElevenLabs-Klon „Julian“ v3, +8 % Tempo, 73,1 s, echte Wortzeiten, KI-Label setzen) |
+| #19 | DEIN Baby weint plötzlich bei Oma? (Fremdeln) | fertig als Boom-Fassung `folge-19-boom.json` (Julis ElevenLabs-Klon „Julian“ v3, +8 % Tempo, 76,8 s, echte Wortzeiten, KI-Label setzen) |
+| #20 | Siehst DU Gesichter in Steckdosen? (Pareidolie) | fertig als Boom-Fassung `folge-20-boom.json` (Julis ElevenLabs-Klon „Julian“ v3, +8 % Tempo, 71,6 s, echte Wortzeiten, KI-Label setzen) |
 
 Diese Tabelle nach jeder fertigen Folge aktualisieren. Themen im Wechsel: Kinder-Themen und Themen für alle (z. B. Spotlight-Effekt, Sunk Cost, Prokrastination, Teenager-Schlaf).
 
@@ -104,13 +104,14 @@ Ziel: Niemand wischt weg. Deshalb gilt in jedem Video:
 - Liegen in `public/sfx/`, eingetragen in `SOUNDS` in `src/brand.ts`, Lautstärken in `LAUTSTAERKE`. Automatisch gesetzt: `wusch` bei jedem Szenenwechsel, `boom` im ersten Frame, `pop` beim Highlight-Marker und beim Folgen-Button, `ding` bei der Merke-Karte, `klick` beim Schritt-Etikett. Im Boom-Modus zusätzlich `riser` und `einschlag` (selbst mit ffmpeg erzeugt, lizenzfrei).
 - Eigener Sound: Datei nach `public/sfx/` legen und den Pfad in `SOUNDS` eintragen. `null` schaltet einen Sound ab.
 - Nur lizenzfreie Soundeffekte (z. B. Pixabay, Mixkit; YouTube Audio Library nur für YouTube).
-- **Niemals Songs oder Trend-Sounds in die Videodatei einbauen.** Musik fügt Juli beim Hochladen direkt in der jeweiligen App hinzu.
+- **Erkennungsmelodie (ab Folge 16):** eigene Marimba-Melodie (ElevenLabs Music, Starter-Plan: kommerzielle Online-Nutzung erlaubt) liegt als `public/musik/marimba.mp3` (125 s) und kommt leise unter die Stimme: in der Folgen-JSON `"musik": "musik/marimba.mp3"` (Lautstärke 0,08 ≈ 18 dB unter der Stimme, Ausblenden in den letzten 1,5 s, Code in `src/Folge.tsx`). Dann beim Hochladen keine zusätzliche App-Musik.
+- **Niemals fremde Songs oder Trend-Sounds in die Videodatei einbauen.** Solche Musik nur beim Hochladen direkt in der jeweiligen App.
 
 ## Beim Hochladen (Erinnerung für Juli)
 
 - Mit ElevenLabs-Stimme beim Hochladen das KI-Label setzen (YouTube: „Altered content“, TikTok: KI-Kennzeichnung).
 - Cover aus `out/` als Titelbild wählen.
-- Musik nur aus der App-Bibliothek, bei Werbe- oder Kooperations-Posts nur kommerziell freigegebene Musik.
+- Ab Folge 16 ist die eigene Melodie schon drin. Sonst Musik nur aus der App-Bibliothek, bei Werbe- oder Kooperations-Posts nur kommerziell freigegebene Musik.
 
 ## Befehle
 

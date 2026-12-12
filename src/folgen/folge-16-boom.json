@@ -2,6 +2,7 @@
   "nummer": 16,
   "thema": "Türschwellen-Effekt: Warum du an der Tür vergisst, was du wolltest",
   "variante": "boom",
+  "musik": "musik/marimba.mp3",
   "boom": true,
   "szenen": [
     {
@@ -28,48 +29,48 @@
         }
       ],
       "sprechtext": "Du gehst in die Küche und vergisst, warum?",
-      "dauer": 3.06,
+      "dauer": 2.87,
       "audio": "audio/folge-16/szene-1.mp3",
       "woerter": [
         {
           "wort": "Du",
-          "start": 0.217,
-          "ende": 0.23
+          "start": 0.212,
+          "ende": 0.224
         },
         {
           "wort": "gehst",
-          "start": 0.27,
-          "ende": 0.47
+          "start": 0.261,
+          "ende": 0.446
         },
         {
           "wort": "in",
-          "start": 0.523,
-          "ende": 0.63
+          "start": 0.495,
+          "ende": 0.594
         },
         {
           "wort": "die",
-          "start": 0.65,
-          "ende": 0.71
+          "start": 0.613,
+          "ende": 0.669
         },
         {
           "wort": "Küche",
-          "start": 0.763,
-          "ende": 1.11
+          "start": 0.718,
+          "ende": 1.039
         },
         {
           "wort": "und",
-          "start": 1.21,
-          "ende": 1.51
+          "start": 1.131,
+          "ende": 1.409
         },
         {
           "wort": "vergisst,",
-          "start": 1.574,
-          "ende": 2.23
+          "start": 1.469,
+          "ende": 2.076
         },
         {
           "wort": "warum?",
-          "start": 2.29,
-          "ende": 2.71
+          "start": 2.131,
+          "ende": 2.52
         }
       ]
     },
@@ -87,63 +88,63 @@
         }
       ],
       "sprechtext": "Das passiert fast jedem, und es hat einen Namen: der Türschwellen-Effekt.",
-      "dauer": 4.7,
+      "dauer": 4.36,
       "audio": "audio/folge-16/boom/szene-2a.mp3",
       "woerter": [
         {
           "wort": "Das",
           "start": 0.15,
-          "ende": 0.39
+          "ende": 0.372
         },
         {
           "wort": "passiert",
-          "start": 0.438,
-          "ende": 0.79
+          "start": 0.417,
+          "ende": 0.743
         },
         {
           "wort": "fast",
-          "start": 0.838,
-          "ende": 1.03
+          "start": 0.787,
+          "ende": 0.965
         },
         {
           "wort": "jedem,",
-          "start": 1.097,
-          "ende": 1.51
+          "start": 1.027,
+          "ende": 1.409
         },
         {
           "wort": "und",
-          "start": 1.55,
-          "ende": 1.67
+          "start": 1.446,
+          "ende": 1.557
         },
         {
           "wort": "es",
-          "start": 1.697,
-          "ende": 1.75
+          "start": 1.582,
+          "ende": 1.631
         },
         {
           "wort": "hat",
-          "start": 1.81,
-          "ende": 1.99
+          "start": 1.687,
+          "ende": 1.854
         },
         {
           "wort": "einen",
-          "start": 2.017,
-          "ende": 2.15
+          "start": 1.879,
+          "ende": 2.002
         },
         {
           "wort": "Namen:",
-          "start": 2.217,
-          "ende": 2.71
+          "start": 2.064,
+          "ende": 2.52
         },
         {
           "wort": "der",
-          "start": 2.81,
-          "ende": 3.11
+          "start": 2.613,
+          "ende": 2.891
         },
         {
           "wort": "Türschwellen-Effekt.",
-          "start": 3.19,
-          "ende": 4.23
+          "start": 2.965,
+          "ende": 3.928
         }
       ]
     },
@@ -173,158 +174,158 @@
         }
       ],
       "sprechtext": "Der Psychologe Gabriel Radvansky hat ihn untersucht. In seinen Experimenten vergaßen Menschen mehr, wenn sie durch eine Tür gegangen waren, als wenn sie die gleiche Strecke im selben Raum liefen.",
-      "dauer": 12.38,
+      "dauer": 11.49,
       "audio": "audio/folge-16/boom/szene-2b.mp3",
       "woerter": [
         {
           "wort": "Der",
-          "start": 0.27,
-          "ende": 0.99
+          "start": 0.261,
+          "ende": 0.928
         },
         {
           "wort": "Psychologe",
-          "start": 1.043,
-          "ende": 1.71
+          "start": 0.977,
+          "ende": 1.594
         },
         {
           "wort": "Gabriel",
-          "start": 1.77,
-          "ende": 2.19
+          "start": 1.65,
+          "ende": 2.039
         },
         {
           "wort": "Radvansky",
-          "start": 2.27,
-          "ende": 2.99
+          "start": 2.113,
+          "ende": 2.78
         },
         {
           "wort": "hat",
-          "start": 3.05,
-          "ende": 3.23
+          "start": 2.835,
+          "ende": 3.002
         },
         {
           "wort": "ihn",
-          "start": 3.27,
-          "ende": 3.39
+          "start": 3.039,
+          "ende": 3.15
         },
         {
           "wort": "untersucht.",
-          "start": 3.436,
-          "ende": 4.11
+          "start": 3.193,
+          "ende": 3.817
         },
         {
           "wort": "In",
-          "start": 4.35,
-          "ende": 4.83
+          "start": 4.039,
+          "ende": 4.483
         },
         {
           "wort": "seinen",
-          "start": 4.864,
-          "ende": 5.07
+          "start": 4.515,
+          "ende": 4.706
         },
         {
           "wort": "Experimenten",
-          "start": 5.128,
-          "ende": 5.79
+          "start": 4.759,
+          "ende": 5.372
         },
         {
           "wort": "vergaßen",
-          "start": 5.838,
-          "ende": 6.35
+          "start": 5.417,
+          "ende": 5.891
         },
         {
           "wort": "Menschen",
-          "start": 6.386,
-          "ende": 6.67
+          "start": 5.924,
+          "ende": 6.187
         },
         {
           "wort": "mehr,",
-          "start": 6.734,
-          "ende": 7.15
+          "start": 6.246,
+          "ende": 6.631
         },
         {
           "wort": "wenn",
-          "start": 7.182,
-          "ende": 7.31
+          "start": 6.661,
+          "ende": 6.78
         },
         {
           "wort": "sie",
-          "start": 7.33,
-          "ende": 7.39
+          "start": 6.798,
+          "ende": 6.854
         },
         {
           "wort": "durch",
-          "start": 7.417,
-          "ende": 7.55
+          "start": 6.879,
+          "ende": 7.002
         },
         {
           "wort": "eine",
-          "start": 7.582,
-          "ende": 7.71
+          "start": 7.031,
+          "ende": 7.15
         },
         {
           "wort": "Tür",
-          "start": 7.79,
-          "ende": 8.03
+          "start": 7.224,
+          "ende": 7.446
         },
         {
           "wort": "gegangen",
-          "start": 8.07,
-          "ende": 8.35
+          "start": 7.483,
+          "ende": 7.743
         },
         {
           "wort": "waren,",
-          "start": 8.417,
-          "ende": 9.15
+          "start": 7.805,
+          "ende": 8.483
         },
         {
           "wort": "als",
-          "start": 9.19,
-          "ende": 9.31
+          "start": 8.52,
+          "ende": 8.631
         },
         {
           "wort": "wenn",
-          "start": 9.342,
-          "ende": 9.47
+          "start": 8.661,
+          "ende": 8.78
         },
         {
           "wort": "sie",
-          "start": 9.49,
-          "ende": 9.55
+          "start": 8.798,
+          "ende": 8.854
         },
         {
           "wort": "die",
-          "start": 9.59,
-          "ende": 9.71
+          "start": 8.891,
+          "ende": 9.002
         },
         {
           "wort": "gleiche",
-          "start": 9.77,
-          "ende": 10.19
+          "start": 9.057,
+          "ende": 9.446
         },
         {
           "wort": "Strecke",
-          "start": 10.243,
-          "ende": 10.67
+          "start": 9.495,
+          "ende": 9.891
         },
         {
           "wort": "im",
-          "start": 10.75,
-          "ende": 10.91
+          "start": 9.965,
+          "ende": 10.113
         },
         {
           "wort": "selben",
-          "start": 10.97,
-          "ende": 11.23
+          "start": 10.169,
+          "ende": 10.409
         },
         {
           "wort": "Raum",
-          "start": 11.294,
-          "ende": 11.55
+          "start": 10.469,
+          "ende": 10.706
         },
         {
           "wort": "liefen.",
-          "start": 11.598,
-          "ende": 12.03
+          "start": 10.75,
+          "ende": 11.15
         }
       ]
     },
@@ -350,108 +351,108 @@
         }
       ],
       "sprechtext": "Warum? Dein Gehirn speichert Erlebnisse in Abschnitten, wie Kapitel in einem Buch. Eine Tür ist für dein Gehirn eine Kapitelgrenze.",
-      "dauer": 8.83,
+      "dauer": 8.2,
       "audio": "audio/folge-16/boom/szene-3a.mp3",
       "woerter": [
         {
           "wort": "Warum?",
           "start": 0.15,
-          "ende": 1.15
+          "ende": 1.076
         },
         {
           "wort": "Dein",
-          "start": 1.35,
-          "ende": 1.87
+          "start": 1.261,
+          "ende": 1.743
         },
         {
           "wort": "Gehirn",
-          "start": 1.9,
-          "ende": 2.15
+          "start": 1.77,
+          "ende": 2.002
         },
         {
           "wort": "speichert",
-          "start": 2.21,
-          "ende": 2.63
+          "start": 2.057,
+          "ende": 2.446
         },
         {
           "wort": "Erlebnisse",
-          "start": 2.657,
-          "ende": 3.11
+          "start": 2.471,
+          "ende": 2.891
         },
         {
           "wort": "in",
-          "start": 3.137,
-          "ende": 3.19
+          "start": 2.916,
+          "ende": 2.965
         },
         {
           "wort": "Abschnitten,",
-          "start": 3.25,
-          "ende": 3.91
+          "start": 3.02,
+          "ende": 3.631
         },
         {
           "wort": "wie",
-          "start": 3.93,
-          "ende": 3.99
+          "start": 3.65,
+          "ende": 3.706
         },
         {
           "wort": "Kapitel",
-          "start": 4.05,
-          "ende": 4.47
+          "start": 3.761,
+          "ende": 4.15
         },
         {
           "wort": "in",
-          "start": 4.497,
-          "ende": 4.55
+          "start": 4.175,
+          "ende": 4.224
         },
         {
           "wort": "einem",
-          "start": 4.59,
-          "ende": 4.79
+          "start": 4.261,
+          "ende": 4.446
         },
         {
           "wort": "Buch.",
-          "start": 4.87,
-          "ende": 5.63
+          "start": 4.52,
+          "ende": 5.224
         },
         {
           "wort": "Eine",
-          "start": 5.718,
-          "ende": 6.07
+          "start": 5.306,
+          "ende": 5.631
         },
         {
           "wort": "Tür",
-          "start": 6.13,
-          "ende": 6.31
+          "start": 5.687,
+          "ende": 5.854
         },
         {
           "wort": "ist",
-          "start": 6.35,
-          "ende": 6.47
+          "start": 5.891,
+          "ende": 6.002
         },
         {
           "wort": "für",
-          "start": 6.49,
-          "ende": 6.55
+          "start": 6.02,
+          "ende": 6.076
         },
         {
           "wort": "dein",
-          "start": 6.582,
-          "ende": 6.71
+          "start": 6.106,
+          "ende": 6.224
         },
         {
           "wort": "Gehirn",
-          "start": 6.77,
-          "ende": 7.11
+          "start": 6.28,
+          "ende": 6.594
         },
         {
           "wort": "eine",
-          "start": 7.158,
-          "ende": 7.35
+          "start": 6.639,
+          "ende": 6.817
         },
         {
           "wort": "Kapitelgrenze.",
-          "start": 7.39,
-          "ende": 8.39
+          "start": 6.854,
+          "ende": 7.78
         }
       ]
     },
@@ -476,78 +477,78 @@
         }
       ],
       "sprechtext": "Neues Zimmer, neues Kapitel. Was du im alten Zimmer vorhattest, ist dann schwerer abzurufen.",
-      "dauer": 6.71,
+      "dauer": 6.27,
       "audio": "audio/folge-16/boom/szene-3b.mp3",
       "woerter": [
         {
           "wort": "Neues",
-          "start": 0.243,
-          "ende": 0.777
+          "start": 0.237,
+          "ende": 0.73
         },
         {
           "wort": "Zimmer,",
-          "start": 0.833,
-          "ende": 1.496
+          "start": 0.783,
+          "ende": 1.397
         },
         {
           "wort": "neues",
-          "start": 1.523,
-          "ende": 1.736
+          "start": 1.422,
+          "ende": 1.619
         },
         {
           "wort": "Kapitel.",
-          "start": 1.796,
-          "ende": 2.816
+          "start": 1.675,
+          "ende": 2.619
         },
         {
           "wort": "Was",
-          "start": 2.946,
-          "ende": 3.336
+          "start": 2.739,
+          "ende": 3.1
         },
         {
           "wort": "du",
-          "start": 3.363,
-          "ende": 3.416
+          "start": 3.125,
+          "ende": 3.175
         },
         {
           "wort": "im",
-          "start": 3.469,
-          "ende": 3.576
+          "start": 3.224,
+          "ende": 3.323
         },
         {
           "wort": "alten",
-          "start": 3.629,
-          "ende": 3.896
+          "start": 3.372,
+          "ende": 3.619
         },
         {
           "wort": "Zimmer",
-          "start": 3.942,
-          "ende": 4.216
+          "start": 3.662,
+          "ende": 3.915
         },
         {
           "wort": "vorhattest,",
-          "start": 4.277,
-          "ende": 4.936
+          "start": 3.971,
+          "ende": 4.582
         },
         {
           "wort": "ist",
-          "start": 4.957,
-          "ende": 5.016
+          "start": 4.6,
+          "ende": 4.656
         },
         {
           "wort": "dann",
-          "start": 5.048,
-          "ende": 5.176
+          "start": 4.686,
+          "ende": 4.804
         },
         {
           "wort": "schwerer",
-          "start": 5.223,
-          "ende": 5.576
+          "start": 4.847,
+          "ende": 5.175
         },
         {
           "wort": "abzurufen.",
-          "start": 5.63,
-          "ende": 6.377
+          "start": 5.224,
+          "ende": 5.915
         }
       ]
     },
@@ -573,188 +574,188 @@
         }
       ],
       "sprechtext": "Das ist kein Fehler, sondern Ordnung. Dein Arbeitsgedächtnis hat nur wenig Platz. Indem es abschließt, was vorbei ist, macht es Platz für das, was jetzt kommt. Nur manchmal räumt es eben ein bisschen zu früh auf.",
-      "dauer": 13.06,
+      "dauer": 12.12,
       "audio": "audio/folge-16/szene-4.mp3",
       "woerter": [
         {
           "wort": "Das",
           "start": 0.15,
-          "ende": 0.31
+          "ende": 0.298
         },
         {
           "wort": "ist",
-          "start": 0.33,
-          "ende": 0.39
+          "start": 0.317,
+          "ende": 0.372
         },
         {
           "wort": "kein",
-          "start": 0.438,
-          "ende": 0.63
+          "start": 0.417,
+          "ende": 0.594
         },
         {
           "wort": "Fehler,",
-          "start": 0.687,
-          "ende": 1.19
+          "start": 0.647,
+          "ende": 1.113
         },
         {
           "wort": "sondern",
-          "start": 1.23,
-          "ende": 1.51
+          "start": 1.15,
+          "ende": 1.409
         },
         {
           "wort": "Ordnung.",
-          "start": 1.563,
-          "ende": 2.07
+          "start": 1.458,
+          "ende": 1.928
         },
         {
           "wort": "Dein",
-          "start": 2.363,
-          "ende": 3.03
+          "start": 2.199,
+          "ende": 2.817
         },
         {
           "wort": "Arbeitsgedächtnis",
-          "start": 3.08,
-          "ende": 3.83
+          "start": 2.863,
+          "ende": 3.557
         },
         {
           "wort": "hat",
-          "start": 3.87,
-          "ende": 3.99
+          "start": 3.594,
+          "ende": 3.706
         },
         {
           "wort": "nur",
-          "start": 4.01,
-          "ende": 4.07
+          "start": 3.724,
+          "ende": 3.78
         },
         {
           "wort": "wenig",
-          "start": 4.11,
-          "ende": 4.31
+          "start": 3.817,
+          "ende": 4.002
         },
         {
           "wort": "Platz.",
-          "start": 4.39,
-          "ende": 4.95
+          "start": 4.076,
+          "ende": 4.594
         },
         {
           "wort": "Indem",
-          "start": 5.11,
-          "ende": 5.67
+          "start": 4.743,
+          "ende": 5.261
         },
         {
           "wort": "es",
-          "start": 5.723,
-          "ende": 5.83
+          "start": 5.31,
+          "ende": 5.409
         },
         {
           "wort": "abschließt,",
-          "start": 5.89,
-          "ende": 6.39
+          "start": 5.465,
+          "ende": 5.928
         },
         {
           "wort": "was",
-          "start": 6.41,
-          "ende": 6.47
+          "start": 5.946,
+          "ende": 6.002
         },
         {
           "wort": "vorbei",
-          "start": 6.53,
-          "ende": 6.87
+          "start": 6.057,
+          "ende": 6.372
         },
         {
           "wort": "ist,",
-          "start": 6.95,
-          "ende": 7.35
+          "start": 6.446,
+          "ende": 6.817
         },
         {
           "wort": "macht",
-          "start": 7.377,
-          "ende": 7.51
+          "start": 6.842,
+          "ende": 6.965
         },
         {
           "wort": "es",
-          "start": 7.537,
-          "ende": 7.59
+          "start": 6.99,
+          "ende": 7.039
         },
         {
           "wort": "Platz",
-          "start": 7.643,
-          "ende": 7.91
+          "start": 7.088,
+          "ende": 7.335
         },
         {
           "wort": "für",
-          "start": 7.93,
-          "ende": 7.99
+          "start": 7.354,
+          "ende": 7.409
         },
         {
           "wort": "das,",
-          "start": 8.07,
-          "ende": 8.47
+          "start": 7.483,
+          "ende": 7.854
         },
         {
           "wort": "was",
-          "start": 8.51,
-          "ende": 8.63
+          "start": 7.891,
+          "ende": 8.002
         },
         {
           "wort": "jetzt",
-          "start": 8.67,
-          "ende": 8.87
+          "start": 8.039,
+          "ende": 8.224
         },
         {
           "wort": "kommt.",
-          "start": 8.937,
-          "ende": 9.35
+          "start": 8.286,
+          "ende": 8.669
         },
         {
           "wort": "Nur",
-          "start": 9.61,
-          "ende": 10.39
+          "start": 8.909,
+          "ende": 9.631
         },
         {
           "wort": "manchmal",
-          "start": 10.43,
-          "ende": 10.79
+          "start": 9.669,
+          "ende": 10.002
         },
         {
           "wort": "räumt",
-          "start": 10.83,
-          "ende": 11.11
+          "start": 10.039,
+          "ende": 10.298
         },
         {
           "wort": "es",
-          "start": 11.137,
-          "ende": 11.19
+          "start": 10.323,
+          "ende": 10.372
         },
         {
           "wort": "eben",
-          "start": 11.222,
-          "ende": 11.35
+          "start": 10.402,
+          "ende": 10.52
         },
         {
           "wort": "ein",
-          "start": 11.39,
-          "ende": 11.51
+          "start": 10.557,
+          "ende": 10.669
         },
         {
           "wort": "bisschen",
-          "start": 11.55,
-          "ende": 11.83
+          "start": 10.706,
+          "ende": 10.965
         },
         {
           "wort": "zu",
-          "start": 11.883,
-          "ende": 11.99
+          "start": 11.014,
+          "ende": 11.113
         },
         {
           "wort": "früh",
-          "start": 12.043,
-          "ende": 12.31
+          "start": 11.162,
+          "ende": 11.409
         },
         {
           "wort": "auf.",
-          "start": 12.39,
-          "ende": 12.71
+          "start": 11.483,
+          "ende": 11.78
         }
       ]
     },
@@ -779,128 +780,128 @@
         }
       ],
       "sprechtext": "Du sitzt auf der Couch und denkst: Ich hol mir die Schere. In der Küche stehst du vor der Schublade, und alles ist weg.",
-      "dauer": 7.92,
+      "dauer": 7.37,
       "audio": "audio/folge-16/boom/szene-5a.mp3",
       "woerter": [
         {
           "wort": "Du",
           "start": 0.15,
-          "ende": 0.23
+          "ende": 0.224
         },
         {
           "wort": "sitzt",
-          "start": 0.29,
-          "ende": 0.55
+          "start": 0.28,
+          "ende": 0.52
         },
         {
           "wort": "auf",
-          "start": 0.57,
-          "ende": 0.63
+          "start": 0.539,
+          "ende": 0.594
         },
         {
           "wort": "der",
-          "start": 0.67,
-          "ende": 0.79
+          "start": 0.631,
+          "ende": 0.743
         },
         {
           "wort": "Couch",
-          "start": 0.843,
-          "ende": 1.11
+          "start": 0.792,
+          "ende": 1.039
         },
         {
           "wort": "und",
-          "start": 1.15,
-          "ende": 1.27
+          "start": 1.076,
+          "ende": 1.187
         },
         {
           "wort": "denkst:",
-          "start": 1.31,
-          "ende": 1.75
+          "start": 1.224,
+          "ende": 1.631
         },
         {
           "wort": "Ich",
-          "start": 1.91,
-          "ende": 2.39
+          "start": 1.78,
+          "ende": 2.224
         },
         {
           "wort": "hol",
-          "start": 2.43,
-          "ende": 2.55
+          "start": 2.261,
+          "ende": 2.372
         },
         {
           "wort": "mir",
-          "start": 2.57,
-          "ende": 2.63
+          "start": 2.391,
+          "ende": 2.446
         },
         {
           "wort": "die",
-          "start": 2.67,
-          "ende": 2.79
+          "start": 2.483,
+          "ende": 2.594
         },
         {
           "wort": "Schere.",
-          "start": 2.83,
-          "ende": 3.35
+          "start": 2.631,
+          "ende": 3.113
         },
         {
           "wort": "In",
-          "start": 3.697,
-          "ende": 4.39
+          "start": 3.434,
+          "ende": 4.076
         },
         {
           "wort": "der",
-          "start": 4.43,
-          "ende": 4.55
+          "start": 4.113,
+          "ende": 4.224
         },
         {
           "wort": "Küche",
-          "start": 4.603,
-          "ende": 4.87
+          "start": 4.273,
+          "ende": 4.52
         },
         {
           "wort": "stehst",
-          "start": 4.897,
-          "ende": 5.11
+          "start": 4.545,
+          "ende": 4.743
         },
         {
           "wort": "du",
-          "start": 5.137,
-          "ende": 5.19
+          "start": 4.768,
+          "ende": 4.817
         },
         {
           "wort": "vor",
-          "start": 5.23,
-          "ende": 5.35
+          "start": 4.854,
+          "ende": 4.965
         },
         {
           "wort": "der",
-          "start": 5.37,
-          "ende": 5.43
+          "start": 4.983,
+          "ende": 5.039
         },
         {
           "wort": "Schublade,",
-          "start": 5.45,
-          "ende": 6.47
+          "start": 5.057,
+          "ende": 6.002
         },
         {
           "wort": "und",
-          "start": 6.51,
-          "ende": 6.63
+          "start": 6.039,
+          "ende": 6.15
         },
         {
           "wort": "alles",
-          "start": 6.683,
-          "ende": 6.95
+          "start": 6.199,
+          "ende": 6.446
         },
         {
           "wort": "ist",
-          "start": 6.99,
-          "ende": 7.11
+          "start": 6.483,
+          "ende": 6.594
         },
         {
           "wort": "weg.",
-          "start": 7.17,
-          "ende": 7.43
+          "start": 6.65,
+          "ende": 6.891
         }
       ]
     },
@@ -926,133 +927,133 @@
         }
       ],
       "sprechtext": "Zurück auf der Couch siehst du das Paket, und plötzlich ist es wieder da: die Schere! Was du dort siehst, erinnert dich an deinen Plan.",
-      "dauer": 9.87,
+      "dauer": 9.17,
       "audio": "audio/folge-16/boom/szene-5b.mp3",
       "woerter": [
         {
           "wort": "Zurück",
-          "start": 0.29,
-          "ende": 1.21
+          "start": 0.28,
+          "ende": 1.131
         },
         {
           "wort": "auf",
-          "start": 1.25,
-          "ende": 1.37
+          "start": 1.169,
+          "ende": 1.28
         },
         {
           "wort": "der",
-          "start": 1.39,
-          "ende": 1.45
+          "start": 1.298,
+          "ende": 1.354
         },
         {
           "wort": "Couch",
-          "start": 1.53,
-          "ende": 1.93
+          "start": 1.428,
+          "ende": 1.798
         },
         {
           "wort": "siehst",
-          "start": 1.99,
-          "ende": 2.25
+          "start": 1.854,
+          "ende": 2.094
         },
         {
           "wort": "du",
-          "start": 2.277,
-          "ende": 2.33
+          "start": 2.119,
+          "ende": 2.169
         },
         {
           "wort": "das",
-          "start": 2.37,
-          "ende": 2.49
+          "start": 2.206,
+          "ende": 2.317
         },
         {
           "wort": "Paket,",
-          "start": 2.53,
-          "ende": 3.05
+          "start": 2.354,
+          "ende": 2.835
         },
         {
           "wort": "und",
-          "start": 3.19,
-          "ende": 3.61
+          "start": 2.965,
+          "ende": 3.354
         },
         {
           "wort": "plötzlich",
-          "start": 3.637,
-          "ende": 4.09
+          "start": 3.379,
+          "ende": 3.798
         },
         {
           "wort": "ist",
-          "start": 4.13,
-          "ende": 4.25
+          "start": 3.835,
+          "ende": 3.946
         },
         {
           "wort": "es",
-          "start": 4.277,
-          "ende": 4.33
+          "start": 3.971,
+          "ende": 4.02
         },
         {
           "wort": "wieder",
-          "start": 4.364,
-          "ende": 4.57
+          "start": 4.052,
+          "ende": 4.243
         },
         {
           "wort": "da:",
-          "start": 4.65,
-          "ende": 4.89
+          "start": 4.317,
+          "ende": 4.539
         },
         {
           "wort": "die",
-          "start": 5.03,
-          "ende": 5.45
+          "start": 4.669,
+          "ende": 5.057
         },
         {
           "wort": "Schere!",
-          "start": 5.51,
-          "ende": 6.09
+          "start": 5.113,
+          "ende": 5.65
         },
         {
           "wort": "Was",
-          "start": 6.39,
-          "ende": 7.29
+          "start": 5.928,
+          "ende": 6.761
         },
         {
           "wort": "du",
-          "start": 7.317,
-          "ende": 7.37
+          "start": 6.786,
+          "ende": 6.835
         },
         {
           "wort": "dort",
-          "start": 7.418,
-          "ende": 7.61
+          "start": 6.88,
+          "ende": 7.057
         },
         {
           "wort": "siehst,",
-          "start": 7.65,
-          "ende": 8.09
+          "start": 7.094,
+          "ende": 7.502
         },
         {
           "wort": "erinnert",
-          "start": 8.143,
-          "ende": 8.41
+          "start": 7.551,
+          "ende": 7.798
         },
         {
           "wort": "dich",
-          "start": 8.442,
-          "ende": 8.57
+          "start": 7.828,
+          "ende": 7.946
         },
         {
           "wort": "an",
-          "start": 8.597,
-          "ende": 8.65
+          "start": 7.971,
+          "ende": 8.02
         },
         {
           "wort": "deinen",
-          "start": 8.677,
-          "ende": 8.89
+          "start": 8.045,
+          "ende": 8.243
         },
         {
           "wort": "Plan.",
-          "start": 8.986,
-          "ende": 9.53
+          "start": 8.331,
+          "ende": 8.835
         }
       ]
     },
@@ -1074,203 +1075,203 @@
         }
       ],
       "sprechtext": "Merk dir: Du bist nicht vergesslich, dein Gehirn sortiert nur. Ein Trick aus dem Alltag: Sag dir dein Ziel auf dem Weg leise vor. Und wenn es trotzdem weg ist, schau dich da um, wo du die Idee hattest.",
-      "dauer": 13.37,
+      "dauer": 12.43,
       "audio": "audio/folge-16/szene-6.mp3",
       "woerter": [
         {
           "wort": "Merk",
-          "start": 0.358,
-          "ende": 0.39
+          "start": 0.343,
+          "ende": 0.372
         },
         {
           "wort": "dir:",
-          "start": 0.45,
-          "ende": 0.71
+          "start": 0.428,
+          "ende": 0.669
         },
         {
           "wort": "Du",
-          "start": 0.87,
-          "ende": 1.19
+          "start": 0.817,
+          "ende": 1.113
         },
         {
           "wort": "bist",
-          "start": 1.238,
-          "ende": 1.43
+          "start": 1.157,
+          "ende": 1.335
         },
         {
           "wort": "nicht",
-          "start": 1.457,
-          "ende": 1.59
+          "start": 1.36,
+          "ende": 1.483
         },
         {
           "wort": "vergesslich,",
-          "start": 1.638,
-          "ende": 2.47
+          "start": 1.528,
+          "ende": 2.298
         },
         {
           "wort": "dein",
-          "start": 2.502,
-          "ende": 2.63
+          "start": 2.328,
+          "ende": 2.446
         },
         {
           "wort": "Gehirn",
-          "start": 2.67,
-          "ende": 2.95
+          "start": 2.483,
+          "ende": 2.743
         },
         {
           "wort": "sortiert",
-          "start": 2.998,
-          "ende": 3.43
+          "start": 2.787,
+          "ende": 3.187
         },
         {
           "wort": "nur.",
-          "start": 3.49,
-          "ende": 4.15
+          "start": 3.243,
+          "ende": 3.854
         },
         {
           "wort": "Ein",
-          "start": 4.27,
-          "ende": 4.63
+          "start": 3.965,
+          "ende": 4.298
         },
         {
           "wort": "Trick",
-          "start": 4.67,
-          "ende": 4.87
+          "start": 4.335,
+          "ende": 4.52
         },
         {
           "wort": "aus",
-          "start": 4.91,
-          "ende": 5.03
+          "start": 4.557,
+          "ende": 4.669
         },
         {
           "wort": "dem",
-          "start": 5.05,
-          "ende": 5.11
+          "start": 4.687,
+          "ende": 4.743
         },
         {
           "wort": "Alltag:",
-          "start": 5.17,
-          "ende": 6.07
+          "start": 4.798,
+          "ende": 5.631
         },
         {
           "wort": "Sag",
-          "start": 6.17,
-          "ende": 6.47
+          "start": 5.724,
+          "ende": 6.002
         },
         {
           "wort": "dir",
-          "start": 6.51,
-          "ende": 6.63
+          "start": 6.039,
+          "ende": 6.15
         },
         {
           "wort": "dein",
-          "start": 6.662,
-          "ende": 6.79
+          "start": 6.18,
+          "ende": 6.298
         },
         {
           "wort": "Ziel",
-          "start": 6.838,
-          "ende": 7.03
+          "start": 6.343,
+          "ende": 6.52
         },
         {
           "wort": "auf",
-          "start": 7.07,
-          "ende": 7.19
+          "start": 6.557,
+          "ende": 6.669
         },
         {
           "wort": "dem",
-          "start": 7.23,
-          "ende": 7.35
+          "start": 6.706,
+          "ende": 6.817
         },
         {
           "wort": "Weg",
-          "start": 7.41,
-          "ende": 7.59
+          "start": 6.872,
+          "ende": 7.039
         },
         {
           "wort": "leise",
-          "start": 7.643,
-          "ende": 7.91
+          "start": 7.088,
+          "ende": 7.335
         },
         {
           "wort": "vor.",
-          "start": 8.03,
-          "ende": 8.47
+          "start": 7.446,
+          "ende": 7.854
         },
         {
           "wort": "Und",
-          "start": 8.61,
-          "ende": 9.03
+          "start": 7.983,
+          "ende": 8.372
         },
         {
           "wort": "wenn",
-          "start": 9.046,
-          "ende": 9.11
+          "start": 8.387,
+          "ende": 8.446
         },
         {
           "wort": "es",
-          "start": 9.163,
-          "ende": 9.27
+          "start": 8.495,
+          "ende": 8.594
         },
         {
           "wort": "trotzdem",
-          "start": 9.323,
-          "ende": 9.67
+          "start": 8.644,
+          "ende": 8.965
         },
         {
           "wort": "weg",
-          "start": 9.73,
-          "ende": 9.91
+          "start": 9.02,
+          "ende": 9.187
         },
         {
           "wort": "ist,",
-          "start": 9.97,
-          "ende": 10.63
+          "start": 9.243,
+          "ende": 9.854
         },
         {
           "wort": "schau",
-          "start": 10.65,
-          "ende": 10.79
+          "start": 9.872,
+          "ende": 10.002
         },
         {
           "wort": "dich",
-          "start": 10.838,
-          "ende": 11.03
+          "start": 10.046,
+          "ende": 10.224
         },
         {
           "wort": "da",
-          "start": 11.083,
-          "ende": 11.19
+          "start": 10.273,
+          "ende": 10.372
         },
         {
           "wort": "um,",
-          "start": 11.297,
-          "ende": 11.75
+          "start": 10.471,
+          "ende": 10.891
         },
         {
           "wort": "wo",
-          "start": 11.777,
-          "ende": 11.83
+          "start": 10.916,
+          "ende": 10.965
         },
         {
           "wort": "du",
-          "start": 11.883,
-          "ende": 11.99
+          "start": 11.014,
+          "ende": 11.113
         },
         {
           "wort": "die",
-          "start": 12.01,
-          "ende": 12.07
+          "start": 11.131,
+          "ende": 11.187
         },
         {
           "wort": "Idee",
-          "start": 12.13,
-          "ende": 12.39
+          "start": 11.243,
+          "ende": 11.483
         },
         {
           "wort": "hattest.",
-          "start": 12.43,
-          "ende": 13.03
+          "start": 11.52,
+          "ende": 12.076
         }
       ]
     },
@@ -1285,108 +1286,108 @@
         }
       ],
       "sprechtext": "In welchem Zimmer vergisst du am häufigsten, was du wolltest? Schreib es in die Kommentare und folg mir für mehr.",
-      "dauer": 6.32,
+      "dauer": 5.9,
       "audio": "audio/folge-16/szene-7.mp3",
       "woerter": [
         {
           "wort": "In",
           "start": 0.15,
-          "ende": 0.23
+          "ende": 0.224
         },
         {
           "wort": "welchem",
-          "start": 0.27,
-          "ende": 0.55
+          "start": 0.261,
+          "ende": 0.52
         },
         {
           "wort": "Zimmer",
-          "start": 0.596,
-          "ende": 0.87
+          "start": 0.563,
+          "ende": 0.817
         },
         {
           "wort": "vergisst",
-          "start": 0.918,
-          "ende": 1.27
+          "start": 0.861,
+          "ende": 1.187
         },
         {
           "wort": "du",
-          "start": 1.297,
-          "ende": 1.35
+          "start": 1.212,
+          "ende": 1.261
         },
         {
           "wort": "am",
-          "start": 1.377,
-          "ende": 1.43
+          "start": 1.286,
+          "ende": 1.335
         },
         {
           "wort": "häufigsten,",
-          "start": 1.483,
-          "ende": 2.07
+          "start": 1.384,
+          "ende": 1.928
         },
         {
           "wort": "was",
-          "start": 2.09,
-          "ende": 2.15
+          "start": 1.946,
+          "ende": 2.002
         },
         {
           "wort": "du",
-          "start": 2.203,
-          "ende": 2.31
+          "start": 2.051,
+          "ende": 2.15
         },
         {
           "wort": "wolltest?",
-          "start": 2.342,
-          "ende": 2.95
+          "start": 2.18,
+          "ende": 2.743
         },
         {
           "wort": "Schreib",
-          "start": 3.15,
-          "ende": 3.91
+          "start": 2.928,
+          "ende": 3.631
         },
         {
           "wort": "es",
-          "start": 3.937,
-          "ende": 3.99
+          "start": 3.656,
+          "ende": 3.706
         },
         {
           "wort": "in",
-          "start": 4.017,
-          "ende": 4.07
+          "start": 3.731,
+          "ende": 3.78
         },
         {
           "wort": "die",
-          "start": 4.09,
-          "ende": 4.15
+          "start": 3.798,
+          "ende": 3.854
         },
         {
           "wort": "Kommentare",
-          "start": 4.19,
-          "ende": 4.79
+          "start": 3.891,
+          "ende": 4.446
         },
         {
           "wort": "und",
-          "start": 4.85,
-          "ende": 5.03
+          "start": 4.502,
+          "ende": 4.669
         },
         {
           "wort": "folg",
-          "start": 5.09,
-          "ende": 5.35
+          "start": 4.724,
+          "ende": 4.965
         },
         {
           "wort": "mir",
-          "start": 5.37,
-          "ende": 5.43
+          "start": 4.983,
+          "ende": 5.039
         },
         {
           "wort": "für",
-          "start": 5.47,
-          "ende": 5.59
+          "start": 5.076,
+          "ende": 5.187
         },
         {
           "wort": "mehr.",
-          "start": 5.638,
-          "ende": 5.99
+          "start": 5.231,
+          "ende": 5.557
         }
       ]
     }

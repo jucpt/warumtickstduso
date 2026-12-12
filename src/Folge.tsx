@@ -23,7 +23,14 @@ export const FolgeVideo: React.FC<{ folge: Folge }> = ({ folge }) => {
       <Hintergrund />
       <Branding nummer={folge.nummer} />
       <Fortschritt gesamtFrames={gesamt} boom={folge.boom} />
-      {folge.musik ? <Audio src={staticFile(folge.musik)} volume={0.08} loop /> : null}
+      {folge.musik ? (
+        <Audio
+          src={staticFile(folge.musik)}
+          loop
+          // leise unter der Stimme (ca. 18 dB darunter), am Ende 1,5 s ausblenden
+          volume={(f) => 0.08 * Math.min(1, Math.max(0, (gesamt - f) / 45))}
+        />
+      ) : null}
       {folge.szenen.map((szene, i) => {
         const dauerFrames = szenenFrames(szene);
         const von = start;

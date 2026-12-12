@@ -2,6 +2,7 @@
   "nummer": 19,
   "thema": "Fremdeln: Warum Babys plötzlich bei Fremden weinen",
   "variante": "boom",
+  "musik": "musik/marimba.mp3",
   "boom": true,
   "szenen": [
     {
@@ -25,38 +26,38 @@
         }
       ],
       "sprechtext": "Dein Baby weint plötzlich bei Oma?",
-      "dauer": 2.48,
+      "dauer": 2.35,
       "audio": "audio/folge-19/szene-1.mp3",
       "woerter": [
         {
           "wort": "Dein",
-          "start": 0.217,
-          "ende": 0.31
+          "start": 0.212,
+          "ende": 0.298
         },
         {
           "wort": "Baby",
-          "start": 0.374,
-          "ende": 0.63
+          "start": 0.357,
+          "ende": 0.594
         },
         {
           "wort": "weint",
-          "start": 0.71,
-          "ende": 1.03
+          "start": 0.669,
+          "ende": 0.965
         },
         {
           "wort": "plötzlich",
-          "start": 1.057,
-          "ende": 1.43
+          "start": 0.99,
+          "ende": 1.335
         },
         {
           "wort": "bei",
-          "start": 1.47,
-          "ende": 1.59
+          "start": 1.372,
+          "ende": 1.483
         },
         {
           "wort": "Oma?",
-          "start": 1.71,
-          "ende": 2.15
+          "start": 1.594,
+          "ende": 2.002
         }
       ]
     },
@@ -78,113 +79,113 @@
         }
       ],
       "sprechtext": "Gestern hat es noch jeden angelächelt, und jetzt klammert es sich an dich, sobald jemand Fremdes kommt. Das nennt man Fremdeln.",
-      "dauer": 7.63,
+      "dauer": 7.11,
       "audio": "audio/folge-19/boom/szene-2a.mp3",
       "woerter": [
         {
           "wort": "Gestern",
           "start": 0.15,
-          "ende": 0.47
+          "ende": 0.446
         },
         {
           "wort": "hat",
-          "start": 0.51,
-          "ende": 0.63
+          "start": 0.483,
+          "ende": 0.594
         },
         {
           "wort": "es",
-          "start": 0.657,
-          "ende": 0.71
+          "start": 0.619,
+          "ende": 0.669
         },
         {
           "wort": "noch",
-          "start": 0.742,
-          "ende": 0.87
+          "start": 0.698,
+          "ende": 0.817
         },
         {
           "wort": "jeden",
-          "start": 0.923,
-          "ende": 1.19
+          "start": 0.866,
+          "ende": 1.113
         },
         {
           "wort": "angelächelt,",
-          "start": 1.243,
-          "ende": 2.15
+          "start": 1.162,
+          "ende": 2.002
         },
         {
           "wort": "und",
-          "start": 2.19,
-          "ende": 2.31
+          "start": 2.039,
+          "ende": 2.15
         },
         {
           "wort": "jetzt",
-          "start": 2.35,
-          "ende": 2.55
+          "start": 2.187,
+          "ende": 2.372
         },
         {
           "wort": "klammert",
-          "start": 2.603,
-          "ende": 2.95
+          "start": 2.421,
+          "ende": 2.743
         },
         {
           "wort": "es",
-          "start": 2.977,
-          "ende": 3.03
+          "start": 2.768,
+          "ende": 2.817
         },
         {
           "wort": "sich",
-          "start": 3.062,
-          "ende": 3.19
+          "start": 2.846,
+          "ende": 2.965
         },
         {
           "wort": "an",
-          "start": 3.243,
-          "ende": 3.35
+          "start": 3.014,
+          "ende": 3.113
         },
         {
           "wort": "dich,",
-          "start": 3.398,
-          "ende": 3.91
+          "start": 3.157,
+          "ende": 3.631
         },
         {
           "wort": "sobald",
-          "start": 3.95,
-          "ende": 4.23
+          "start": 3.669,
+          "ende": 3.928
         },
         {
           "wort": "jemand",
-          "start": 4.264,
-          "ende": 4.47
+          "start": 3.959,
+          "ende": 4.15
         },
         {
           "wort": "Fremdes",
-          "start": 4.518,
-          "ende": 4.95
+          "start": 4.194,
+          "ende": 4.594
         },
         {
           "wort": "kommt.",
-          "start": 5.003,
-          "ende": 5.35
+          "start": 4.644,
+          "ende": 4.965
         },
         {
           "wort": "Das",
-          "start": 5.51,
-          "ende": 5.99
+          "start": 5.113,
+          "ende": 5.557
         },
         {
           "wort": "nennt",
-          "start": 6.01,
-          "ende": 6.15
+          "start": 5.576,
+          "ende": 5.706
         },
         {
           "wort": "man",
-          "start": 6.17,
-          "ende": 6.23
+          "start": 5.724,
+          "ende": 5.78
         },
         {
           "wort": "Fremdeln.",
-          "start": 6.294,
-          "ende": 7.23
+          "start": 5.839,
+          "ende": 6.706
         }
       ]
     },
@@ -211,83 +212,83 @@
         }
       ],
       "sprechtext": "Der Arzt René Spitz sprach von der Achtmonatsangst, weil sie oft um diese Zeit beginnt.",
-      "dauer": 5.75,
+      "dauer": 5.36,
       "audio": "audio/folge-19/boom/szene-2b.mp3",
       "woerter": [
         {
           "wort": "Der",
-          "start": 0.205,
-          "ende": 0.535
+          "start": 0.201,
+          "ende": 0.506
         },
         {
           "wort": "Arzt",
-          "start": 0.615,
-          "ende": 0.855
+          "start": 0.581,
+          "ende": 0.803
         },
         {
           "wort": "René",
-          "start": 0.915,
-          "ende": 1.175
+          "start": 0.858,
+          "ende": 1.099
         },
         {
           "wort": "Spitz",
-          "start": 1.228,
-          "ende": 1.575
+          "start": 1.148,
+          "ende": 1.469
         },
         {
           "wort": "sprach",
-          "start": 1.635,
-          "ende": 1.975
+          "start": 1.525,
+          "ende": 1.84
         },
         {
           "wort": "von",
-          "start": 2.015,
-          "ende": 2.135
+          "start": 1.877,
+          "ende": 1.988
         },
         {
           "wort": "der",
-          "start": 2.175,
-          "ende": 2.295
+          "start": 2.025,
+          "ende": 2.136
         },
         {
           "wort": "Achtmonatsangst,",
-          "start": 2.375,
-          "ende": 3.735
+          "start": 2.21,
+          "ende": 3.469
         },
         {
           "wort": "weil",
-          "start": 3.767,
-          "ende": 3.895
+          "start": 3.499,
+          "ende": 3.618
         },
         {
           "wort": "sie",
-          "start": 3.935,
-          "ende": 4.055
+          "start": 3.655,
+          "ende": 3.766
         },
         {
           "wort": "oft",
-          "start": 4.095,
-          "ende": 4.215
+          "start": 3.803,
+          "ende": 3.914
         },
         {
           "wort": "um",
-          "start": 4.268,
-          "ende": 4.375
+          "start": 3.963,
+          "ende": 4.062
         },
         {
           "wort": "diese",
-          "start": 4.402,
-          "ende": 4.535
+          "start": 4.087,
+          "ende": 4.21
         },
         {
           "wort": "Zeit",
-          "start": 4.599,
-          "ende": 4.855
+          "start": 4.269,
+          "ende": 4.506
         },
         {
           "wort": "beginnt.",
-          "start": 4.895,
-          "ende": 5.415
+          "start": 4.544,
+          "ende": 5.025
         }
       ]
     },
@@ -316,163 +317,163 @@
         }
       ],
       "sprechtext": "Fremdeln ist ein Entwicklungsschritt. Dein Baby kann jetzt vertraute und fremde Gesichter sicher unterscheiden. Und es hat gelernt: Bei dir bin ich sicher. Wer fremd ist, wird erst mal genau geprüft.",
-      "dauer": 12.64,
+      "dauer": 11.76,
       "audio": "audio/folge-19/szene-3.mp3",
       "woerter": [
         {
           "wort": "Fremdeln",
           "start": 0.15,
-          "ende": 0.63
+          "ende": 0.594
         },
         {
           "wort": "ist",
-          "start": 0.69,
-          "ende": 0.87
+          "start": 0.65,
+          "ende": 0.817
         },
         {
           "wort": "ein",
-          "start": 0.89,
-          "ende": 0.95
+          "start": 0.835,
+          "ende": 0.891
         },
         {
           "wort": "Entwicklungsschritt.",
-          "start": 0.99,
-          "ende": 1.831
+          "start": 0.928,
+          "ende": 1.706
         },
         {
           "wort": "Dein",
-          "start": 2.07,
-          "ende": 2.63
+          "start": 1.928,
+          "ende": 2.446
         },
         {
           "wort": "Baby",
-          "start": 2.678,
-          "ende": 2.87
+          "start": 2.491,
+          "ende": 2.669
         },
         {
           "wort": "kann",
-          "start": 2.918,
-          "ende": 3.11
+          "start": 2.713,
+          "ende": 2.891
         },
         {
           "wort": "jetzt",
-          "start": 3.137,
-          "ende": 3.27
+          "start": 2.916,
+          "ende": 3.039
         },
         {
           "wort": "vertraute",
-          "start": 3.31,
-          "ende": 3.83
+          "start": 3.076,
+          "ende": 3.557
         },
         {
           "wort": "und",
-          "start": 3.87,
-          "ende": 3.99
+          "start": 3.594,
+          "ende": 3.706
         },
         {
           "wort": "fremde",
-          "start": 4.038,
-          "ende": 4.31
+          "start": 3.75,
+          "ende": 4.002
         },
         {
           "wort": "Gesichter",
-          "start": 4.37,
-          "ende": 4.79
+          "start": 4.057,
+          "ende": 4.446
         },
         {
           "wort": "sicher",
-          "start": 4.836,
-          "ende": 5.11
+          "start": 4.489,
+          "ende": 4.743
         },
         {
           "wort": "unterscheiden.",
-          "start": 5.156,
-          "ende": 5.91
+          "start": 4.785,
+          "ende": 5.483
         },
         {
           "wort": "Und",
-          "start": 6.07,
-          "ende": 6.55
+          "start": 5.631,
+          "ende": 6.076
         },
         {
           "wort": "es",
-          "start": 6.577,
-          "ende": 6.63
+          "start": 6.101,
+          "ende": 6.15
         },
         {
           "wort": "hat",
-          "start": 6.67,
-          "ende": 6.79
+          "start": 6.187,
+          "ende": 6.298
         },
         {
           "wort": "gelernt:",
-          "start": 6.83,
-          "ende": 7.35
+          "start": 6.335,
+          "ende": 6.817
         },
         {
           "wort": "Bei",
-          "start": 7.49,
-          "ende": 7.91
+          "start": 6.946,
+          "ende": 7.335
         },
         {
           "wort": "dir",
-          "start": 7.99,
-          "ende": 8.23
+          "start": 7.409,
+          "ende": 7.631
         },
         {
           "wort": "bin",
-          "start": 8.29,
-          "ende": 8.47
+          "start": 7.687,
+          "ende": 7.854
         },
         {
           "wort": "ich",
-          "start": 8.51,
-          "ende": 8.63
+          "start": 7.891,
+          "ende": 8.002
         },
         {
           "wort": "sicher.",
-          "start": 8.687,
-          "ende": 9.11
+          "start": 8.055,
+          "ende": 8.446
         },
         {
           "wort": "Wer",
-          "start": 9.29,
-          "ende": 9.83
+          "start": 8.613,
+          "ende": 9.113
         },
         {
           "wort": "fremd",
-          "start": 9.894,
-          "ende": 10.23
+          "start": 9.172,
+          "ende": 9.483
         },
         {
           "wort": "ist,",
-          "start": 10.31,
-          "ende": 10.71
+          "start": 9.557,
+          "ende": 9.928
         },
         {
           "wort": "wird",
-          "start": 10.742,
-          "ende": 10.87
+          "start": 9.957,
+          "ende": 10.076
         },
         {
           "wort": "erst",
-          "start": 10.902,
-          "ende": 11.03
+          "start": 10.106,
+          "ende": 10.224
         },
         {
           "wort": "mal",
-          "start": 11.07,
-          "ende": 11.19
+          "start": 10.261,
+          "ende": 10.372
         },
         {
           "wort": "genau",
-          "start": 11.243,
-          "ende": 11.51
+          "start": 10.421,
+          "ende": 10.669
         },
         {
           "wort": "geprüft.",
-          "start": 11.563,
-          "ende": 12.31
+          "start": 10.718,
+          "ende": 11.409
         }
       ]
     },
@@ -494,133 +495,133 @@
         }
       ],
       "sprechtext": "Spannend: Dein Baby schaut dabei zu dir. In einem bekannten Experiment krabbelten Babys auf eine Glasplatte zu, unter der es scheinbar in die Tiefe ging.",
-      "dauer": 10.06,
+      "dauer": 9.35,
       "audio": "audio/folge-19/boom/szene-4a.mp3",
       "woerter": [
         {
           "wort": "Spannend:",
           "start": 0.15,
-          "ende": 0.95
+          "ende": 0.891
         },
         {
           "wort": "Dein",
-          "start": 0.977,
-          "ende": 1.11
+          "start": 0.916,
+          "ende": 1.039
         },
         {
           "wort": "Baby",
-          "start": 1.19,
-          "ende": 1.51
+          "start": 1.113,
+          "ende": 1.409
         },
         {
           "wort": "schaut",
-          "start": 1.57,
-          "ende": 1.91
+          "start": 1.465,
+          "ende": 1.78
         },
         {
           "wort": "dabei",
-          "start": 1.95,
-          "ende": 2.15
+          "start": 1.817,
+          "ende": 2.002
         },
         {
           "wort": "zu",
-          "start": 2.23,
-          "ende": 2.39
+          "start": 2.076,
+          "ende": 2.224
         },
         {
           "wort": "dir.",
-          "start": 2.47,
-          "ende": 2.79
+          "start": 2.298,
+          "ende": 2.594
         },
         {
           "wort": "In",
-          "start": 3.163,
-          "ende": 3.91
+          "start": 2.94,
+          "ende": 3.631
         },
         {
           "wort": "einem",
-          "start": 3.937,
-          "ende": 4.07
+          "start": 3.656,
+          "ende": 3.78
         },
         {
           "wort": "bekannten",
-          "start": 4.11,
-          "ende": 4.55
+          "start": 3.817,
+          "ende": 4.224
         },
         {
           "wort": "Experiment",
-          "start": 4.601,
-          "ende": 5.11
+          "start": 4.271,
+          "ende": 4.743
         },
         {
           "wort": "krabbelten",
-          "start": 5.163,
-          "ende": 5.59
+          "start": 4.792,
+          "ende": 5.187
         },
         {
           "wort": "Babys",
-          "start": 5.65,
-          "ende": 5.91
+          "start": 5.243,
+          "ende": 5.483
         },
         {
           "wort": "auf",
-          "start": 5.95,
-          "ende": 6.07
+          "start": 5.52,
+          "ende": 5.631
         },
         {
           "wort": "eine",
-          "start": 6.102,
-          "ende": 6.23
+          "start": 5.661,
+          "ende": 5.78
         },
         {
           "wort": "Glasplatte",
-          "start": 6.326,
-          "ende": 6.95
+          "start": 5.869,
+          "ende": 6.446
         },
         {
           "wort": "zu,",
-          "start": 7.057,
-          "ende": 7.67
+          "start": 6.545,
+          "ende": 7.113
         },
         {
           "wort": "unter",
-          "start": 7.71,
-          "ende": 7.91
+          "start": 7.15,
+          "ende": 7.335
         },
         {
           "wort": "der",
-          "start": 7.95,
-          "ende": 8.07
+          "start": 7.372,
+          "ende": 7.483
         },
         {
           "wort": "es",
-          "start": 8.097,
-          "ende": 8.15
+          "start": 7.508,
+          "ende": 7.557
         },
         {
           "wort": "scheinbar",
-          "start": 8.19,
-          "ende": 8.55
+          "start": 7.594,
+          "ende": 7.928
         },
         {
           "wort": "in",
-          "start": 8.577,
-          "ende": 8.63
+          "start": 7.953,
+          "ende": 8.002
         },
         {
           "wort": "die",
-          "start": 8.65,
-          "ende": 8.71
+          "start": 8.02,
+          "ende": 8.076
         },
         {
           "wort": "Tiefe",
-          "start": 8.79,
-          "ende": 9.11
+          "start": 8.15,
+          "ende": 8.446
         },
         {
           "wort": "ging.",
-          "start": 9.174,
-          "ende": 9.51
+          "start": 8.506,
+          "ende": 8.817
         }
       ]
     },
@@ -652,108 +653,108 @@
         }
       ],
       "sprechtext": "Lächelte die Mutter, krabbelten die meisten weiter. Schaute sie ängstlich, krabbelte kein einziges Baby rüber. Dein Gesicht ist sein Kompass.",
-      "dauer": 10.53,
+      "dauer": 9.8,
       "audio": "audio/folge-19/boom/szene-4b.mp3",
       "woerter": [
         {
           "wort": "Lächelte",
-          "start": 0.35,
-          "ende": 1.07
+          "start": 0.335,
+          "ende": 1.002
         },
         {
           "wort": "die",
-          "start": 1.09,
-          "ende": 1.15
+          "start": 1.02,
+          "ende": 1.076
         },
         {
           "wort": "Mutter,",
-          "start": 1.19,
-          "ende": 1.87
+          "start": 1.113,
+          "ende": 1.743
         },
         {
           "wort": "krabbelten",
-          "start": 1.923,
-          "ende": 2.35
+          "start": 1.792,
+          "ende": 2.187
         },
         {
           "wort": "die",
-          "start": 2.37,
-          "ende": 2.43
+          "start": 2.206,
+          "ende": 2.261
         },
         {
           "wort": "meisten",
-          "start": 2.48,
-          "ende": 2.83
+          "start": 2.307,
+          "ende": 2.631
         },
         {
           "wort": "weiter.",
-          "start": 2.899,
-          "ende": 3.39
+          "start": 2.695,
+          "ende": 3.15
         },
         {
           "wort": "Schaute",
-          "start": 3.534,
-          "ende": 4.27
+          "start": 3.283,
+          "ende": 3.965
         },
         {
           "wort": "sie",
-          "start": 4.31,
-          "ende": 4.43
+          "start": 4.002,
+          "ende": 4.113
         },
         {
           "wort": "ängstlich,",
-          "start": 4.47,
-          "ende": 5.47
+          "start": 4.15,
+          "ende": 5.076
         },
         {
           "wort": "krabbelte",
-          "start": 5.523,
-          "ende": 5.87
+          "start": 5.125,
+          "ende": 5.446
         },
         {
           "wort": "kein",
-          "start": 5.918,
-          "ende": 6.11
+          "start": 5.491,
+          "ende": 5.669
         },
         {
           "wort": "einziges",
-          "start": 6.17,
-          "ende": 6.59
+          "start": 5.724,
+          "ende": 6.113
         },
         {
           "wort": "Baby",
-          "start": 6.654,
-          "ende": 6.91
+          "start": 6.172,
+          "ende": 6.409
         },
         {
           "wort": "rüber.",
-          "start": 6.95,
-          "ende": 7.39
+          "start": 6.446,
+          "ende": 6.854
         },
         {
           "wort": "Dein",
-          "start": 7.683,
-          "ende": 8.35
+          "start": 7.125,
+          "ende": 7.743
         },
         {
           "wort": "Gesicht",
-          "start": 8.39,
-          "ende": 8.83
+          "start": 7.78,
+          "ende": 8.187
         },
         {
           "wort": "ist",
-          "start": 8.93,
-          "ende": 9.23
+          "start": 8.28,
+          "ende": 8.557
         },
         {
           "wort": "sein",
-          "start": 9.278,
-          "ende": 9.47
+          "start": 8.602,
+          "ende": 8.78
         },
         {
           "wort": "Kompass.",
-          "start": 9.55,
-          "ende": 10.19
+          "start": 8.854,
+          "ende": 9.446
         }
       ]
     },
@@ -770,83 +771,83 @@
         }
       ],
       "sprechtext": "Oma kommt zu Besuch und will dein Baby sofort auf den Arm nehmen. Es schreit.",
-      "dauer": 5.09,
+      "dauer": 4.78,
       "audio": "audio/folge-19/boom/szene-5a.mp3",
       "woerter": [
         {
           "wort": "Oma",
           "start": 0.15,
-          "ende": 0.39
+          "ende": 0.372
         },
         {
           "wort": "kommt",
-          "start": 0.417,
-          "ende": 0.55
+          "start": 0.397,
+          "ende": 0.52
         },
         {
           "wort": "zu",
-          "start": 0.603,
-          "ende": 0.71
+          "start": 0.569,
+          "ende": 0.669
         },
         {
           "wort": "Besuch",
-          "start": 0.75,
-          "ende": 1.11
+          "start": 0.706,
+          "ende": 1.039
         },
         {
           "wort": "und",
-          "start": 1.19,
-          "ende": 1.43
+          "start": 1.113,
+          "ende": 1.335
         },
         {
           "wort": "will",
-          "start": 1.462,
-          "ende": 1.59
+          "start": 1.365,
+          "ende": 1.483
         },
         {
           "wort": "dein",
-          "start": 1.622,
-          "ende": 1.75
+          "start": 1.513,
+          "ende": 1.631
         },
         {
           "wort": "Baby",
-          "start": 1.798,
-          "ende": 1.99
+          "start": 1.676,
+          "ende": 1.854
         },
         {
           "wort": "sofort",
-          "start": 2.047,
-          "ende": 2.39
+          "start": 1.906,
+          "ende": 2.224
         },
         {
           "wort": "auf",
-          "start": 2.41,
-          "ende": 2.47
+          "start": 2.243,
+          "ende": 2.298
         },
         {
           "wort": "den",
-          "start": 2.51,
-          "ende": 2.63
+          "start": 2.335,
+          "ende": 2.446
         },
         {
           "wort": "Arm",
-          "start": 2.69,
-          "ende": 2.87
+          "start": 2.502,
+          "ende": 2.669
         },
         {
           "wort": "nehmen.",
-          "start": 2.916,
-          "ende": 3.27
+          "start": 2.711,
+          "ende": 3.039
         },
         {
           "wort": "Es",
-          "start": 3.457,
-          "ende": 3.83
+          "start": 3.212,
+          "ende": 3.557
         },
         {
           "wort": "schreit.",
-          "start": 3.87,
-          "ende": 4.71
+          "start": 3.594,
+          "ende": 4.372
         }
       ]
     },
@@ -872,183 +873,183 @@
         }
       ],
       "sprechtext": "Ein Tipp aus der Praxis: Halt dein Baby selbst, rede freundlich mit Oma und lass sie erst mal nur lächeln und mit einem Spielzeug winken. Dein Baby sieht: Du bist entspannt, also ist sie okay.",
-      "dauer": 13.09,
+      "dauer": 12.15,
       "audio": "audio/folge-19/boom/szene-5b.mp3",
       "woerter": [
         {
           "wort": "Ein",
-          "start": 0.2,
-          "ende": 0.5
+          "start": 0.196,
+          "ende": 0.474
         },
         {
           "wort": "Tipp",
-          "start": 0.54,
-          "ende": 0.66
+          "start": 0.511,
+          "ende": 0.622
         },
         {
           "wort": "aus",
-          "start": 0.7,
-          "ende": 0.82
+          "start": 0.659,
+          "ende": 0.77
         },
         {
           "wort": "der",
-          "start": 0.84,
-          "ende": 0.9
+          "start": 0.789,
+          "ende": 0.844
         },
         {
           "wort": "Praxis:",
-          "start": 0.953,
-          "ende": 1.54
+          "start": 0.894,
+          "ende": 1.437
         },
         {
           "wort": "Halt",
-          "start": 1.86,
-          "ende": 2.34
+          "start": 1.733,
+          "ende": 2.178
         },
         {
           "wort": "dein",
-          "start": 2.372,
-          "ende": 2.5
+          "start": 2.207,
+          "ende": 2.326
         },
         {
           "wort": "Baby",
-          "start": 2.548,
-          "ende": 2.74
+          "start": 2.37,
+          "ende": 2.548
         },
         {
           "wort": "selbst,",
-          "start": 2.809,
-          "ende": 3.62
+          "start": 2.612,
+          "ende": 3.363
         },
         {
           "wort": "rede",
-          "start": 3.668,
-          "ende": 3.86
+          "start": 3.407,
+          "ende": 3.585
         },
         {
           "wort": "freundlich",
-          "start": 3.906,
-          "ende": 4.34
+          "start": 3.628,
+          "ende": 4.03
         },
         {
           "wort": "mit",
-          "start": 4.38,
-          "ende": 4.5
+          "start": 4.067,
+          "ende": 4.178
         },
         {
           "wort": "Oma",
-          "start": 4.58,
-          "ende": 4.98
+          "start": 4.252,
+          "ende": 4.622
         },
         {
           "wort": "und",
-          "start": 5.1,
-          "ende": 5.46
+          "start": 4.733,
+          "ende": 5.067
         },
         {
           "wort": "lass",
-          "start": 5.5,
-          "ende": 5.62
+          "start": 5.104,
+          "ende": 5.215
         },
         {
           "wort": "sie",
-          "start": 5.64,
-          "ende": 5.7
+          "start": 5.233,
+          "ende": 5.289
         },
         {
           "wort": "erst",
-          "start": 5.732,
-          "ende": 5.86
+          "start": 5.319,
+          "ende": 5.437
         },
         {
           "wort": "mal",
-          "start": 5.9,
-          "ende": 6.02
+          "start": 5.474,
+          "ende": 5.585
         },
         {
           "wort": "nur",
-          "start": 6.06,
-          "ende": 6.18
+          "start": 5.622,
+          "ende": 5.733
         },
         {
           "wort": "lächeln",
-          "start": 6.233,
-          "ende": 6.66
+          "start": 5.782,
+          "ende": 6.178
         },
         {
           "wort": "und",
-          "start": 6.7,
-          "ende": 6.82
+          "start": 6.215,
+          "ende": 6.326
         },
         {
           "wort": "mit",
-          "start": 6.84,
-          "ende": 6.9
+          "start": 6.344,
+          "ende": 6.4
         },
         {
           "wort": "einem",
-          "start": 6.94,
-          "ende": 7.14
+          "start": 6.437,
+          "ende": 6.622
         },
         {
           "wort": "Spielzeug",
-          "start": 7.193,
-          "ende": 7.7
+          "start": 6.671,
+          "ende": 7.141
         },
         {
           "wort": "winken.",
-          "start": 7.748,
-          "ende": 8.18
+          "start": 7.185,
+          "ende": 7.585
         },
         {
           "wort": "Dein",
-          "start": 8.447,
-          "ende": 9.06
+          "start": 7.832,
+          "ende": 8.4
         },
         {
           "wort": "Baby",
-          "start": 9.108,
-          "ende": 9.3
+          "start": 8.444,
+          "ende": 8.622
         },
         {
           "wort": "sieht:",
-          "start": 9.367,
-          "ende": 10.06
+          "start": 8.684,
+          "ende": 9.326
         },
         {
           "wort": "Du",
-          "start": 10.18,
-          "ende": 10.42
+          "start": 9.437,
+          "ende": 9.659
         },
         {
           "wort": "bist",
-          "start": 10.452,
-          "ende": 10.58
+          "start": 9.689,
+          "ende": 9.807
         },
         {
           "wort": "entspannt,",
-          "start": 10.628,
-          "ende": 11.7
+          "start": 9.852,
+          "ende": 10.844
         },
         {
           "wort": "also",
-          "start": 11.748,
-          "ende": 11.94
+          "start": 10.889,
+          "ende": 11.067
         },
         {
           "wort": "ist",
-          "start": 11.98,
-          "ende": 12.1
+          "start": 11.104,
+          "ende": 11.215
         },
         {
           "wort": "sie",
-          "start": 12.14,
-          "ende": 12.26
+          "start": 11.252,
+          "ende": 11.363
         },
         {
           "wort": "okay.",
-          "start": 12.34,
-          "ende": 12.74
+          "start": 11.437,
+          "ende": 11.807
         }
       ]
     },
@@ -1070,138 +1071,138 @@
         }
       ],
       "sprechtext": "Merk dir: Fremdeln heißt nicht, dass dein Kind Oma nicht mag. Es heißt, dass es dich sehr gut kennt. Lass ihm Zeit. Diese Phase geht vorbei.",
-      "dauer": 9.46,
+      "dauer": 8.78,
       "audio": "audio/folge-19/szene-6.mp3",
       "woerter": [
         {
           "wort": "Merk",
-          "start": 0.352,
-          "ende": 0.39
+          "start": 0.337,
+          "ende": 0.372
         },
         {
           "wort": "dir:",
-          "start": 0.45,
-          "ende": 0.71
+          "start": 0.428,
+          "ende": 0.669
         },
         {
           "wort": "Fremdeln",
-          "start": 0.87,
-          "ende": 1.75
+          "start": 0.817,
+          "ende": 1.631
         },
         {
           "wort": "heißt",
-          "start": 1.798,
-          "ende": 1.991
+          "start": 1.676,
+          "ende": 1.855
         },
         {
           "wort": "nicht,",
-          "start": 2.043,
-          "ende": 2.39
+          "start": 1.903,
+          "ende": 2.224
         },
         {
           "wort": "dass",
-          "start": 2.422,
-          "ende": 2.55
+          "start": 2.254,
+          "ende": 2.372
         },
         {
           "wort": "dein",
-          "start": 2.582,
-          "ende": 2.71
+          "start": 2.402,
+          "ende": 2.52
         },
         {
           "wort": "Kind",
-          "start": 2.758,
-          "ende": 2.95
+          "start": 2.565,
+          "ende": 2.743
         },
         {
           "wort": "Oma",
-          "start": 3.03,
-          "ende": 3.27
+          "start": 2.817,
+          "ende": 3.039
         },
         {
           "wort": "nicht",
-          "start": 3.297,
-          "ende": 3.43
+          "start": 3.064,
+          "ende": 3.187
         },
         {
           "wort": "mag.",
-          "start": 3.51,
-          "ende": 4.23
+          "start": 3.261,
+          "ende": 3.928
         },
         {
           "wort": "Es",
-          "start": 4.283,
-          "ende": 4.39
+          "start": 3.977,
+          "ende": 4.076
         },
         {
           "wort": "heißt,",
-          "start": 4.438,
-          "ende": 4.737
+          "start": 4.12,
+          "ende": 4.397
         },
         {
           "wort": "dass",
-          "start": 4.747,
-          "ende": 4.79
+          "start": 4.406,
+          "ende": 4.446
         },
         {
           "wort": "es",
-          "start": 4.817,
-          "ende": 4.87
+          "start": 4.471,
+          "ende": 4.52
         },
         {
           "wort": "dich",
-          "start": 4.918,
-          "ende": 5.11
+          "start": 4.565,
+          "ende": 4.743
         },
         {
           "wort": "sehr",
-          "start": 5.158,
-          "ende": 5.35
+          "start": 4.787,
+          "ende": 4.965
         },
         {
           "wort": "gut",
-          "start": 5.39,
-          "ende": 5.51
+          "start": 5.002,
+          "ende": 5.113
         },
         {
           "wort": "kennt.",
-          "start": 5.57,
-          "ende": 6.27
+          "start": 5.169,
+          "ende": 5.817
         },
         {
           "wort": "Lass",
-          "start": 6.45,
-          "ende": 6.71
+          "start": 5.983,
+          "ende": 6.224
         },
         {
           "wort": "ihm",
-          "start": 6.77,
-          "ende": 6.95
+          "start": 6.28,
+          "ende": 6.446
         },
         {
           "wort": "Zeit.",
-          "start": 7.03,
-          "ende": 7.71
+          "start": 6.52,
+          "ende": 7.15
         },
         {
           "wort": "Diese",
-          "start": 7.77,
-          "ende": 8.07
+          "start": 7.206,
+          "ende": 7.483
         },
         {
           "wort": "Phase",
-          "start": 8.123,
-          "ende": 8.39
+          "start": 7.532,
+          "ende": 7.78
         },
         {
           "wort": "geht",
-          "start": 8.422,
-          "ende": 8.55
+          "start": 7.809,
+          "ende": 7.928
         },
         {
           "wort": "vorbei.",
-          "start": 8.61,
-          "ende": 9.11
+          "start": 7.983,
+          "ende": 8.446
         }
       ]
     },
@@ -1216,98 +1217,98 @@
         }
       ],
       "sprechtext": "Bei wem hat dein Kind am meisten gefremdelt? Schreib es in die Kommentare und folg mir für mehr.",
-      "dauer": 5.77,
+      "dauer": 5.38,
       "audio": "audio/folge-19/szene-7.mp3",
       "woerter": [
         {
           "wort": "Bei",
           "start": 0.15,
-          "ende": 0.31
+          "ende": 0.298
         },
         {
           "wort": "wem",
-          "start": 0.35,
-          "ende": 0.55
+          "start": 0.335,
+          "ende": 0.52
         },
         {
           "wort": "hat",
-          "start": 0.59,
-          "ende": 0.71
+          "start": 0.557,
+          "ende": 0.669
         },
         {
           "wort": "dein",
-          "start": 0.726,
-          "ende": 0.79
+          "start": 0.683,
+          "ende": 0.743
         },
         {
           "wort": "Kind",
-          "start": 0.838,
-          "ende": 1.03
+          "start": 0.787,
+          "ende": 0.965
         },
         {
           "wort": "am",
-          "start": 1.083,
-          "ende": 1.19
+          "start": 1.014,
+          "ende": 1.113
         },
         {
           "wort": "meisten",
-          "start": 1.23,
-          "ende": 1.51
+          "start": 1.15,
+          "ende": 1.409
         },
         {
           "wort": "gefremdelt?",
-          "start": 1.55,
-          "ende": 2.15
+          "start": 1.446,
+          "ende": 2.002
         },
         {
           "wort": "Schreib",
-          "start": 2.35,
-          "ende": 3.11
+          "start": 2.187,
+          "ende": 2.891
         },
         {
           "wort": "es",
-          "start": 3.163,
-          "ende": 3.27
+          "start": 2.94,
+          "ende": 3.039
         },
         {
           "wort": "in",
-          "start": 3.297,
-          "ende": 3.35
+          "start": 3.064,
+          "ende": 3.113
         },
         {
           "wort": "die",
-          "start": 3.37,
-          "ende": 3.43
+          "start": 3.131,
+          "ende": 3.187
         },
         {
           "wort": "Kommentare",
-          "start": 3.47,
-          "ende": 4.07
+          "start": 3.224,
+          "ende": 3.78
         },
         {
           "wort": "und",
-          "start": 4.13,
-          "ende": 4.31
+          "start": 3.835,
+          "ende": 4.002
         },
         {
           "wort": "folg",
-          "start": 4.39,
-          "ende": 4.71
+          "start": 4.076,
+          "ende": 4.372
         },
         {
           "wort": "mir",
-          "start": 4.75,
-          "ende": 4.87
+          "start": 4.409,
+          "ende": 4.52
         },
         {
           "wort": "für",
-          "start": 4.93,
-          "ende": 5.11
+          "start": 4.576,
+          "ende": 4.743
         },
         {
           "wort": "mehr.",
-          "start": 5.158,
-          "ende": 5.43
+          "start": 4.787,
+          "ende": 5.039
         }
       ]
     }
